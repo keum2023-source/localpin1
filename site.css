@@ -3053,3 +3053,9 @@ h1, h2, h3, h4, .h2, .lead, p, li, dt, dd, th, td, summary, figcaption, label, s
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .dsg-chips .draft { background: #3A2E12; border-color: #6B5320; color: #F3D68C; } :root:not([data-theme="light"]) .dsg-note { background: #2A2412; border-color: #6B5320; } }
 :root[data-theme="dark"] .dsg-chips .draft { background: #3A2E12; border-color: #6B5320; color: #F3D68C; }
 :root[data-theme="dark"] .dsg-note { background: #2A2412; border-color: #6B5320; }
+/* 원하는 디자인 가져오기 안내 */
+.dsg-own { margin-top: 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; flex-wrap: wrap; padding: 22px 26px; border-radius: 18px; background: var(--mint); }
+.dsg-own > div { flex: 1 1 380px; }
+.dsg-own b { display: block; font-size: 19px; color: var(--ink); }
+.dsg-own p { margin-top: 6px; font-size: 15.5px; color: var(--text); }
+@media (max-width: 600px) { .dsg-own { padding: 20px 18px; } .dsg-own .btn { width: 100%; } }
