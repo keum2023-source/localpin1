@@ -2977,3 +2977,79 @@ h1, h2, h3, h4, .h2, .lead, p, li, dt, dd, th, td, summary, figcaption, label, s
   .vk-grp .vk-sang { display: none; }
 }
 @media (max-width: 360px) { .vk-grp summary { grid-template-columns: minmax(0, 1fr) auto; } .vk-grp .vk-ic { display: none; } }
+
+/* ===== 2026-12-04 홈페이지 상세: 디자인 고르기 갤러리(dsg) · 기본 제공 20가지(bf) · 제작 순서 3단계(mk) ===== */
+.dsg-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+.dsg-tabs button { font: inherit; font-size: 15px; font-weight: 600; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 9px 18px; cursor: pointer; }
+.dsg-tabs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.dsg-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; }
+.dsg-card[hidden] { display: none; }
+.dsg-stage { position: relative; aspect-ratio: 16 / 10.5; border-radius: 20px; overflow: hidden; }
+.dsg-laptop { position: absolute; left: 8%; top: 12%; width: 70%; }
+.dsg-lscr { background: #111; border-radius: 10px 10px 0 0; padding: 2.2% 2.2% 0; }
+.dsg-lscr img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 4px 4px 0 0; background: #fff; }
+.dsg-base { height: 10px; margin: 0 -5%; background: linear-gradient(#d8dbe0, #aeb3ba); border-radius: 0 0 12px 12px; }
+.dsg-phone { position: absolute; right: 8%; bottom: 8%; width: 21%; padding: 5px; background: #111; border-radius: 18px; box-shadow: 0 14px 30px rgba(0, 0, 0, .25); }
+.dsg-pscr img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 19; object-fit: cover; object-position: top; border-radius: 14px; background: #fff; }
+.dsg-meta { padding: 14px 4px 0; }
+.dsg-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.dsg-chips span { font-size: 13px; color: var(--muted); background: var(--tint); border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; white-space: nowrap; }
+.dsg-chips .real { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.dsg-chips .draft { background: #FFF3D6; border-color: #F0D58A; color: #7A4F00; font-weight: 700; }
+.dsg-meta h3 { font-size: 19px; }
+.dsg-meta p { margin-top: 4px; font-size: 15px; color: var(--muted); }
+.dsg-act { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 12px; }
+.dsg-open { font-size: 14px; font-weight: 700; color: var(--text); text-decoration: none; border-bottom: 1px solid currentColor; white-space: nowrap; }
+.dsg-pick { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.dsg-pick:hover { background: var(--accent-2); }
+.dsg-note { margin-top: 26px; padding: 14px 18px; border-radius: 12px; background: #FFF8E6; border: 1px solid #F0D58A; font-size: 15px; color: var(--text); }
+.bf-section { background: var(--tint); }
+.bf-head { display: flex; align-items: center; gap: 18px; margin-bottom: 32px; }
+.bf-num { font-size: 88px; font-weight: 900; line-height: 1; color: var(--accent); letter-spacing: -0.04em; }
+.bf-head .h2 { margin-top: 6px; }
+.bf-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.bf-grid li { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px 12px 16px; text-align: center; }
+.bf-ic { display: grid; place-items: center; width: 46px; height: 46px; margin: 0 auto 10px; border-radius: 12px; background: var(--mint); font-size: 22px; }
+.bf-grid b { display: block; font-size: 15px; line-height: 1.4; color: var(--ink); }
+.bf-grid small { display: block; margin-top: 4px; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.bf-foot { margin-top: 18px; font-size: 14px; color: var(--muted); }
+.mk-parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.mk-part { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+.mk-part h3 { font-size: 14px; letter-spacing: .08em; color: var(--accent); }
+.mk-part h3 span { display: block; margin-top: 2px; font-size: 20px; letter-spacing: -0.01em; color: var(--ink); }
+.mk-part ol { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.mk-part li { display: flex; gap: 12px; background: var(--tint); border-radius: 12px; padding: 12px 14px; }
+.mk-part em { flex: none; min-width: 56px; font-style: normal; font-weight: 800; font-size: 13px; color: var(--accent); padding-top: 2px; }
+.mk-part li b { display: block; font-size: 16px; color: var(--ink); }
+.mk-part li small { display: block; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.mk-time { margin: 16px 0 28px; padding: 14px 18px; border-radius: 12px; background: var(--mint); font-size: 15px; color: var(--ink); }
+.mk-time b { margin-right: 8px; color: var(--accent); }
+@media (max-width: 980px) { .bf-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } .mk-parts { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .dsg-grid { grid-template-columns: 1fr; } .bf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bf-num { font-size: 60px; } }
+@media (max-width: 600px) {
+  .dsg-tabs { flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding-inline: 20px; scrollbar-width: none; }
+  .dsg-tabs button { flex: none; font-size: 14px; padding: 8px 14px; }
+  .dsg-phone { border-radius: 12px; padding: 3px; }
+  .dsg-pscr img { border-radius: 10px; }
+  .dsg-lscr { border-radius: 6px 6px 0 0; }
+  .dsg-base { height: 6px; }
+  .bf-grid li { padding: 14px 8px 12px; }
+  .bf-grid b { font-size: 14px; }
+  .bf-grid small { font-size: 12px; }
+  .bf-head { gap: 12px; }
+}
+/* 메인 사례 아래 디자인 맛보기 4장 */
+.dsg-teaser { margin-top: 48px; padding: 28px; border-radius: 22px; background: var(--tint); border: 1px solid var(--line); }
+.dsg-teaser-head { display: flex; align-items: end; justify-content: space-between; gap: 18px 28px; flex-wrap: wrap; margin-bottom: 20px; }
+.dsg-teaser-head > div { flex: 1 1 420px; }
+.dsg-teaser-head h3 { margin-top: 10px; font-size: 22px; color: var(--ink); }
+.dsg-teaser-head p { margin-top: 6px; font-size: 15px; color: var(--muted); max-width: 60ch; }
+.dsg-teaser-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.dsg-teaser-grid a { display: block; text-decoration: none; color: var(--muted); font-size: 13px; }
+.dsg-teaser-grid img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 12px; border: 1px solid var(--line); background: #fff; }
+.dsg-teaser-grid span { display: block; margin-top: 8px; line-height: 1.45; }
+.dsg-teaser-grid b { display: block; font-size: 14px; color: var(--ink); }
+@media (max-width: 760px) { .dsg-teaser { padding: 20px 16px; } .dsg-teaser-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dsg-teaser-head .btn { width: 100%; } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .dsg-chips .draft { background: #3A2E12; border-color: #6B5320; color: #F3D68C; } :root:not([data-theme="light"]) .dsg-note { background: #2A2412; border-color: #6B5320; } }
+:root[data-theme="dark"] .dsg-chips .draft { background: #3A2E12; border-color: #6B5320; color: #F3D68C; }
+:root[data-theme="dark"] .dsg-note { background: #2A2412; border-color: #6B5320; }

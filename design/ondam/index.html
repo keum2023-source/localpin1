@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>온담 방문요양센터 | 로컬핀 디자인 시안 (가상 업체)</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="로컬핀 마케팅이 만든 홈페이지 디자인 시안입니다. 업체 이름·사진·글은 모두 예시입니다.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Serif+KR:wght@500;600&family=Gowun+Batang:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261204">
+  <style>
+    :root { --accent: #A8805F; --accent-text: #7F5A3D; --accent-on-dark: #D8B898; --gold: #93694A; --soft: #F8F4EE; --line: #E3D9CE; --dark: #2E2925; --text: #2E2925; --neutral: #F1EAE1; --deep-green: #3B2F27; }
+    .hero-laurel span { color: #74523A; }
+    .why-col li.on { background: #F4EEE7; }
+    .cbtn-light:hover { background: #E7DDD1; }
+    .why-sec { background-image: url("site-hero-2.jpg"); }
+    .sample-bar b { color: #7F5A3D; }
+    .sample-bar a { color: #7F5A3D; font-weight: 600; }
+
+    h1, h2, h3 { font-family: var(--sans); font-weight: 700; letter-spacing: -0.03em; }
+    .btn { border-radius: 999px; }
+    .btn:not(.btn-line):not(.btn-thin) { background: var(--accent-text); border-color: var(--accent-text); }
+    .philo-photo img, .care-photo img, .rest-photo img { border-radius: 28px; }
+    .hero { background: #3B2F27; }
+    .hero .hero-media { width: 100%; top: 0; bottom: 0; right: 0; }
+    .hero::before { display: block; background: linear-gradient(180deg, rgba(40, 30, 22, .42), rgba(40, 30, 22, .8)); }
+    .hero-copy { align-items: center; text-align: center; }
+    .hero-copy > *, .hero-copy > .hero-sub { max-width: 760px; }
+    .hero-laurel { align-self: center; color: #F0D2AE; }
+    .hero-laurel span { color: #F6E3CC; }
+    .hero-brand, .hero h1, .hero-sub { color: #fff; }
+    .hero-gold { color: #F6D7B0; }
+    .hero-act { justify-content: center; }
+    .hero .text-link { color: #fff; border-color: #fff; }
+    .hero .btn:not(.btn-line):not(.btn-thin) { background: #fff; color: var(--accent-text); border-color: #fff; }
+    .hero-brand span { color: #E8D8C6; }
+    .hero-brand span::before { background: rgba(255,255,255,.5); }
+    .hero-dots { left: 50%; right: auto; transform: translateX(-50%); bottom: 24px; }
+    .why-sec::after { background: rgba(59, 47, 39, .88); }
+    @media (max-width: 900px) {
+      .hero::before { display: block; background: linear-gradient(180deg, rgba(40, 30, 22, .45), rgba(40, 30, 22, .82)); }
+      .hero .hero-media { width: 100%; }
+      .hero-copy { padding: 56px 0 72px; }
+      .hero-copy > *, .hero-copy > .hero-sub { max-width: 100%; }
+      .hero h1 { font-size: 27px; }
+      .hero-sub { font-size: 14px; }
+      .hero-act { flex-direction: column; }
+      .hero-act .btn { width: auto; padding: 0 28px; }
+      .hero-dots { left: 50%; right: auto; bottom: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <p class="gov-bar sample-bar"><span class="gov-a"><b>로컬핀 디자인 시안</b></span><span class="gov-sep" aria-hidden="true"></span><span class="gov-b">가상 업체입니다 · 이름·사진·글은 모두 예시 · <a href="https://localpinbrand.com/homepage.html#designs">로컬핀 홈페이지 제작 보기</a></span></p>
+
+  <header class="top">
+    <div class="top-in">
+      <a class="brand" href="./" aria-label="온담 방문요양센터 처음으로"><img src="logo.svg" alt="" width="40" height="40"><span>온담 <small>방문요양센터</small></span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i>메뉴</button>
+      <nav class="nav" id="nav" aria-label="주요 메뉴">
+        <a href="#philosophy">대표 소개</a>
+        <a href="#why">약속</a>
+        <a href="#care">서비스</a>
+        <a href="#guide">이용 안내</a>
+        <a class="btn btn-thin" href="#reserve">상담 예약</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" id="heroSlides" aria-roledescription="carousel" aria-label="온담 방문요양센터 사진">
+        <img class="on" src="site-hero.jpg" alt="요양보호사와 함께 웃는 어르신" width="1600" height="1067">
+        <img src="site-hero-2.jpg" alt="어르신의 손을 잡은 보호자" width="1600" height="1067">
+        <div class="hero-dots" role="group" aria-label="사진 고르기">
+          <button type="button" class="on" aria-label="1번 사진" aria-pressed="true"></button>
+          <button type="button" aria-label="2번 사진" aria-pressed="false"></button>
+        </div>
+      </div>
+      <div class="hero-copy wrap">
+        <p class="hero-brand">Ondam <span>Home Care</span></p>
+        <p class="hero-laurel"><svg class="laurel" viewBox="0 0 22 40" aria-hidden="true"><path d="M17 38C9 33 5 24 6 13" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="4.6" cy="10.5" rx="2.2" ry="4.6" transform="rotate(-18 4.6 10.5)"/><ellipse cx="11" cy="14" rx="2" ry="4.4" transform="rotate(38 11 14)"/><ellipse cx="4.2" cy="19" rx="2" ry="4.4" transform="rotate(-48 4.2 19)"/><ellipse cx="11.6" cy="23" rx="2" ry="4.2" transform="rotate(52 11.6 23)"/><ellipse cx="6" cy="27.5" rx="1.9" ry="4" transform="rotate(-62 6 27.5)"/><ellipse cx="13.6" cy="31" rx="1.8" ry="3.8" transform="rotate(62 13.6 31)"/></svg><span>센터장 직접 방문 상담</span><svg class="laurel r" viewBox="0 0 22 40" aria-hidden="true"><path d="M17 38C9 33 5 24 6 13" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="4.6" cy="10.5" rx="2.2" ry="4.6" transform="rotate(-18 4.6 10.5)"/><ellipse cx="11" cy="14" rx="2" ry="4.4" transform="rotate(38 11 14)"/><ellipse cx="4.2" cy="19" rx="2" ry="4.4" transform="rotate(-48 4.2 19)"/><ellipse cx="11.6" cy="23" rx="2" ry="4.2" transform="rotate(52 11.6 23)"/><ellipse cx="6" cy="27.5" rx="1.9" ry="4" transform="rotate(-62 6 27.5)"/><ellipse cx="13.6" cy="31" rx="1.8" ry="3.8" transform="rotate(62 13.6 31)"/></svg></p>
+        <h1 id="hero-title"><span class="nobr hero-gold">집에서 누리는</span><br>익숙한 일상, 그대로.</h1>
+        <p class="hero-sub">어르신이 살던 집에서 하던 대로 지내시도록, <br>식사부터 말벗까지 곁에서 돕습니다.</p>
+        <div class="hero-act">
+          <a class="btn" href="#reserve">상담 예약 <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#care">서비스 보기 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <p class="hero-note">사진: Unsplash (예시)</p>
+    </section>
+
+    <section class="sec sec-soft" id="philosophy">
+      <div class="wrap philo">
+        <figure class="philo-photo" style="margin:0">
+          <img src="site-director.jpg" alt="온담 방문요양센터 대표 (예시 인물)" width="520" height="661">
+          <figcaption>한서윤 <span>온담 방문요양센터 대표 (예시)</span></figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">Our Philosophy</p>
+          <h2 class="sec-title">부모님을 모시는 마음으로<br>한 집 한 집 찾아갑니다.</h2>
+          <p class="philo-quote">“어르신의 오늘이 어제처럼 편안하도록 돕는 것이 제 일입니다.”</p>
+          <div class="philo-body">
+            <p>재가 돌봄 현장에서 어르신과 보호자를 오래 만나며, 집에서 지내고 싶어 하시는 마음을 가장 먼저 배웠습니다.</p>
+            <p>첫 상담은 센터장이 직접 댁으로 찾아가 어르신의 하루를 보고, 그에 맞는 요양보호사를 연결합니다.</p>
+            <p>돌봄이 시작된 뒤에도 보호자께 정기적으로 연락드려 달라진 점을 함께 살핍니다.</p>
+          </div>
+          <p class="philo-sign">온담 방문요양센터 대표 한서윤</p>
+          <div class="cred">
+            <div><h3>Career</h3><ul><li>현) 온담 방문요양센터&nbsp;센터장</li><li>재가 돌봄 현장&nbsp;경력</li><li>요양보호사 교육&nbsp;강의</li></ul></div>
+            <div><h3>License</h3><ul><li>사회복지사</li><li>요양보호사</li><li>치매 전문 교육&nbsp;수료</li></ul></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-sec" id="why">
+      <div class="wrap why-in">
+        <div class="why-head">
+          <p class="why-en">Why Ondam</p>
+          <p class="why-kicker">센터장이 직접 챙기는</p>
+          <h2 class="why-title">온담<br>방문요양센터</h2>
+          <a class="why-more" href="#philosophy">대표 소개 보기 <span aria-hidden="true">›</span></a>
+        </div>
+        <div class="why-cols">
+          <ol class="why-col" aria-label="온담의 약속 1">
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14h28v18H24l-8 6v-6h-6z"/><path d="M17 21h14M17 26h9"/></svg></span><h3>첫 상담은 댁에서</h3><p>센터장이 직접 찾아가 어르신의 생활을 보고 돌봄 계획을 세웁니다.</p></li>
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 7l14 5v10c0 9-6 15.5-14 19-8-3.5-14-10-14-19V12z"/><path d="M18 24l4.5 4.5L31 20"/></svg></span><h3>어르신께 맞는 연결</h3><p>성격과 생활 습관을 살펴 잘 맞는 요양보호사를 모십니다.</p></li>
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="15" r="6"/><path d="M8 30c4 0 7 2 10 5h8a3 3 0 0 0 0-6h-6"/><path d="M40 30c-3 0-6 2-9 5"/><path d="M8 30v10M40 30v10"/></svg></span><h3>보호자와 정기 연락</h3><p>돌봄 중 달라진 점을 보호자께 꾸준히 알려 드립니다.</p></li>
+          </ol>
+          <ol class="why-col why-col-b" aria-label="온담의 약속 2">
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18l18-8 18 8-18 8z"/><path d="M14 22v9c0 3 4.5 5 10 5s10-2 10-5v-9"/><path d="M42 18v10"/></svg></span><h3>등급 신청부터 함께</h3><p>장기요양 등급이 처음이시라면 신청 순서부터 안내합니다.</p></li>
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="12" width="30" height="27"/><path d="M9 19h30M17 8v8M31 8v8"/><path d="M24 35s-6-3.7-6-7.7a3 3 0 0 1 6-.9 3 3 0 0 1 6 .9c0 4-6 7.7-6 7.7z"/></svg></span><h3>변경도 빠르게</h3><p>일정이나 담당자 변경이 필요하면 센터가 바로 조율합니다.</p></li>
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7h16l7 7v27H13z"/><path d="M29 7v7h7"/><path d="M18 22h13M18 28h13M18 34h8"/></svg></span><h3>기록이 남는 돌봄</h3><p>방문할 때마다 한 일을 기록해 보호자도 확인하실 수 있습니다.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="care">
+      <div class="wrap">
+        <div class="care-head">
+          <p class="eyebrow">Our Service</p>
+          <h2 class="sec-title">하루에 꼭 필요한 일을,<br>어르신 곁에서 함께합니다.</h2>
+          <p class="sec-lead">장기요양 방문요양 서비스로, 어르신 댁에서 일상생활을 돕습니다.</p>
+        </div>
+
+        <article class="care-row">
+          <figure class="care-photo" style="margin:0"><img src="site-care-1.jpg" alt="어르신과 보호자가 나란히 앉아 웃는 모습" width="800" height="1001"></figure>
+          <div class="care-txt">
+            <p class="eyebrow">Service 01</p>
+            <h3>일상 돌봄</h3>
+            <p>식사와 위생, 집안 정리처럼 매일 필요한 일을 돕습니다.</p>
+            <ul class="care-list">
+              <li>식사 준비와 식사 도움</li>
+              <li>세면·목욕 등 위생 관리</li>
+              <li>주변 정리와 세탁</li>
+              <li>복약 시간 챙기기</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="care-row flip">
+          <figure class="care-photo" style="margin:0"><img src="site-care-2.jpg" alt="정원 의자에 앉은 어르신" width="800" height="1001"></figure>
+          <div class="care-txt">
+            <p class="eyebrow">Service 02</p>
+            <h3>외출·병원 동행</h3>
+            <p>혼자 나서기 어려운 외출에 함께합니다.</p>
+            <ul class="care-list">
+              <li>병원·약국 동행</li>
+              <li>가까운 산책</li>
+              <li>장보기 동행</li>
+              <li>관공서 업무 도움</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="care-row">
+          <figure class="care-photo" style="margin:0"><img src="site-care-3.jpg" alt="환하게 웃는 어르신" width="800" height="1001"></figure>
+          <div class="care-txt">
+            <p class="eyebrow">Service 03</p>
+            <h3>말벗·정서 지원</h3>
+            <p>대화와 소소한 활동으로 하루를 덜 외롭게 합니다.</p>
+            <ul class="care-list">
+              <li>말벗과 안부 확인</li>
+              <li>인지 활동 함께하기</li>
+              <li>보호자께 하루 소식 전하기</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="consult" aria-labelledby="consult-title">
+      <div class="wrap consult-in">
+        <p class="consult-label">Private 1:1 Consultation</p>
+        <h2 id="consult-title">부모님 돌봄, 어디서부터<br>시작할지 함께 정해 드립니다.</h2>
+        <p class="consult-sub">보호자의 걱정을 먼저 듣고, 지금 필요한 돌봄부터 안내합니다.</p>
+        <p class="consult-trust">방문 상담 <span aria-hidden="true">·</span> 등급 신청 안내 <span aria-hidden="true">·</span> 보호자 정기 연락</p>
+        <div class="consult-act one">
+          <a class="cbtn cbtn-light" href="#reserve">상담 예약</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="rest" aria-labelledby="rest-title">
+      <figure class="rest-photo" style="margin:0"><img src="site-rest.jpg" alt="어르신의 손을 감싼 두 손" width="1600" height="1067"></figure>
+      <div class="rest-txt">
+        <p class="eyebrow">Everyday Comfort</p>
+        <h2 id="rest-title">익숙한 집에서,<br>편안한 오후를.</h2>
+        <p>늘 앉던 자리, 늘 보던 창밖. 익숙한 것들 사이에서 어르신은 가장 편안하십니다.</p>
+        <p>온담은 그 일상을 지키는 돌봄을 합니다.</p>
+      </div>
+    </section>
+
+    <section class="sec sec-soft" id="guide">
+      <div class="wrap">
+        <p class="eyebrow">Guide</p>
+        <h2 class="sec-title">상담부터 돌봄 시작까지,<br>이렇게 진행됩니다.</h2>
+        <p class="sec-lead">처음이셔도 괜찮습니다. 단계마다 센터가 함께합니다.</p>
+        <div class="guide">
+          <ol class="flow">
+            <li><small>보호자</small><h3>상담 문의</h3><p>전화나 예약으로 편하신 시간을 알려 주세요.</p></li>
+            <li><small>센터장</small><h3>방문 상담</h3><p>댁으로 찾아가 어르신의 생활을 살핍니다.</p></li>
+            <li><small>보호자·센터</small><h3>등급 확인</h3><p>장기요양 등급과 이용 시간을 확인합니다.</p></li>
+            <li><small>센터</small><h3>요양보호사 연결</h3><p>어르신께 맞는 분을 모십니다.</p></li>
+            <li><small>센터</small><h3>돌봄 시작·점검</h3><p>시작 후에도 정기적으로 확인합니다.</p></li>
+          </ol>
+          <aside class="facts" aria-label="이용 안내">
+            <h3>이용 안내</h3>
+            <dl>
+              <div><dt>대상</dt><dd>장기요양 등급을 받은 어르신</dd></div>
+              <div><dt>시간</dt><dd>등급과 돌봄 계획에 따라 정함</dd></div>
+              <div><dt>비용</dt><dd>등급별 본인부담금 (상담 때 안내)</dd></div>
+              <div><dt>지역</dt><dd>경기 남부 일대 (예시)</dd></div>
+            </dl>
+            <p>등급이 아직 없으셔도 상담하실 수 있습니다. 신청 순서부터 안내해 드립니다.</p>
+          </aside>
+        </div>
+        <div class="more">
+          <h3 id="faq">자주 묻는 질문</h3>
+          <details><summary>등급이 없어도 상담할 수 있나요?</summary><div class="ans"><p>네. 장기요양 등급은 국민건강보험공단에 신청합니다.</p><p>신청 순서와 준비할 것을 상담 때 함께 안내해 드립니다.</p></div></details>
+          <details><summary>요양보호사를 바꿀 수 있나요?</summary><div class="ans"><p>네. 맞지 않는 점이 있으면 센터에 말씀해 주세요. 사정을 듣고 다시 연결합니다.</p></div></details>
+          <details><summary>주말에도 이용할 수 있나요?</summary><div class="ans"><p>돌봄 계획에 따라 가능합니다. 원하시는 요일과 시간을 상담 때 알려 주세요.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="reserve" id="reserve">
+      <div class="wrap center">
+        <p class="eyebrow">Reservation</p>
+        <h2>부모님 이야기를<br>먼저 들려주세요.</h2>
+        <p class="sec-lead">상담을 예약하시면 센터장이 직접 연락드립니다.</p>
+        <a class="btn" href="#reserve">상담 예약하기 <span aria-hidden="true">↗</span></a>
+        <dl class="reserve-info">
+          <div><dt>Hours</dt><dd>평일 오전 9시 ~ 오후 6시<br>방문·전화 상담</dd></div>
+          <div><dt>Area</dt><dd>경기 남부 일대 (예시)</dd></div>
+          <div><dt>Office</dt><dd>예시 주소 · 실제 업체 아님</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-in">
+        <div>
+          <a class="brand" href="./"><img src="logo.svg" alt="" width="40" height="40"><span>온담 <small>방문요양센터</small></span></a>
+          <p>어르신 댁으로 찾아가는 방문요양</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul><li><a href="#philosophy">대표 소개</a></li><li><a href="#care">서비스</a></li><li><a href="#guide">이용 안내</a></li></ul>
+        </div>
+        <div>
+          <h3>Design</h3>
+          <p>이 페이지는 로컬핀 마케팅의 디자인 시안입니다.</p>
+          <p>실제 업체가 아니며, 이름·사진·글은 모두 예시입니다.</p>
+        </div>
+      </div>
+      <p class="foot-copy">© 로컬핀 마케팅 디자인 시안</p>
+    </div>
+  </footer>
+
+  <aside class="dock" id="dock" aria-label="상담 예약 안내" hidden>
+    <div class="dock-in">
+      <div class="dock-txt">
+        <p class="dock-label">Private 1:1 Consultation</p>
+        <p class="dock-main">부모님 돌봄, 어디서부터<br class="m-br"> 시작할지 함께 정해 드립니다.</p>
+        <p class="dock-trust">방문 상담 <span aria-hidden="true">·</span> 등급 신청 안내</p>
+      </div>
+      <div class="dock-act one">
+        <a class="cbtn cbtn-light" href="#reserve">상담 예약하기</a>
+      </div>
+      <button class="dock-x" type="button" aria-label="상담 안내 닫기">✕</button>
+    </div>
+  </aside>
+
+  <script>
+const menuBtn = document.querySelector(".menu-btn"), nav = document.getElementById("nav");
+const setMenu = (open) => { menuBtn.setAttribute("aria-expanded", String(open)); nav.classList.toggle("open", open); };
+menuBtn.addEventListener("click", () => setMenu(menuBtn.getAttribute("aria-expanded") !== "true"));
+nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+
+const dock = document.getElementById("dock");
+let dockClosed = false;
+const dockSeen = { hero: true, reserve: false, consult: false };
+const dockSet = () => {
+  const show = !dockClosed && !dockSeen.hero && !dockSeen.reserve && !dockSeen.consult;
+  dock.hidden = false; dock.classList.toggle("show", show); dock.inert = !show;
+  document.body.classList.toggle("dock-on", show);
+};
+const dockIO = new IntersectionObserver((es) => es.forEach((e) => { dockSeen[e.target.dataset.dock] = e.isIntersecting; }) || dockSet());
+[["hero", ".hero"], ["reserve", "#reserve"], ["consult", ".consult"]].forEach(([k, s]) => { const el = document.querySelector(s); el.dataset.dock = k; dockIO.observe(el); });
+dock.querySelector(".dock-x").addEventListener("click", () => { dockClosed = true; dockSet(); });
+
+const whyCards = [...document.querySelectorAll(".why-col li")];
+const lightMode = matchMedia("(prefers-reduced-motion: no-preference)");
+function whyUpdate() {
+  if (!lightMode.matches) { whyCards.forEach((c) => c.classList.add("on")); return; }
+  const mid = innerHeight / 2; let best = null, dist = Infinity;
+  for (const c of whyCards) { const r = c.getBoundingClientRect(); const d = Math.abs(r.top + r.height / 2 - mid); if (d < dist) { dist = d; best = c; } }
+  whyCards.forEach((c) => c.classList.toggle("on", c === best));
+}
+addEventListener("scroll", whyUpdate, { passive: true }); addEventListener("resize", whyUpdate); whyUpdate();
+
+const heroBox = document.getElementById("heroSlides");
+const heroImgs = [...heroBox.querySelectorAll("img")], heroDots = [...heroBox.querySelectorAll(".hero-dots button")];
+let heroAt = 0, heroHold = false;
+const heroShow = (n) => { heroAt = (n + heroImgs.length) % heroImgs.length; heroImgs.forEach((im, i) => im.classList.toggle("on", i === heroAt)); heroDots.forEach((d, i) => { d.classList.toggle("on", i === heroAt); d.setAttribute("aria-pressed", String(i === heroAt)); }); };
+heroDots.forEach((d, i) => d.addEventListener("click", () => heroShow(i)));
+heroBox.addEventListener("mouseenter", () => { heroHold = true; }); heroBox.addEventListener("mouseleave", () => { heroHold = false; });
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => { if (!heroHold && !document.hidden && scrollY < innerHeight) heroShow(heroAt + 1); }, 6000);
+
+if (matchMedia("(max-width: 900px) and (prefers-reduced-motion: no-preference)").matches && "IntersectionObserver" in window) {
+  const sel = ".sec .eyebrow, .sec .sec-title, .sec .sec-lead, .philo-photo, .philo-body > *, .why-head > *, .care-row figure, .care-txt, .consult-in > *, .rest-photo, .rest-txt > *, .flow li, .facts";
+  const els = [...document.querySelectorAll(sel)].filter((el) => el.getBoundingClientRect().top > innerHeight);
+  const upIO = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); upIO.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  els.forEach((el) => { el.classList.add("m-up"); upIO.observe(el); });
+}
+  </script>
+</body>
+</html>

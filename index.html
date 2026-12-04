@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap">
-<link rel="stylesheet" href="site.css?v=261119d">
+<link rel="stylesheet" href="site.css?v=261204">
 
 <header class="top">
   <div class="wrap">
@@ -236,6 +236,16 @@
               <span class="wk-go">홈페이지 보기 ↗</span>
             </div>
           </a>
+        </div>
+      </div>
+
+      <div class="dsg-teaser">
+        <div class="dsg-teaser-head"><div><span class="chip">디자인 고르기</span><h3>우리 업종에 맞는 디자인을 미리 골라 보세요</h3><p>로컬핀이 만든 디자인 시안입니다(가상 업체 예시). 마음에 드는 스타일을 고르면 그 느낌으로 우리 사업장에 맞게 새로 만듭니다.</p></div><a class="btn btn-primary" href="homepage.html#designs">디자인 더 보기 →</a></div>
+        <div class="dsg-teaser-grid">
+          <a href="homepage.html#designs"><img src="gal-ondam-pc.webp" alt="시안 A · 방문요양 홈페이지 디자인 시안 첫 화면" width="1440" height="900" loading="lazy" decoding="async"><span><b>시안 A · 방문요양</b>사진 가득·따뜻한 형</span></a>
+          <a href="homepage.html#designs"><img src="gal-maeumsup-pc.webp" alt="시안 B · 심리상담 홈페이지 디자인 시안 첫 화면" width="1440" height="900" loading="lazy" decoding="async"><span><b>시안 B · 심리상담</b>아치 사진·여백형</span></a>
+          <a href="homepage.html#designs"><img src="gal-haesol-pc.webp" alt="시안 C · 공부방 홈페이지 디자인 시안 첫 화면" width="1440" height="900" loading="lazy" decoding="async"><span><b>시안 C · 공부방</b>남색·굵은 제목형</span></a>
+          <a href="homepage.html#designs"><img src="gal-bombit-pc.webp" alt="시안 D · 산후도우미 홈페이지 디자인 시안 첫 화면" width="1440" height="900" loading="lazy" decoding="async"><span><b>시안 D · 산후도우미</b>둥근 사진·분홍형</span></a>
         </div>
       </div>
 
@@ -745,6 +755,8 @@
         <!-- 관심 구성: 요금 선택·?pick=·구성 찾기에서 자동으로 담깁니다(화면에는 담겼을 때만 작게 표시) -->
         <input type="hidden" id="fPlan" name="plan">
         <input type="hidden" id="fWho" name="who" value="원장·대표">
+        <input type="hidden" id="fDesign" name="design">
+        <div class="rn-index-plan" id="designNote" hidden><span class="rn-plan-k">고른 홈페이지 디자인</span><b id="designShow"></b><button type="button" id="designClear">빼기</button><small>홈페이지 상세의 디자인 고르기에서 담은 스타일입니다.</small></div>
         <div class="rn-index-plan" id="planNote" hidden><span class="rn-plan-k">신청서에 담긴 관심 구성</span><b id="planShow"></b><button type="button" id="planClear">빼기</button><small>위 요금표에서 다시 고르시면 그 구성으로 바뀝니다.</small></div>
         <label class="agree"><input type="checkbox" id="fAgree" name="agree" value="동의"> <span><b style="color:var(--ink)">[필수]</b> 진단·상담을 위한 개인정보(사업장명, 연락처, 지역, 채널 주소) 수집·이용에 동의합니다. 진단·상담 목적 외에는 사용하지 않으며 상담 종료 후 파기합니다.</span></label>
         <p class="err" id="err" hidden></p>
@@ -777,7 +789,7 @@
   <b>무료 진단 <br>신청하기</b>
   <span class="sc-go" aria-hidden="true">→</span>
 </a>
-<script src="prices.js?v=261119d"></script>
+<script src="prices.js?v=261204"></script>
 <script>
 (() => {
   // PC 화면 옆 무료 진단 배너: 첫 화면을 지나면 나타나고, 신청서가 보이면 숨깁니다.
@@ -989,6 +1001,14 @@ function setPlan(t) {
   $("#planNote").hidden = !t;
 }
 $("#planClear").addEventListener("click", () => setPlan(""));
+// 홈페이지 상세 '디자인 고르기'에서 담은 스타일 (Supabase 칸을 늘리지 않고 message에 한 줄로 저장)
+function setDesign(t) {
+  t = (t || "").trim();
+  $("#fDesign").value = t;
+  $("#designShow").textContent = t;
+  $("#designNote").hidden = !t;
+}
+$("#designClear").addEventListener("click", () => setDesign(""));
 
 // ---------- 가격·상품 선택: 3카드 + 매달 관리 → 초록 요약 바 · 신청서 '관심 서비스' (가격은 prices.js 한 곳에서) ----------
 // 1회 구축과 매달 관리는 따로 보여줍니다. 확정된 패키지 조합(SIGNATURE·ALL-IN-ONE·플레이스 BRANDING+블로그·홈페이지+플레이스 BASIC)은
@@ -1103,6 +1123,8 @@ if (pickParam) {
 try {
   const g = sessionStorage.getItem("lp_guide_plan");
   if (g) { setPlan(g); sessionStorage.removeItem("lp_guide_plan"); }
+  const d = sessionStorage.getItem("lp_design");
+  if (d) { setDesign(d); sessionStorage.removeItem("lp_design"); }
 } catch (e) {}
 
 
@@ -1158,6 +1180,7 @@ function summaryText() {
     "지역: " + (v("fArea") || "-"),
     "문의자: " + $("#fWho").value,
     "알게 된 경로: " + (v("fSource") || "-"),
+    ...(v("fDesign") ? ["고른 디자인: " + v("fDesign")] : []),
     "고민: " + (v("fMsg") || "-")
   ].join("\n");
 }
@@ -1216,7 +1239,7 @@ form.addEventListener("submit", async e => {
         place_url: cut("fLink", 300),
         career: null,
         plan: planValue().slice(0, 200) || null,
-        message: ("[알게 된 경로] " + (v("fSource") || "-") + "\n" + (sitesText() ? sitesText() + "\n" : "") + v("fMsg")).slice(0, 2000) || null,
+        message: ("[알게 된 경로] " + (v("fSource") || "-") + "\n" + ($("#fDesign").value.trim() ? "[고른 디자인] " + $("#fDesign").value.trim() + "\n" : "") + (sitesText() ? sitesText() + "\n" : "") + v("fMsg")).slice(0, 2000) || null,
         who: $("#fWho").value
       };
       res = await fetch(CONFIG.SUPABASE_URL + "/rest/v1/leads", {
@@ -1240,7 +1263,7 @@ form.addEventListener("submit", async e => {
 });
 
 </script>
-<script src="motion.js?v=261119d"></script>
+<script src="motion.js?v=261204"></script>
 <!-- 네이버 애널리틱스 -->
 <script src="https://wcs.pstatic.net/wcslog.js"></script>
 <script>if(!wcs_add) var wcs_add = {}; wcs_add["wa"] = "d4ee1384679c6"; if(window.wcs) { wcs_do(); }</script>

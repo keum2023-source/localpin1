@@ -12,6 +12,8 @@ document.addEventListener('click', e => {
   const a = e.target.closest('a[data-offer]');
   if (!a) return;
   try { sessionStorage.setItem('lp_guide_plan', a.dataset.offer); } catch (err) {}
+  // 디자인 갤러리에서 고른 스타일은 신청서 '고른 디자인' 칸으로 따로 전달합니다.
+  if (a.dataset.design) { try { sessionStorage.setItem('lp_design', a.dataset.design); } catch (err) {} }
 });
 
 // 메인에서 '자세히 보기'로 들어오면 이전 스크롤 위치가 남지 않고 항상 맨 위부터 보이게 합니다.

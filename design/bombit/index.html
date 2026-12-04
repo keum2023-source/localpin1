@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>봄빛 산후케어 | 로컬핀 디자인 시안 (가상 업체)</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="로컬핀 마케팅이 만든 홈페이지 디자인 시안입니다. 업체 이름·사진·글은 모두 예시입니다.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Serif+KR:wght@500;600&family=Gowun+Batang:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261204">
+  <style>
+    :root { --accent: #BE8A8F; --accent-text: #8F5560; --accent-on-dark: #E7BFC3; --gold: #A0636B; --soft: #FBF5F4; --line: #ECDCDB; --dark: #33292B; --text: #33292B; --neutral: #F5E9E8; --deep-green: #4A3236; }
+    .hero-laurel span { color: #7E4B53; }
+    .why-col li.on { background: #F8EEED; }
+    .cbtn-light:hover { background: #EEDCDB; }
+    .why-sec { background-image: url("site-hero-2.jpg"); }
+    .sample-bar b { color: #8F5560; }
+    .sample-bar a { color: #8F5560; font-weight: 600; }
+
+    h1, h2, h3 { font-family: "Gowun Batang", var(--serif); font-weight: 700; }
+    .btn { border-radius: 999px; }
+    .philo-photo img, .care-photo img, .rest-photo img { border-radius: 40px; }
+    .hero { background: linear-gradient(135deg, #FDF3F2, #F5DFE1); }
+    .hero::before { display: none; }
+    .hero .hero-media { top: 50%; bottom: auto; height: auto; right: max(40px, (100vw - var(--wrap)) / 2); width: min(40vw, 540px); aspect-ratio: 1; transform: translateY(-50%); border-radius: 50%; overflow: hidden; border: 10px solid #fff; box-shadow: 0 24px 60px rgba(190, 138, 143, .35); }
+    .hero::after { content: ""; position: absolute; z-index: 1; right: calc(max(40px, (100vw - var(--wrap)) / 2) + min(40vw, 540px) - 70px); top: 12%; width: 130px; height: 130px; border-radius: 50%; background: var(--accent); opacity: .22; pointer-events: none; }
+    .hero-dots { left: 50%; right: auto; transform: translateX(-50%); bottom: 26px; }
+    .why-sec::after { background: rgba(92, 58, 64, .86); }
+    @media (max-width: 900px) {
+      .hero::before { display: none; }
+      .hero .hero-media { top: 50%; bottom: auto; right: 12px; width: 41vw; border-width: 5px; }
+      .hero::after { display: none; }
+      .hero-dots { bottom: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <p class="gov-bar sample-bar"><span class="gov-a"><b>로컬핀 디자인 시안</b></span><span class="gov-sep" aria-hidden="true"></span><span class="gov-b">가상 업체입니다 · 이름·사진·글은 모두 예시 · <a href="https://localpinbrand.com/homepage.html#designs">로컬핀 홈페이지 제작 보기</a></span></p>
+
+  <header class="top">
+    <div class="top-in">
+      <a class="brand" href="./" aria-label="봄빛 산후케어 처음으로"><img src="logo.svg" alt="" width="40" height="40"><span>봄빛 <small>산후케어</small></span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i>메뉴</button>
+      <nav class="nav" id="nav" aria-label="주요 메뉴">
+        <a href="#philosophy">대표 소개</a>
+        <a href="#why">약속</a>
+        <a href="#care">서비스</a>
+        <a href="#guide">이용 안내</a>
+        <a class="btn btn-thin" href="#reserve">상담 예약</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" id="heroSlides" aria-roledescription="carousel" aria-label="봄빛 산후케어 사진">
+        <img class="on" src="site-hero.jpg" alt="하얀 이불 위에서 잠든 신생아" width="1600" height="1067">
+        <img src="site-hero-2.jpg" alt="아기를 안고 입 맞추는 엄마" width="1600" height="1067">
+        <div class="hero-dots" role="group" aria-label="사진 고르기">
+          <button type="button" class="on" aria-label="1번 사진" aria-pressed="true"></button>
+          <button type="button" aria-label="2번 사진" aria-pressed="false"></button>
+        </div>
+      </div>
+      <div class="hero-copy wrap">
+        <p class="hero-brand">Bombit <span>Postnatal Care</span></p>
+        <p class="hero-laurel"><svg class="laurel" viewBox="0 0 22 40" aria-hidden="true"><path d="M17 38C9 33 5 24 6 13" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="4.6" cy="10.5" rx="2.2" ry="4.6" transform="rotate(-18 4.6 10.5)"/><ellipse cx="11" cy="14" rx="2" ry="4.4" transform="rotate(38 11 14)"/><ellipse cx="4.2" cy="19" rx="2" ry="4.4" transform="rotate(-48 4.2 19)"/><ellipse cx="11.6" cy="23" rx="2" ry="4.2" transform="rotate(52 11.6 23)"/><ellipse cx="6" cy="27.5" rx="1.9" ry="4" transform="rotate(-62 6 27.5)"/><ellipse cx="13.6" cy="31" rx="1.8" ry="3.8" transform="rotate(62 13.6 31)"/></svg><span>대표 직접 1:1 상담</span><svg class="laurel r" viewBox="0 0 22 40" aria-hidden="true"><path d="M17 38C9 33 5 24 6 13" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="4.6" cy="10.5" rx="2.2" ry="4.6" transform="rotate(-18 4.6 10.5)"/><ellipse cx="11" cy="14" rx="2" ry="4.4" transform="rotate(38 11 14)"/><ellipse cx="4.2" cy="19" rx="2" ry="4.4" transform="rotate(-48 4.2 19)"/><ellipse cx="11.6" cy="23" rx="2" ry="4.2" transform="rotate(52 11.6 23)"/><ellipse cx="6" cy="27.5" rx="1.9" ry="4" transform="rotate(-62 6 27.5)"/><ellipse cx="13.6" cy="31" rx="1.8" ry="3.8" transform="rotate(62 13.6 31)"/></svg></p>
+        <h1 id="hero-title"><span class="nobr hero-gold">엄마와 아기의</span><br>첫 계절을 함께합니다.</h1>
+        <p class="hero-sub">출산 후 가장 지치는 시기, <br>집으로 찾아가 산모와 아기를 돌봅니다.</p>
+        <div class="hero-act">
+          <a class="btn" href="#reserve">상담 예약 <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#care">서비스 보기 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <p class="hero-note">사진: Unsplash (예시)</p>
+    </section>
+
+    <section class="sec sec-soft" id="philosophy">
+      <div class="wrap philo">
+        <figure class="philo-photo" style="margin:0">
+          <img src="site-director.jpg" alt="봄빛 산후케어 대표 (예시 인물)" width="520" height="661">
+          <figcaption>정하린 <span>봄빛 산후케어 대표 (예시)</span></figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">Our Philosophy</p>
+          <h2 class="sec-title">내 가족을 맞이하는 마음으로<br>한 가정씩 찾아갑니다.</h2>
+          <p class="philo-quote">“산모님이 편히 쉬셔야 아기도 편안합니다. 그 쉼을 지켜 드리겠습니다.”</p>
+          <div class="philo-body">
+            <p>출산 후 몇 주는 몸도 마음도 가장 약해지는 때입니다. 그 시기를 혼자 버티지 않으시도록 곁에 섭니다.</p>
+            <p>대표가 직접 상담하고, 가정 분위기와 산모님 성향에 맞는 관리사님을 연결합니다.</p>
+            <p>관리 중에도 수시로 연락드려 불편한 점이 없는지 확인합니다.</p>
+          </div>
+          <p class="philo-sign">봄빛 산후케어 대표 정하린</p>
+          <div class="cred">
+            <div><h3>Career</h3><ul><li>현) 봄빛 산후케어&nbsp;대표</li><li>산후관리 현장&nbsp;경력</li><li>산모·신생아 관리사&nbsp;교육</li></ul></div>
+            <div><h3>License</h3><ul><li>산모·신생아&nbsp;건강관리사</li><li>보육 관련&nbsp;자격</li><li>모유수유 관련 교육&nbsp;수료</li></ul></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-sec" id="why">
+      <div class="wrap why-in">
+        <div class="why-head">
+          <p class="why-en">Why Bombit</p>
+          <p class="why-kicker">대표가 직접 연결하는</p>
+          <h2 class="why-title">봄빛<br>산후케어</h2>
+          <a class="why-more" href="#philosophy">대표 소개 보기 <span aria-hidden="true">›</span></a>
+        </div>
+        <div class="why-cols">
+          <ol class="why-col" aria-label="봄빛의 약속 1">
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14h28v18H24l-8 6v-6h-6z"/><path d="M17 21h14M17 26h9"/></svg></span><h3>대표 직접 상담</h3><p>출산 예정일과 가정 상황을 듣고 맞는 관리 기간을 안내합니다.</p></li>
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 7l14 5v10c0 9-6 15.5-14 19-8-3.5-14-10-14-19V12z"/><path d="M18 24l4.5 4.5L31 20"/></svg></span><h3>성향 맞춤 연결</h3><p>가정 분위기와 산모님 성향을 살펴 관리사님을 모십니다.</p></li>
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="15" r="6"/><path d="M8 30c4 0 7 2 10 5h8a3 3 0 0 0 0-6h-6"/><path d="M40 30c-3 0-6 2-9 5"/><path d="M8 30v10M40 30v10"/></svg></span><h3>관리 중 수시 확인</h3><p>관리 기간 동안 불편한 점이 없는지 꾸준히 여쭙니다.</p></li>
+          </ol>
+          <ol class="why-col why-col-b" aria-label="봄빛의 약속 2">
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18l18-8 18 8-18 8z"/><path d="M14 22v9c0 3 4.5 5 10 5s10-2 10-5v-9"/><path d="M42 18v10"/></svg></span><h3>정부 지원 안내</h3><p>산모·신생아 건강관리 지원 대상인지 함께 확인합니다.</p></li>
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="12" width="30" height="27"/><path d="M9 19h30M17 8v8M31 8v8"/><path d="M24 35s-6-3.7-6-7.7a3 3 0 0 1 6-.9 3 3 0 0 1 6 .9c0 4-6 7.7-6 7.7z"/></svg></span><h3>일정 조율</h3><p>출산일이 바뀌어도 시작일을 다시 맞춰 드립니다.</p></li>
+            <li><span class="why-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7h16l7 7v27H13z"/><path d="M29 7v7h7"/><path d="M18 22h13M18 28h13M18 34h8"/></svg></span><h3>관리 기록</h3><p>아기 수유·수면 기록을 남겨 산모님과 공유합니다.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="care">
+      <div class="wrap">
+        <div class="care-head">
+          <p class="eyebrow">Our Service</p>
+          <h2 class="sec-title">산모님의 회복과<br>아기의 첫 몇 주를 함께합니다.</h2>
+          <p class="sec-lead">산모 케어, 신생아 케어, 가사 지원을 한 분의 관리사님이 함께합니다.</p>
+        </div>
+
+        <article class="care-row">
+          <figure class="care-photo" style="margin:0"><img src="site-care-1.jpg" alt="아기 손을 잡은 어른의 손" width="800" height="1001"></figure>
+          <div class="care-txt">
+            <p class="eyebrow">Care 01</p>
+            <h3>신생아 케어</h3>
+            <p>목욕부터 수유 도움까지 아기의 하루를 함께 돌봅니다.</p>
+            <ul class="care-list">
+              <li>신생아 목욕</li>
+              <li>수유 도움과 기록</li>
+              <li>배꼽·피부 관리</li>
+              <li>수면 환경 정리</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="care-row flip">
+          <figure class="care-photo" style="margin:0"><img src="site-care-2.jpg" alt="아기를 안고 있는 엄마" width="800" height="1001"></figure>
+          <div class="care-txt">
+            <p class="eyebrow">Care 02</p>
+            <h3>산모 케어</h3>
+            <p>산모님이 충분히 쉬고 회복하실 수 있게 돕습니다.</p>
+            <ul class="care-list">
+              <li>산모 식사 준비</li>
+              <li>좌욕·회복 도움</li>
+              <li>모유수유 자세 도움</li>
+              <li>휴식 시간 지키기</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="care-row">
+          <figure class="care-photo" style="margin:0"><img src="site-care-3.jpg" alt="하얀 이불 위 아기 발" width="800" height="1001"></figure>
+          <div class="care-txt">
+            <p class="eyebrow">Care 03</p>
+            <h3>가사 지원</h3>
+            <p>산모님과 아기에게 필요한 집안일을 돕습니다.</p>
+            <ul class="care-list">
+              <li>산모·아기 빨래</li>
+              <li>주방 정리</li>
+              <li>아기 용품 소독</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="consult" aria-labelledby="consult-title">
+      <div class="wrap consult-in">
+        <p class="consult-label">Private 1:1 Consultation</p>
+        <h2 id="consult-title">출산 예정일이 정해졌다면,<br>관리 기간부터 함께 정해 보세요.</h2>
+        <p class="consult-sub">예정일과 가정 상황을 듣고, 맞는 관리 기간과 지원 여부를 안내합니다.</p>
+        <p class="consult-trust">대표 직접 상담 <span aria-hidden="true">·</span> 성향 맞춤 연결 <span aria-hidden="true">·</span> 정부 지원 안내</p>
+        <div class="consult-act one">
+          <a class="cbtn cbtn-light" href="#reserve">상담 예약</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="rest" aria-labelledby="rest-title">
+      <figure class="rest-photo" style="margin:0"><img src="site-rest.jpg" alt="햇살 아래 아기를 안은 엄마" width="1600" height="1067"></figure>
+      <div class="rest-txt">
+        <p class="eyebrow">Rest & Recovery</p>
+        <h2 id="rest-title">산모님은 쉬고,<br>아기는 편안하게.</h2>
+        <p>따뜻한 햇살 아래 아기와 함께하는 시간. 그 시간을 온전히 누리시도록 나머지는 저희가 챙깁니다.</p>
+        <p>봄빛은 산모님의 쉼을 먼저 생각합니다.</p>
+      </div>
+    </section>
+
+    <section class="sec sec-soft" id="guide">
+      <div class="wrap">
+        <p class="eyebrow">Guide</p>
+        <h2 class="sec-title">상담부터 관리 시작까지,<br>이렇게 진행됩니다.</h2>
+        <p class="sec-lead">출산 전 미리 상담하시면 관리사님 연결이 수월합니다.</p>
+        <div class="guide">
+          <ol class="flow">
+            <li><small>산모</small><h3>상담 예약</h3><p>출산 예정일을 알려 주세요.</p></li>
+            <li><small>대표</small><h3>1:1 상담</h3><p>가정 상황과 원하는 관리를 듣습니다.</p></li>
+            <li><small>대표</small><h3>지원 여부 확인</h3><p>정부 지원 대상인지 함께 확인합니다.</p></li>
+            <li><small>대표</small><h3>관리사님 연결</h3><p>성향에 맞는 분을 모십니다.</p></li>
+            <li><small>관리사님</small><h3>관리 시작</h3><p>출산 후 댁으로 찾아갑니다.</p></li>
+          </ol>
+          <aside class="facts" aria-label="이용 안내">
+            <h3>이용 안내</h3>
+            <dl>
+              <div><dt>대상</dt><dd>출산 전후 산모와 신생아</dd></div>
+              <div><dt>기간</dt><dd>가정 상황에 맞춰 선택</dd></div>
+              <div><dt>지원</dt><dd>산모·신생아 건강관리 지원 대상 확인</dd></div>
+              <div><dt>지역</dt><dd>경기 남부 일대 (예시)</dd></div>
+            </dl>
+            <p>지원 대상과 본인부담금은 기준이 바뀔 수 있어, 상담 때 최신 기준으로 안내합니다.</p>
+          </aside>
+        </div>
+        <div class="more">
+          <h3 id="faq">자주 묻는 질문</h3>
+          <details><summary>언제 상담하면 좋을까요?</summary><div class="ans"><p>출산 예정일이 정해지면 미리 상담하시는 것을 권합니다. 관리사님 일정을 맞추기 수월합니다.</p></div></details>
+          <details><summary>정부 지원을 받을 수 있나요?</summary><div class="ans"><p>산모·신생아 건강관리 지원사업 대상이면 가능합니다. 대상 여부는 상담 때 함께 확인합니다.</p></div></details>
+          <details><summary>관리사님을 바꿀 수 있나요?</summary><div class="ans"><p>네. 불편한 점이 있으면 말씀해 주세요. 사정을 듣고 다시 연결합니다.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="reserve" id="reserve">
+      <div class="wrap center">
+        <p class="eyebrow">Reservation</p>
+        <h2>아기를 맞을 준비,<br>함께 시작해요.</h2>
+        <p class="sec-lead">상담을 예약하시면 대표가 직접 연락드립니다.</p>
+        <a class="btn" href="#reserve">상담 예약하기 <span aria-hidden="true">↗</span></a>
+        <dl class="reserve-info">
+          <div><dt>Hours</dt><dd>매일 오전 9시 ~ 오후 7시<br>전화·방문 상담</dd></div>
+          <div><dt>Area</dt><dd>경기 남부 일대 (예시)</dd></div>
+          <div><dt>Office</dt><dd>예시 주소 · 실제 업체 아님</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-in">
+        <div>
+          <a class="brand" href="./"><img src="logo.svg" alt="" width="40" height="40"><span>봄빛 <small>산후케어</small></span></a>
+          <p>산모·신생아 방문 산후관리</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul><li><a href="#philosophy">대표 소개</a></li><li><a href="#care">서비스</a></li><li><a href="#guide">이용 안내</a></li></ul>
+        </div>
+        <div>
+          <h3>Design</h3>
+          <p>이 페이지는 로컬핀 마케팅의 디자인 시안입니다.</p>
+          <p>실제 업체가 아니며, 이름·사진·글은 모두 예시입니다.</p>
+        </div>
+      </div>
+      <p class="foot-copy">© 로컬핀 마케팅 디자인 시안</p>
+    </div>
+  </footer>
+
+  <aside class="dock" id="dock" aria-label="상담 예약 안내" hidden>
+    <div class="dock-in">
+      <div class="dock-txt">
+        <p class="dock-label">Private 1:1 Consultation</p>
+        <p class="dock-main">출산 예정일이 정해졌다면,<br class="m-br"> 관리 기간부터 함께 정해 보세요.</p>
+        <p class="dock-trust">대표 직접 상담 <span aria-hidden="true">·</span> 성향 맞춤 연결</p>
+      </div>
+      <div class="dock-act one">
+        <a class="cbtn cbtn-light" href="#reserve">상담 예약하기</a>
+      </div>
+      <button class="dock-x" type="button" aria-label="상담 안내 닫기">✕</button>
+    </div>
+  </aside>
+
+  <script>
+const menuBtn = document.querySelector(".menu-btn"), nav = document.getElementById("nav");
+const setMenu = (open) => { menuBtn.setAttribute("aria-expanded", String(open)); nav.classList.toggle("open", open); };
+menuBtn.addEventListener("click", () => setMenu(menuBtn.getAttribute("aria-expanded") !== "true"));
+nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+
+const dock = document.getElementById("dock");
+let dockClosed = false;
+const dockSeen = { hero: true, reserve: false, consult: false };
+const dockSet = () => {
+  const show = !dockClosed && !dockSeen.hero && !dockSeen.reserve && !dockSeen.consult;
+  dock.hidden = false; dock.classList.toggle("show", show); dock.inert = !show;
+  document.body.classList.toggle("dock-on", show);
+};
+const dockIO = new IntersectionObserver((es) => es.forEach((e) => { dockSeen[e.target.dataset.dock] = e.isIntersecting; }) || dockSet());
+[["hero", ".hero"], ["reserve", "#reserve"], ["consult", ".consult"]].forEach(([k, s]) => { const el = document.querySelector(s); el.dataset.dock = k; dockIO.observe(el); });
+dock.querySelector(".dock-x").addEventListener("click", () => { dockClosed = true; dockSet(); });
+
+const whyCards = [...document.querySelectorAll(".why-col li")];
+const lightMode = matchMedia("(prefers-reduced-motion: no-preference)");
+function whyUpdate() {
+  if (!lightMode.matches) { whyCards.forEach((c) => c.classList.add("on")); return; }
+  const mid = innerHeight / 2; let best = null, dist = Infinity;
+  for (const c of whyCards) { const r = c.getBoundingClientRect(); const d = Math.abs(r.top + r.height / 2 - mid); if (d < dist) { dist = d; best = c; } }
+  whyCards.forEach((c) => c.classList.toggle("on", c === best));
+}
+addEventListener("scroll", whyUpdate, { passive: true }); addEventListener("resize", whyUpdate); whyUpdate();
+
+const heroBox = document.getElementById("heroSlides");
+const heroImgs = [...heroBox.querySelectorAll("img")], heroDots = [...heroBox.querySelectorAll(".hero-dots button")];
+let heroAt = 0, heroHold = false;
+const heroShow = (n) => { heroAt = (n + heroImgs.length) % heroImgs.length; heroImgs.forEach((im, i) => im.classList.toggle("on", i === heroAt)); heroDots.forEach((d, i) => { d.classList.toggle("on", i === heroAt); d.setAttribute("aria-pressed", String(i === heroAt)); }); };
+heroDots.forEach((d, i) => d.addEventListener("click", () => heroShow(i)));
+heroBox.addEventListener("mouseenter", () => { heroHold = true; }); heroBox.addEventListener("mouseleave", () => { heroHold = false; });
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => { if (!heroHold && !document.hidden && scrollY < innerHeight) heroShow(heroAt + 1); }, 6000);
+
+if (matchMedia("(max-width: 900px) and (prefers-reduced-motion: no-preference)").matches && "IntersectionObserver" in window) {
+  const sel = ".sec .eyebrow, .sec .sec-title, .sec .sec-lead, .philo-photo, .philo-body > *, .why-head > *, .care-row figure, .care-txt, .consult-in > *, .rest-photo, .rest-txt > *, .flow li, .facts";
+  const els = [...document.querySelectorAll(sel)].filter((el) => el.getBoundingClientRect().top > innerHeight);
+  const upIO = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); upIO.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  els.forEach((el) => { el.classList.add("m-up"); upIO.observe(el); });
+}
+  </script>
+</body>
+</html>
