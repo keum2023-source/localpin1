@@ -15,6 +15,7 @@ window.LP_PRICES = {
   webBasic:   { name: "홈페이지 + 플레이스 BASIC",   won: 179,  unit: "1회", from: true, sum: 198 },
   placeHome:  { name: "SIGNATURE (홈페이지 + 플레이스 BRANDING)", won: 199, unit: "1회", from: true, sum: 248 },
   allInOne:   { name: "ALL-IN-ONE (홈페이지 + 플레이스 BRANDING + 블로그)", won: 249, unit: "1회", from: true, sum: 287 },
+  placeHomeAd: { name: "SIGNATURE PLUS (SIGNATURE + 검색광고 세팅)", won: 223, unit: "1회", from: true, sum: 277 },
   allInOneAd: { name: "ALL-IN-ONE PLUS (ALL-IN-ONE + 검색광고 세팅)", won: 273, unit: "1회", from: true, sum: 316 },
   // 매달: 정기관리
   basic:      { name: "BASIC",   won: 14.9, unit: "월", minMonths: 1 },
@@ -59,6 +60,7 @@ window.LP_VALUE.placeBlog = [["star", "플레이스 BRANDING 전체", "place"], 
 window.LP_VALUE.webBasic = [["web", "홈페이지 제작 전체", "home"], ["info", "플레이스 BASIC 전체", "placeBasic"]];
 window.LP_VALUE.placeHome = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"]];
 window.LP_VALUE.allInOne = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"]];
+window.LP_VALUE.placeHomeAd = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.LP_VALUE.allInOneAd = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.lpValueItems = k => (window.LP_VALUE[k] || []).map(([ic, name, v]) => [ic, name, typeof v === "string" ? window.lpValueItems(v).reduce((s, x) => s + x[2], 0) : v]);
 window.lpValueTotal = k => window.lpValueItems(k).reduce((s, x) => s + x[2], 0);
