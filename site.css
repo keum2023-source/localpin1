@@ -3234,7 +3234,7 @@ h1, h2, h3, h4, .h2, .lead, p, li, dt, dd, th, td, summary, figcaption, label, s
 .member-perk li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.08); }
 .member-perk li b { color: #fff; font-size: 15px; } .member-perk li > span { color: #b9d3c3; font-size: 14px; white-space: nowrap; }
 .member-perk .mp-ex { margin: 12px 0 0; padding: 14px; border-radius: 12px; background: #fff; color: #2b3a31; font-size: 14.5px; }
-.member-perk .mp-ex b { color: #17603C; font-size: 20px; font-weight: 900; } .member-perk .mp-ex s { margin-left: 6px; color: #8a938e; }
+.member-perk .mp-ex b { color: #17603C; font-size: 20px; font-weight: 900; } .member-perk .mp-ex s { margin-left: 6px; color: #5f6863; }
 .member-perk small { display: block; margin-top: 10px; color: #9fbcab; font-size: 13px; }
 .core-member { margin: 12px 0 0; padding: 10px 14px; border-radius: 10px; background: #fff7d1; color: #4a3d00; font-size: 14px; }
 .core-member b { margin-right: 4px; color: #12402b; }
