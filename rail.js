@@ -48,6 +48,12 @@
     items: ["플레이스 BRANDING 전체", "반응형 원페이지 홈페이지", "블로그 초기 구축 (초기 콘텐츠 2건)", "플레이스 3개월 점검·홈페이지 1개월 보완"],
     note: `로고는 BRANDING 기준(기존 로고 간단 정리 또는 기본형 1종)입니다. 매달 관리(GROWTH+홈페이지 유지관리 월 ${W("growthHome")})는 별도입니다.`, pick: "place+blog+home",
   };
+  const allInOneAd = {
+    label: "올인원+광고", name: "ALL-IN-ONE PLUS · ALL-IN-ONE + 검색광고", key: "allInOneAd", unit: "1회",
+    intro: "세 채널을 같은 메시지로 만들고, 검색광고로 손님이 들어오는 입구까지 함께 세팅합니다.",
+    items: ["ALL-IN-ONE 전체 (홈페이지·플레이스 BRANDING·블로그 초기 구축)", "검색광고 키워드 조사·구조·문구·지역·제외 키워드", "전화·신청 집계 연결 · 2주 뒤 입찰가 조정 1회", "플레이스 3개월 점검·홈페이지 1개월 보완"],
+    note: `광고비는 별도이며 원장님 계정에서 직접 충전합니다. 매달 검색광고 운영은 GROWTH(월 ${W("growth")})에 포함됩니다.`, pick: "place+blog+home",
+  };
   const blogMonthly = n => ({
     label: `월 ${n}건`, name: `블로그 단품 운영 · 월 ${n}건`, key: `blog${n}`, unit: "월",
     intro: n === 4 ? "일주일에 한 편씩 검색 질문에 답하는 글을 쌓습니다." : n === 8 ? "정보성 글과 실제 자료를 바탕으로 한 글을 더 촘촘히 발행합니다." : "다룰 질문이 많은 업종에서 주제 범위를 넓혀 발행합니다.",
@@ -55,7 +61,7 @@
     note: "콘텐츠 제작 중심 상품입니다. 최소 3개월, 이후 1개월씩. 플레이스 관리와 신규 구축·전체 재설계(초기 구축)는 포함되지 않습니다.", pick: "",
   });
   const plans = {
-    place: [placeBranding, placeBlog, placeAd, signature, allInOne, placeBasic],
+    place: [placeBranding, placeBlog, placeAd, signature, allInOne, allInOneAd, placeBasic],
     blog: [
       {
         label: "초기 구축", name: "블로그 초기 구축", key: "blogBuild", unit: "1회",
@@ -72,7 +78,7 @@
         items: ["AI 지역 검색·경쟁 홈페이지 분석", "브랜드 메시지·신뢰 중심 기획", "반응형 원페이지 (기본 최대 8개 섹션)", "모바일 점검·상담 버튼 연결·기본 검색엔진 설정", "공개 전 통합 수정 2회", "납품 후 1개월 보완·경미한 변경 총 2건"],
         note: "자료 확정 후 약 10영업일이며 자료·피드백 상황에 따라 달라질 수 있습니다. 추가 기능은 별도 견적, 도메인·서버 실비 별도입니다.", pick: "home",
       },
-      webBasic, signature, allInOne
+      webBasic, signature, allInOne, allInOneAd
     ],
     growth: [
       {

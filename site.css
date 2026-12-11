@@ -3256,3 +3256,5 @@ h1, h2, h3, h4, .h2, .lead, p, li, dt, dd, th, td, summary, figcaption, label, s
 }
 .fo-row > div, .fo-pieces small, .fo-month small, .member-perk h3, .sa-col li, .sa-flow span { text-wrap: balance; }
 .sa-pillars b { white-space: nowrap; } @media (max-width: 360px) { .sa-pillars b { font-size: 16px; } }
+.offer-card.offer-plus { border-color: var(--accent); }
+.offer-card.offer-plus .flag-badge { background: #ffd84d; color: #12402b; }
