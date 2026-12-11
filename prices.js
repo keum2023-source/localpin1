@@ -7,8 +7,10 @@ window.LP_PRICES = {
   place:      { name: "플레이스 BRANDING",           won: 99,   unit: "1회" },
   blogBuild:  { name: "블로그 초기 구축",            won: 39,   unit: "1회" },
   home:       { name: "홈페이지 제작",               won: 149,  unit: "1회", from: true },
+  searchAd:   { name: "검색광고 세팅",               won: 29,   unit: "1회" },
   // 구축 패키지 (sum = 따로 할 때 합계)
   placeBlog:  { name: "플레이스 BRANDING + 블로그",  won: 119,  unit: "1회", sum: 138 },
+  placeAd:    { name: "플레이스 BRANDING + 검색광고", won: 115, unit: "1회", sum: 128 },
   webBasic:   { name: "홈페이지 + 플레이스 BASIC",   won: 179,  unit: "1회", from: true, sum: 198 },
   placeHome:  { name: "SIGNATURE (홈페이지 + 플레이스 BRANDING)", won: 199, unit: "1회", from: true, sum: 248 },
   allInOne:   { name: "ALL-IN-ONE (홈페이지 + 플레이스 BRANDING + 블로그)", won: 249, unit: "1회", from: true, sum: 287 },
@@ -18,6 +20,7 @@ window.LP_PRICES = {
   premium:    { name: "PREMIUM", won: 59.9, unit: "월", minMonths: 3 },
   // 단품 월 관리·결합 (블로그 단품 = 콘텐츠 제작 중심, 2026-11-16 확정)
   homeCare:   { name: "홈페이지 유지관리", won: 9.9,  unit: "월", minMonths: 1 },
+  searchAdCare: { name: "검색광고 운영",   won: 9.9,  unit: "월", minMonths: 1 },
   blog4:      { name: "블로그 월 4건",     won: 22,   unit: "월", minMonths: 3 },
   blog8:      { name: "블로그 월 8건",     won: 34.9, unit: "월", minMonths: 3 },
   blog12:     { name: "블로그 월 12건",    won: 49.9, unit: "월", minMonths: 3 },
@@ -46,6 +49,9 @@ window.LP_VALUE = {
 window.LP_VALUE.blog4 = [["pen", "블로그 글 월 4건 주제·원고·발행", 400000], ["img", "글마다 본문 이미지 제작", 80000], ["info", "블로그 기본 상태 확인", 50000], ["chart", "방문자·검색어 월간 요약", 50000]];
 window.LP_VALUE.blog8 = [["pen", "블로그 글 월 8건 주제·원고·발행", 800000], ["img", "글마다 본문 이미지 제작", 160000], ["info", "블로그 기본 상태 확인", 50000], ["chart", "방문자·검색어 월간 요약", 50000]];
 window.LP_VALUE.blog12 = [["pen", "블로그 글 월 12건 주제·원고·발행", 1200000], ["img", "글마다 본문 이미지 제작", 240000], ["info", "블로그 기본 상태 확인", 50000], ["chart", "방문자·검색어 월간 요약", 50000]];
+window.LP_VALUE.searchAd = [["search", "AI 활용 지역+업종 키워드 조사·검색량 표", 200000], ["list", "캠페인·광고그룹 구조 설계", 150000], ["pen", "광고 문구·확장 소재 작성 (과장·보장 표현 검토)", 200000], ["info", "노출 지역·시간·매체·제외 키워드 설정", 100000], ["chat", "전화·신청 집계(전환 추적) 연결", 150000], ["chart", "시작 2주 뒤 성과 보고 입찰가 조정 1회", 100000]];
+window.LP_VALUE.searchAdCare = [["chart", "주 1회 입찰가·키워드 점검", 120000], ["search", "돈 새는 검색어·안 쓰는 키워드 정리", 60000], ["pen", "개강·예약 일정이 바뀌면 문구 갱신", 50000], ["list", "월 성과 한 장 보고 (전화·신청 수 포함)", 70000]];
+window.LP_VALUE.placeAd = [["star", "플레이스 BRANDING 전체", "place"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.LP_VALUE.placeBlog = [["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"]];
 window.LP_VALUE.webBasic = [["web", "홈페이지 제작 전체", "home"], ["info", "플레이스 BASIC 전체", "placeBasic"]];
 window.LP_VALUE.placeHome = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"]];

@@ -24,6 +24,12 @@
     items: ["플레이스 BRANDING 전체", "블로그 프로필·브랜드 기본 세팅·카테고리", "고객 질문·키워드 기획·초기 콘텐츠 2건", "플레이스 3개월 기본 점검"],
     note: "매달 글을 발행하는 GROWTH는 별도 선택입니다.", pick: "place+blog",
   };
+  const placeAd = {
+    label: "+검색광고", name: "플레이스 BRANDING + 검색광고", key: "placeAd", unit: "1회",
+    intro: "검색광고를 누른 손님이 정리된 플레이스로 들어오도록 함께 세팅합니다.",
+    items: ["플레이스 BRANDING 전체", "지역+업종 키워드 조사·광고 구조 설계", "광고 문구·확장 소재·노출 지역·제외 키워드", "전화·신청 집계 연결 · 2주 뒤 입찰가 조정 1회"],
+    note: `광고비는 별도이며 원장님 계정에서 직접 충전합니다. 매달 검색광고 운영은 월 ${W("searchAdCare")} 별도입니다.`, pick: "place",
+  };
   const webBasic = {
     label: "+BASIC", name: "홈페이지 + 플레이스 BASIC", key: "webBasic", unit: "1회",
     intro: "홈페이지를 만들면서 플레이스 기본 정보도 함께 정리합니다.",
@@ -49,7 +55,7 @@
     note: "콘텐츠 제작 중심 상품입니다. 최소 3개월, 이후 1개월씩. 플레이스 관리와 신규 구축·전체 재설계(초기 구축)는 포함되지 않습니다.", pick: "",
   });
   const plans = {
-    place: [placeBranding, placeBlog, signature, allInOne, placeBasic],
+    place: [placeBranding, placeBlog, placeAd, signature, allInOne, placeBasic],
     blog: [
       {
         label: "초기 구축", name: "블로그 초기 구축", key: "blogBuild", unit: "1회",
