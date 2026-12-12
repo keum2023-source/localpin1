@@ -22,22 +22,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="site.css?v=261211f">
+<link rel="stylesheet" href="site.css?v=261212">
+<link rel="stylesheet" href="b.css?v=261212">
 </head>
 <body data-rail="place">
 
-<header class="top">
+<header class="top x-dk">
   <div class="wrap">
     <a class="logo" href="./" aria-label="로컬핀 마케팅 홈">
       <img class="logo-mark" src="logo-mark.png" alt="" width="34" height="34"><svg class="logo-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Z" fill="var(--accent)"/><circle cx="12" cy="9" r="2.6" fill="var(--mint)"/></svg>
       로컬핀 마케팅
     </a>
     <nav class="svc-nav" aria-label="서비스">
+      <a href="./#owner">로컬핀 소개</a>
+      <a href="homepage.html">홈페이지</a>
       <a href="place.html" aria-current="page">플레이스</a>
       <a href="blog.html">블로그</a>
-      <a href="homepage.html">홈페이지</a>
-      <a href="growth.html">GROWTH</a>
-      <a href="guide.html#packages">상품·패키지</a>
+      <a href="./#portfolio">작업물</a>
+      <a href="cart.html">상품·패키지</a>
     </nav>
     <a class="btn btn-primary btn-sm" href="./?pick=place#contact">무료 브랜드 진단 신청</a>
   </div>
@@ -45,16 +47,17 @@
 
 <main>
   <!-- 첫 화면: 무엇을, 얼마에 -->
-  <section class="d-hero">
+  <section class="d-hero x-dk">
     <div class="wrap">
       <div>
-        <a class="back" href="./#services">← 전체 서비스</a>
+        <a class="back" href="./#channels">← 전체 서비스</a>
         <div class="eyebrow">서비스 01 · 네이버 플레이스 브랜딩</div>
         <p class="s3-bubble d-bubble"><b>1:1 맞춤 플레이스</b> · 기본 정비부터 전문 브랜딩까지</p>
         <h1>검색되는 사업장에서,<br><span class="g">선택받을 이유</span>가 보이는 <em class="hl">브랜드</em>로.</h1>
         <p class="sub"><b>플레이스는 지역 고객이 우리 사업장을 처음 만나는 곳입니다.</b> 검색 결과에 이름이 보이는 것만으로는 선택받기 어렵습니다.</p>
         <p class="sub">지역 검색과 주변 업체를 정리해 살펴보고, 원장님의 경력과 강점이 <span class="mark">플레이스 첫 화면</span>에 보이도록 만듭니다.</p>
         <div class="micro"><span>브랜드 진단 무료</span><span>계정 비밀번호 필요 없음</span><span>전국 비대면</span></div>
+        <div class="lpc-row"><span>바로 담기</span><button class="lpc-add" data-cart="brand">BRANDING 99만원 담기</button><button class="lpc-add" data-cart="basic">BASIC 49만원 담기</button><button class="lpc-add" data-cart="ad">검색광고 세팅 29만원 담기</button></div>
       </div>
       <aside class="price-card" aria-label="요금">
         <span class="pc-k">처음 한 번 · 플레이스 BRANDING</span>
@@ -71,6 +74,41 @@
         <p class="pc-note"><span>홈페이지도 함께라면 SIGNATURE <span data-p="placeHome">199만원부터</span></span><span>블로그도 함께라면 BRANDING + 블로그 <span data-p="placeBlog">119만원</span></span><span>검색광고도 함께라면 BRANDING + 검색광고 <span data-p="placeAd">115만원</span></span></p>
         <a class="difference-jump" href="#difference">다른 견적과 비교할 기준 보기 ↓</a>
       </aside>
+    </div>
+  </section>
+
+  <section class="x-tl" id="timeline"><div class="wrap"><div class="x-tl-head"><div><span>제작 과정 한눈에</span><h2>신청부터 세팅 완료까지, 이렇게 진행됩니다.</h2></div><div class="x-tl-total"><b>약 2주</b>신청부터 세팅 완료까지</div></div><ol class="x-tl-steps"><li><i>01</i><b>무료 브랜드 진단</b><em>무료 · 신청 후</em><span>공개된 온라인 정보를 AI로 정리하고 로컬핀이 검토해 고칠 순서를 안내합니다</span></li><li><i>02</i><b>자료 확인·서면 견적</b><em>최대 30분</em><span>부족한 자료만 여쭤보고 범위·금액·일정을 서면으로 드립니다</span></li><li class="x-me"><i>03</i><b>계약·제작·세팅</b><em>약 10일</em><span>이미지·소개 글·기본 정보·톡톡 문의를 만들어 올립니다</span></li><li><i>04</i><b>2주 점검</b><em>세팅 2주 뒤</em><span>조회수와 문의 변화를 확인하고 필요한 곳을 고칩니다</span></li><li><i>05</i><b>무상 기본 점검</b><em>BASIC 1개월 · BRANDING 3개월</em><span>월 1회 상태 확인과 경미한 변경</span></li></ol><p class="x-tl-note">기간은 플레이스만 진행할 때 기준이며, 자료·피드백 상황에 따라 달라질 수 있습니다. 홈페이지와 함께하는 SIGNATURE는 자료 확정 후 약 2~3주입니다.</p></div></section>
+
+  <section id="industry" class="tinted">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">이런 분들을 브랜딩합니다</div>
+        <h2 class="h2">‘누가 하느냐’로 고르는 곳이라면, 원장님이 브랜드입니다.</h2>
+        <p class="lead">손님이 원장·대표를 보고 결정하는 업종이라면 모두 가능합니다.</p>
+      </div>
+      <div class="who-chips">
+        <span class="v">✓ 요양보호사교육원 <small>직접 운영</small></span>
+        <span class="v">✓ 산후관리·돌봄 <small>마케팅 총괄</small></span>
+        <span>방문요양센터</span><span>평생교육원·학원</span><span>상담·심리센터</span><span>필라테스·뷰티</span><span>세무·법무 사무소</span>
+      </div>
+
+      <h3 class="pains-title">원장·대표님들이 자주 하시는 말씀</h3>
+      <div class="pains three">
+        <div class="pain"><b>“경력은 자신 있는데, 플레이스엔 하나도 안 보여요”</b><span>원장님의 경력과 자격이 손님 눈에 보이지 않으면 가격만 비교됩니다.</span></div>
+        <div class="pain"><b>“플레이스, 블로그, 홈페이지가 다 따로 놀아요”</b><span>곳마다 말이 다르면 같은 업체인지조차 헷갈립니다.</span></div>
+        <div class="pain"><b>“대행사에 맡겼는데 제 이야기는 없더라고요”</b><span>업종 공통 원고로는 원장님만의 강점이 전달되지 않습니다.</span></div>
+      </div>
+
+        <div class="bs-why" id="why-brand">
+                  <h3>원장이 브랜드가 되면, 업체의 신뢰는 저절로 따라옵니다.</h3>
+          <ol class="bs-chain">
+            <li><b>브랜드가 보인다</b><span>로고로 첫인상, 이어서 원장의 얼굴·경력·자격.</span></li>
+            <li><b>원장을 믿는다</b><span>“이 사람이라면 맡겨도 되겠다.”</span></li>
+            <li><b>업체를 믿는다</b><span>원장에 대한 믿음이 업체 전체로 번집니다.</span></li>
+            <li><b>연락한다</b><span>가격이 아니라 ‘사람’을 보고 고릅니다.</span></li>
+          </ol>
+          <p class="bs-conc">그래서 플레이스도, 블로그도, 홈페이지도 업체 소개가 아니라 <b>원장님을 보여주는 곳</b>이어야 합니다.</p>
+        </div>
     </div>
   </section>
 
@@ -91,6 +129,26 @@
     </div>
   </section>
 
+  <section id="journey" class="tinted">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">고객 선택 과정</div>
+        <h2 class="h2">고객이 발견하고, 신뢰하고, 선택하는 과정.</h2>
+        <p class="lead">지역 고객은 플레이스, 홈페이지, 블로그 등 여러 접점에서 사업장 정보를 확인합니다. 로컬핀은 각 채널이 같은 전문성과 신뢰를 전하도록 연결합니다.</p>
+      </div>
+      <div class="rn-sec-box">
+        <ol class="rn-sec-chain rn-sec-c4">
+          <li><div class="rn-sec-top"><i class="rn-sec-n">1</i><span class="chip">핵심 구축</span></div><span class="rn-sec-tag">DISCOVER · 발견</span><b>네이버 플레이스</b><span class="rn-sec-desc">지역 검색에서 고객이 처음 만나는 접점입니다.</span><p class="rn-sec-pts">기본 정보 · 대표 이미지 · 소개글 · 서비스 · 문의 동선</p></li>
+          <li><div class="rn-sec-top"><i class="rn-sec-n">2</i><span class="chip">핵심 구축</span></div><span class="rn-sec-tag">TRUST · 신뢰</span><b>홈페이지</b><span class="rn-sec-desc">원장님의 전문성, 서비스 차별점, 운영 방식을 확인하는 곳입니다.</span><p class="rn-sec-pts">브랜드 홈페이지 · 모바일 최적화 · 상담 연결</p></li>
+          <li><div class="rn-sec-top"><i class="rn-sec-n">3</i></div><span class="rn-sec-tag">ENGAGE · 관심</span><b>블로그</b><span class="rn-sec-desc">고객 질문에 답하고, 전문 정보를 꾸준히 전합니다.</span><p class="rn-sec-pts">질문 분석 · 콘텐츠 전략 · 꾸준한 업데이트</p></li>
+          <li class="rn-sec-end"><div class="rn-sec-top"><i class="rn-sec-n">4</i></div><span class="rn-sec-tag">CONTACT · 문의</span><b>전화·예약·문의 폼</b><span class="rn-sec-desc">충분히 확인한 고객이 쉽게 연락하도록 합니다.</span><p class="rn-sec-pts">버튼 · 연락처 · 예약 링크 · 문의 동선 점검</p></li>
+        </ol>
+        <p class="rn-sec-conc"><b>플레이스는 발견되는 곳, 홈페이지는 신뢰를 확인하는 곳, 블로그는 그 신뢰를 계속 쌓는 곳입니다.</b></p>
+        <p class="rn-sec-sub">손님마다 보는 순서는 다릅니다. 처음부터 모든 채널을 맡기실 필요 없이, 진단에서 지금 가장 약한 접점부터 안내합니다. <a href="./#channels">채널별 작업 범위·비용 보기 ↓</a></p>
+      </div>
+    </div>
+  </section>
+
   <!-- 2. 고객이 보는 첫인상 -->
   <section class="tinted">
     <div class="wrap">
@@ -107,20 +165,128 @@
   </section>
 
   <!-- 3. AI 지역·경쟁 환경 분석 -->
-  <section id="analysis">
+  <section id="system">
     <div class="wrap">
       <div class="sec-head">
-        <div class="eyebrow">AI 지역·경쟁 환경 분석 · 플레이스 BRANDING</div>
+        <div class="eyebrow">LOCALPIN AI BRAND SYSTEM</div>
         <h2 class="h2">AI는 분석하고, 로컬핀은 실행합니다.</h2>
-        <p class="lead">지역 검색 결과와 주변 업체 공개 정보를 정리해, 우리 사업장이 강조해야 할 서비스를 찾습니다. 그 결과를 플레이스 소개글과 이미지 구성에 반영합니다.</p>
+        <p class="lead">검색 결과·주변 업체 공개 정보·원장님 자료를 AI로 정리하고, 로컬핀이 직접 검토해 실제 작업에 반영합니다. AI가 만든 내용을 그대로 올리지 않습니다.</p>
       </div>
-      <div class="do-grid">
-        <div class="do"><b>무엇을 보나요</b><span>우리 지역에서 고객이 어떤 말로 검색하는지, 검색 결과에 어떤 업체가 어떻게 보이는지 봅니다.</span></div>
-        <div class="do"><b>어떤 자료로 보나요</b><span>네이버 지역 검색 결과, 그 지역 동종 업체의 플레이스·블로그·홈페이지 공개 정보, 원장님이 주신 자료를 씁니다.</span></div>
-        <div class="do"><b>로컬핀이 하는 일</b><span>AI로 자료를 모아 정리·비교합니다. 로컬핀이 그 결과를 직접 검토해 우리 사업장이 앞세울 서비스와 문장을 고릅니다.</span></div>
-        <div class="do"><b>원장님이 얻는 것</b><span>주변 업체와 다른 점이 담긴 소개글과 이미지 구성, 그리고 무엇부터 고칠지 정리된 순서입니다.</span></div>
+      <div class="rn-sec-box rn-sys3">
+        <ol class="rn-sec-chain rn-sec-c3">
+          <li><div class="rn-sec-top"><i class="rn-sec-n">1</i><span class="chip">무료 진단</span></div><span class="rn-sec-tag">STEP 01 · ANALYZE</span><b>AI 분석</b><span class="rn-sec-desc">지역 검색, 그 지역 동종 업체, 우리 채널의 지금 상태를 정리하고 무엇부터 고칠지 순서를 알려드립니다.</span><p class="rn-sec-pts">지역 검색 환경 · 경쟁업체 비교 · 채널 상태 진단</p></li>
+          <li><div class="rn-sec-top"><i class="rn-sec-n">2</i><span class="chip">구축</span></div><span class="rn-sec-tag">STEP 02 · BUILD</span><b>로컬핀 브랜드 구축</b><span class="rn-sec-desc">필요한 자료만 받아, 로컬핀이 검토한 내용으로 플레이스·홈페이지·블로그를 만듭니다.</span><p class="rn-sec-pts">분석 기반 구축 · 고객 질문 콘텐츠 · 확인은 필요할 때만 30분</p></li>
+          <li class="rn-sec-end"><div class="rn-sec-top"><i class="rn-sec-n">3</i><span class="chip">월 관리</span></div><span class="rn-sec-tag">STEP 03 · GROW</span><b>AI 기반 성장관리</b><span class="rn-sec-desc">매달 점검하고, 개선 제안과 2쪽 PDF 브리핑으로 정리해 드립니다.</span><p class="rn-sec-pts">월 점검 · 개선 제안 · PDF 브리핑 (GROWTH 이상)</p></li>
+        </ol>
+        <p class="rn-sec-conc"><b>AI가 정리하고, 로컬핀이 검토·실행합니다.</b> 분석은 AI의 도움을 받고, 판단과 제작은 사람이 직접 합니다.</p>
       </div>
-      <p class="note" style="margin-top:14px">AI가 자료를 정리·분석하고, 로컬핀이 직접 검토해 실제 작업에 반영합니다. 자동으로 글을 올리거나 순위를 바꾸는 방식이 아닙니다.</p>
+
+      <details class="rn-index-fold rn-sys-fold">
+        <summary>AI가 하는 일 6가지 <span>펼쳐 보기</span></summary>
+        <div class="rn-fold-body">
+        <div class="rn-sec-group">
+          <div class="rn-sec-ghead"><span class="chip">AI 분석</span><p><b>AI가 자료를 정리합니다.</b> 검색 결과, 주변 업체, 우리 채널의 지금 상태를 봅니다.</p></div>
+          <div class="rn-index-sys">
+            <details class="rn-index-sc">
+              <summary><span class="rn-index-no">01</span><b>지역 검색 환경 분석<span class="rn-sec-en">(AI LOCAL SEARCH)</span></b><span class="rn-index-one">우리 동네 고객이 어떤 말로 찾는지 확인합니다.</span><i>자세히 보기</i></summary>
+              <dl>
+                <div><dt>무엇을 보나</dt><dd>지역·업종 검색에서 어떤 업체가 먼저 보이는지, 고객이 쓰는 검색어</dd></div>
+                <div><dt>어떤 자료로</dt><dd>네이버 지역 검색 결과, 업종 검색어</dd></div>
+                <div><dt>로컬핀이 하는 일</dt><dd>AI가 검색 결과와 검색어를 정리하고, 로컬핀이 우리 사업장에 맞는 핵심 검색어를 고릅니다.</dd></div>
+                <div><dt>원장님이 얻는 것</dt><dd>플레이스 소개글과 홈페이지 문장에 넣을 검색어 기준</dd></div>
+              </dl>
+            </details>
+            <details class="rn-index-sc">
+              <summary><span class="rn-index-no">02</span><b>지역 경쟁업체 비교<span class="rn-sec-en">(AI COMPETITOR ANALYSIS)</span></b><span class="rn-index-one">그 지역 동종 업체와 비교해 우리만의 차이를 찾습니다.</span><i>자세히 보기</i></summary>
+              <dl>
+                <div><dt>무엇을 보나</dt><dd>주변 동종 업체가 무엇을 강조하고, 무엇을 빠뜨렸는지</dd></div>
+                <div><dt>어떤 자료로</dt><dd>그 지역 동종 업체의 플레이스·블로그·홈페이지 공개 정보</dd></div>
+                <div><dt>로컬핀이 하는 일</dt><dd>AI가 공개 정보를 표로 정리하고, 로컬핀이 겹치는 말과 비어 있는 자리를 찾습니다.</dd></div>
+                <div><dt>원장님이 얻는 것</dt><dd>우리 사업장이 강조해야 할 서비스와 차별점</dd></div>
+              </dl>
+            </details>
+            <details class="rn-index-sc">
+              <summary><span class="rn-index-no">03</span><b>채널 상태 진단<span class="rn-sec-en">(AI BRAND DIAGNOSIS)</span></b><span class="rn-index-one">플레이스·홈페이지·블로그의 지금 상태를 점검합니다.</span><i>자세히 보기</i></summary>
+              <dl>
+                <div><dt>무엇을 보나</dt><dd>기본 정보, 대표 이미지, 소개글, 문의 동선, 최근 업데이트</dd></div>
+                <div><dt>어떤 자료로</dt><dd>플레이스 공개 정보, 홈페이지·블로그 화면, 원장님이 주신 자료</dd></div>
+                <div><dt>로컬핀이 하는 일</dt><dd>AI가 빠진 항목을 정리하고, 로컬핀이 고객 입장에서 다시 확인해 순서를 정합니다.</dd></div>
+                <div><dt>원장님이 얻는 것</dt><dd>무엇부터 고칠지 정리된 개선 우선순위</dd></div>
+              </dl>
+            </details>
+          </div>
+        </div>
+        <div class="rn-sec-group">
+          <div class="rn-sec-ghead"><span class="chip dark">로컬핀 실행·관리</span><p><b>로컬핀이 검토해 실제 결과물로 만듭니다.</b> 만든 뒤에도 매달 점검하며 관리합니다.</p></div>
+          <div class="rn-index-sys">
+            <details class="rn-index-sc">
+              <summary><span class="rn-index-no">04</span><b>분석 기반 브랜드 구축<span class="rn-sec-en">(AI BRAND BUILDING)</span></b><span class="rn-index-one">분석 결과를 소개글·이미지·홈페이지 구성에 반영합니다.</span><i>자세히 보기</i></summary>
+              <dl>
+                <div><dt>무엇을 보나</dt><dd>원장님의 경력·운영 방식 중 고객이 믿을 수 있는 근거</dd></div>
+                <div><dt>어떤 자료로</dt><dd>앞의 분석 결과, 원장님이 주신 경력·자격·사진 자료</dd></div>
+                <div><dt>로컬핀이 하는 일</dt><dd>AI로 문장 후보와 구성안을 정리하고, 로컬핀이 직접 고르고 다듬어 제작합니다.</dd></div>
+                <div><dt>원장님이 얻는 것</dt><dd>같은 이야기로 맞춘 플레이스 소개글·이미지·홈페이지</dd></div>
+              </dl>
+            </details>
+            <details class="rn-index-sc">
+              <summary><span class="rn-index-no">05</span><b>고객 질문 기반 콘텐츠 기획<span class="rn-sec-en">(AI CONTENT INTELLIGENCE)</span></b><span class="rn-index-one">고객이 실제로 묻는 질문으로 블로그·소식 주제를 정합니다.</span><i>자세히 보기</i></summary>
+              <dl>
+                <div><dt>무엇을 보나</dt><dd>고객이 자주 묻는 질문, 계절·일정별 관심사</dd></div>
+                <div><dt>어떤 자료로</dt><dd>원장님이 받은 상담 질문, 업종 검색어, 블로그·플레이스 통계</dd></div>
+                <div><dt>로컬핀이 하는 일</dt><dd>AI가 질문을 묶어 주제 후보를 만들고, 로컬핀이 업장에 맞는 주제만 골라 씁니다.</dd></div>
+                <div><dt>원장님이 얻는 것</dt><dd>고객 질문에 답하는 블로그 글과 플레이스 소식</dd></div>
+              </dl>
+            </details>
+            <details class="rn-index-sc">
+              <summary><span class="rn-index-no">06</span><b>AI 기반 성장관리<span class="rn-sec-en">(AI GROWTH INTELLIGENCE)</span></b><span class="rn-index-one">매달 점검하고, 개선 제안과 PDF 브리핑으로 정리합니다.</span><i>자세히 보기</i></summary>
+              <dl>
+                <div><dt>무엇을 보나</dt><dd>이번 달 작업, 플레이스·블로그 통계 변화, 주변 업체 변화</dd></div>
+                <div><dt>어떤 자료로</dt><dd>플레이스·블로그 통계, 네이버 검색 결과, 경쟁업체 공개 정보</dd></div>
+                <div><dt>로컬핀이 하는 일</dt><dd>AI가 숫자와 변화를 정리하고, 로컬핀이 다음 달에 할 일을 정합니다.</dd></div>
+                <div><dt>원장님이 얻는 것</dt><dd>월 점검, 개선 제안, 2쪽 PDF 브랜드 브리핑 (GROWTH 이상)</dd></div>
+              </dl>
+            </details>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="rn-index-fold rn-sys-fold" id="diagnosis">
+        <summary>무료 진단부터 제작까지 6단계 <span>펼쳐 보기</span></summary>
+        <div class="rn-fold-body">
+        <div class="rn-sec-box rn-sec-dg rn-dg6">
+          <p class="rn-dg-total"><b>LOCALPIN BRAND PROCESS</b><span>총 6단계</span></p>
+          <div class="rn-dg-phase"><span class="chip">PHASE 01</span><b>AI 브랜드 진단</b><small>1~3단계 · 무료 · 공개 정보부터 먼저 봅니다</small></div>
+          <ol class="rn-sec-chain rn-sec-c3">
+            <li><div class="rn-sec-top"><i class="rn-sec-n">01</i></div><b>온라인 정보 확인</b><span class="rn-sec-desc">플레이스·홈페이지·블로그와 검색 결과를 먼저 살펴봅니다.</span></li>
+            <li><div class="rn-sec-top"><i class="rn-sec-n">02</i></div><b>AI 사전 진단</b><span class="rn-sec-desc">AI로 정리한 내용을 로컬핀이 직접 검토합니다.</span></li>
+            <li><div class="rn-sec-top"><i class="rn-sec-n">03</i></div><b>개선 우선순위</b><span class="rn-sec-desc">무엇부터 고치면 좋을지 순서대로 알려드립니다.</span></li>
+          </ol>
+          <div class="rn-dg-link" role="presentation"><span class="rn-dg-linkt"><i aria-hidden="true">03 → 04</i>진단 결과를 바탕으로 제작을 진행합니다.</span><span class="rn-dg-head" aria-hidden="true"></span></div>
+          <div class="rn-dg-phase"><span class="chip dark">PHASE 02</span><b>브랜드 제작</b><small>4~6단계 · 맡길 범위를 정하신 뒤 시작합니다</small></div>
+          <ol class="rn-sec-chain rn-sec-c3">
+            <li><div class="rn-sec-top"><i class="rn-sec-n">04</i></div><b>고객 확인</b><span class="rn-sec-desc">공개 정보로 알 수 없는 것만 여쭤봅니다. 필요할 때 최대 30분입니다.</span></li>
+            <li><div class="rn-sec-top"><i class="rn-sec-n">05</i></div><b>제작 자료 수집</b><span class="rn-sec-desc">경력·자격·사진처럼 제작에 필요한 자료만 요청합니다.</span></li>
+            <li class="rn-sec-end"><div class="rn-sec-top"><i class="rn-sec-n">06</i></div><b>브랜드 구축</b><span class="rn-sec-desc">합의한 범위대로 플레이스·홈페이지·블로그를 만듭니다.</span></li>
+          </ol>
+          <p class="rn-dg-conc"><b>AI로 진단하고, 필요한 자료만 확인한 뒤, 로컬핀이 구축합니다.</b></p>
+        </div>
+        <div class="rn-sec-ex">
+          <div class="rn-sec-exhead"><h3>확인한 내용이 이렇게 바뀝니다.</h3><span class="chip">예시</span></div>
+          <p class="rn-sec-exnote">업종별로 자주 보이는 경우를 정리한 예시입니다. 실제 진단 결과는 사업장마다 다릅니다.</p>
+          <div class="rn-sec-exgrid">
+            <article><span class="rn-sec-exk">요양보호사교육원 · 플레이스</span><div class="rn-sec-bad"><small>확인한 문제</small><p>첫 사진이 간판 사진뿐입니다.</p></div><i class="rn-sec-exarr" aria-hidden="true">↓</i><div class="rn-sec-good"><small>개선 방향</small><p>원장 프로필·과정 안내·개강 일정 이미지로 첫 5장을 구성합니다.</p></div></article>
+            <article><span class="rn-sec-exk">요양보호사교육원 · 홈페이지</span><div class="rn-sec-bad"><small>확인한 문제</small><p>지난 개강 일정이 그대로 남아 있습니다.</p></div><i class="rn-sec-exarr" aria-hidden="true">↓</i><div class="rn-sec-good"><small>개선 방향</small><p>기수·날짜를 플레이스 소식과 같은 날 갱신합니다.</p></div></article>
+            <article><span class="rn-sec-exk">산후관리 · 플레이스 소개글</span><div class="rn-sec-bad"><small>확인한 문제</small><p>‘친절·꼼꼼’ 같은 말뿐이라 다른 업체와 차이가 보이지 않습니다.</p></div><i class="rn-sec-exarr" aria-hidden="true">↓</i><div class="rn-sec-good"><small>개선 방향</small><p>관리사 교육 과정, 위생 관리 방식, 바우처 본인부담금 안내를 앞에 둡니다.</p></div></article>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <div class="bs-cta rn-sec-cta">
+        <p>진단은 무료입니다. 플레이스 주소만 보내주셔도 무엇부터 바꿀지 알려드립니다.<small>공개된 정보를 먼저 보고, 부족한 것만 여쭤봅니다.</small></p>
+        <a class="btn btn-primary" href="./#contact">우리 사업장 브랜드 진단받기</a>
+      </div>
     </div>
   </section>
 
@@ -432,6 +598,104 @@
   </section>
 
   <!-- 7-2. 실제 수행 사례: 무엇을 바꿨나 -->
+  <section id="cases-place">
+    <div class="wrap">
+      <div class="difference-poster rn-pf-poster">
+        <span class="difference-part">PORTFOLIO / LOCALPIN</span>
+        <span class="difference-overline">포트폴리오</span>
+        <h2>직접 운영하고,<br><em>홍보 마케팅을 총괄 운영하며</em><br>만든 결과물입니다.</h2>
+        <p>로컬핀 대표가 직접 기획하고 만든 플레이스 이미지와 홈페이지입니다. 지금 실제로 쓰이는 화면을 그대로 보여드립니다.</p>
+        <div class="difference-numbers"><div><strong>2곳</strong><span>직접 운영·홍보 마케팅 총괄 사업장</span></div><div><strong>3채널</strong><span>플레이스·홈페이지·블로그를 같은 이야기로</span></div></div>
+      </div>
+      <div class="bs-grid">
+        <div class="bs-story">
+          <span class="chip">산후관리 · 홍보·마케팅 총괄 사례</span>
+          <p class="bs-q">“처음 플레이스는 <br><span class="mark">텅 빈 깡통</span>이었습니다.”</p>
+          <p>플레이스엔 <b class="dim">사진 몇 장, 주소, 전화번호</b>가 전부. <br>손님은 보고도 그냥 지나갔습니다.</p>
+          <p>로고로 브랜드를 세우고, 대표원장의 15년 경력과 상담 방식을 <br><b>플레이스·블로그·홈페이지에 같은 이야기로</b> 담았습니다.</p>
+          <p class="bs-result">업체가 아니라 <span class="mark">원장이 보이기 시작하자</span>, <br>손님이 먼저 믿고 연락하기 시작했습니다.</p>
+        </div>
+        <div class="bs-compare">
+          <p class="bs-ctitle">손님이 가장 먼저 보는 <b>플레이스</b>부터</p>
+          <figure class="bs-phone before">
+            <figcaption class="bs-label">세팅 전</figcaption>
+            <div class="np">
+              <div class="np-name">사임당 홈케어 수원지사</div>
+              <div class="np-meta">산후도우미</div>
+              <div class="np-photos"><div class="np-ph">음식 사진</div><div class="np-ph">아기 사진</div></div>
+              <div class="np-btns"><span>출발</span><span>도착</span><span>공유</span></div>
+              <ul class="np-info"><li>📍 주소</li><li>📞 전화번호</li><li class="dim">누가 하는 곳인지 안내 없음</li></ul>
+            </div>
+            <p class="bs-cap">누가 하는 곳인지 모름<br>→ 가격·거리만 비교</p>
+          </figure>
+          <span class="bs-arrow" aria-hidden="true">→</span>
+          <figure class="bs-phone after">
+            <figcaption class="bs-label">세팅 후 · 실제 화면</figcaption>
+            <div class="np">
+              <div class="np-name">사임당 홈케어 수원지사</div>
+              <div class="np-meta">산후도우미 · 리뷰 215</div>
+              <div class="np-slider">
+                <div class="np-track" tabindex="0" aria-label="실제 플레이스 이미지, 옆으로 넘겨 보기">
+                  <div class="np-slide"><img src="sd-place-1.jpg" alt="첫 사진: 사임당 홈케어 수원지사 브랜드 로고 이미지"></div>
+                  <div class="np-slide"><img src="sd-place-2.jpg" alt="상담은 대표원장이 직접 합니다: 1:1 상담 안내와 대표 사진" loading="lazy"></div>
+                  <div class="np-slide"><img src="sd-place-3.jpg" alt="실제 네이버 예약 화면, 예약자 정보는 가림" loading="lazy"></div>
+                  <div class="np-slide"><img src="sd-place-4.jpg" alt="소중한 시작을 위한 품격 있는 돌봄, 브랜드 대표 이미지" loading="lazy"></div>
+                  <div class="np-slide"><img src="sd-place-5.jpg" alt="대표 인사와 경력·자격 소개 이미지" loading="lazy"></div>
+                </div>
+                <div class="np-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="np-btns"><span class="on">예약</span><span>톡톡</span><span>전화</span></div>
+              <ul class="np-info"><li class="hl">✓ 첫 사진은 브랜드 로고로</li><li class="hl">✓ 대표원장 직접 1:1 상담 안내</li><li class="hl">✓ 실제 예약 화면으로 믿음 주기</li></ul>
+            </div>
+            <p class="bs-cap">“제대로 된 곳이구나, 이 원장님이 운영하는 업체라면”<br>→ 비교를 멈추고 예약</p>
+          </figure>
+        </div>
+      </div>
+      <p class="note bs-recon">세팅 전 화면은 당시 모습을 이해하기 쉽게 다시 그린 것입니다. 세팅 후 이미지는 실제 플레이스에 올라가 있는 이미지입니다.</p>
+
+      <div class="bs-same">
+        <h3>같은 로고, 같은 대표 이야기를 <span>플레이스·블로그·홈페이지</span> 모두에.</h3>
+      </div>
+      <div class="bs-strip three">
+        <figure><img src="sd-place-1.jpg" alt="사임당 홈케어 수원지사 브랜드 로고 이미지" loading="lazy"><figcaption><b>브랜드 로고 · 플레이스 첫 사진</b>있던 로고는 정리해 쓰고, 없으면 기본형 로고 1종을 만듭니다.</figcaption></figure>
+        <figure><img src="sd-place-5.jpg" alt="사임당 홈케어 수원지사 대표 소개 이미지" loading="lazy"><figcaption><b>대표원장 이야기</b>15년 경력과 약속을 한 장에. 블로그 글도 이 이야기로 씁니다.</figcaption></figure>
+        <figure><img src="work-saimdang-2611.jpg" alt="사임당 홈케어 수원지사 홈페이지 첫 화면" loading="lazy" style="object-position:left top"><figcaption><b>홈페이지 첫 화면</b>같은 로고와 같은 약속, “대표원장 직접 1:1 상담”으로 첫 화면을 엽니다.</figcaption></figure>
+      </div>
+
+      <details class="rn-index-fold">
+        <summary>플레이스에서 실제로 바꾼 것 <span>펼쳐 보기</span></summary>
+      <div class="cs-ba">
+        <div>
+          <h4>산후관리 분야 홍보·마케팅 총괄 · 무엇을 바꿨나</h4>
+          <ul class="chg">
+            <li><s>사무실 외관 위주 사진</s><span>누가 운영하는지 보이는 사진</span></li>
+            <li><s>문의는 전화 한 가지</s><span>예약·톡 상담까지 바로 연결</span></li>
+          </ul>
+        </div>
+        
+      </div>
+      <p class="note" style="margin-top:12px">구체적으로 무엇을 어떤 순서로 바꿀지는 무료 브랜드 진단에서 원장님 업장에 맞춰 알려 드립니다.</p>
+      </details>
+
+      
+
+      <div class="dsg-teaser">
+        <div class="dsg-teaser-head"><div><span class="chip">디자인 고르기</span><h3>우리 업종에 맞는 디자인을 미리 골라 보세요</h3><p>로컬핀이 만든 디자인 시안입니다(가상 업체 예시). 마음에 드는 스타일을 고르면 그 느낌으로 우리 사업장에 맞게 새로 만듭니다. 원하시는 디자인이 따로 있다면 언제든지 가져오세요. 최대한 반영해서 만들어 드립니다.</p></div><a class="btn btn-primary" href="homepage.html#designs">디자인 더 보기 →</a></div>
+        <div class="dsg-teaser-grid">
+          <a href="homepage.html#designs"><img src="gal-ondam-pc.webp" alt="시안 A · 방문요양 홈페이지 디자인 시안 첫 화면" width="1440" height="900" loading="lazy" decoding="async"><span><b>시안 A · 방문요양</b>사진 가득·따뜻한 형</span></a>
+          <a href="homepage.html#designs"><img src="gal-maeumsup-pc.webp" alt="시안 B · 심리상담 홈페이지 디자인 시안 첫 화면" width="1440" height="900" loading="lazy" decoding="async"><span><b>시안 B · 심리상담</b>아치 사진·여백형</span></a>
+          <a href="homepage.html#designs"><img src="gal-haesol-pc.webp" alt="시안 C · 평생교육원 홈페이지 디자인 시안 첫 화면" width="1440" height="900" loading="lazy" decoding="async"><span><b>시안 C · 평생교육원</b>남색·굵은 제목형</span></a>
+          <a href="homepage.html#designs"><img src="gal-bombit-pc.webp" alt="시안 D · 산후도우미 홈페이지 디자인 시안 첫 화면" width="1440" height="900" loading="lazy" decoding="async"><span><b>시안 D · 산후도우미</b>둥근 사진·분홍형</span></a>
+        </div>
+      </div>
+
+      <div class="bs-cta">
+        <p>우리 사업장은 지금 ‘세팅 전’일까요, ‘세팅 후’일까요?<small>플레이스 주소만 보내주시면 주변 업체와 비교해 무엇부터 바꿀지 알려드립니다.</small></p>
+        <a class="btn btn-primary" href="./#contact">우리 사업장 브랜드 진단받기</a>
+      </div>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <div class="sec-head">
@@ -701,7 +965,7 @@
 </footer>
 
 <div class="dock">
-  <a class="btn btn-ghost" href="./#services">다른 서비스</a>
+  <a class="btn btn-ghost" href="./#channels">다른 서비스</a>
   <a class="btn btn-primary" href="./?pick=place#contact">무료 브랜드 진단 신청</a>
 </div>
 <a class="side-cta" href="./?pick=place#contact">
@@ -710,12 +974,22 @@
   <span class="sc-go" aria-hidden="true">→</span>
 </a>
 
-<script src="prices.js?v=261211f"></script>
-<script src="detail.js?v=261211f"></script>
-<script src="rail.js?v=261211f"></script>
-<script src="motion.js?v=261211f"></script>
+<script src="prices.js?v=261212"></script>
+<script src="detail.js?v=261212"></script>
+<script src="rail.js?v=261212"></script>
+<script src="motion.js?v=261212"></script>
 <!-- 네이버 애널리틱스 -->
 <script src="https://wcs.pstatic.net/wcslog.js"></script>
 <script>if(!wcs_add) var wcs_add = {}; wcs_add["wa"] = "d4ee1384679c6"; if(window.wcs) { wcs_do(); }</script>
+<div class="x-mbar"><a class="x-g" href="#packages">가격 보기</a><a href="./?pick=place#contact">무료 브랜드 진단 신청</a></div>
+<script>
+document.querySelectorAll('.x-pf-tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.x-pf-tabs button').forEach(x=>x.classList.toggle('x-on',x===b));const f=b.dataset.f;document.querySelectorAll('.x-pf').forEach(p=>p.hidden=!(f==='all'||p.dataset.c===f));});
+document.querySelectorAll('.x-pt-tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.x-pt-tabs button').forEach(x=>x.classList.toggle('x-on',x===b));document.querySelector('.x-pt').dataset.show=b.dataset.s;});
+(function(){const h=document.querySelector('.d-hero');if(!h)return;const W=1440,H=600;let p='';
+for(let i=0;i<40;i++){let d='';for(let x=-20;x<=W+20;x+=16){const t=x/W;const y=H*.6+Math.sin(t*5.2+i*.07)*(110-i*1.6)*Math.sin(t*3.14+.2)+Math.cos(t*9+i*.11)*16+i*5.5;d+=(x<0?'M':'L')+x+' '+y.toFixed(1)+' ';}
+p+='<path d="'+d+'" fill="none" stroke="url(#wg)" stroke-width="1" opacity="'+(.08+i*.011).toFixed(2)+'"/>';}
+h.insertAdjacentHTML('afterbegin','<svg class="x-waves" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none"><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#1E7A4A"/><stop offset=".5" stop-color="#5FE39A"/><stop offset="1" stop-color="#D8F56A"/></linearGradient></defs>'+p+'</svg>');})();
+</script>
+<script src="cart.js?v=261212"></script>
 </body>
 </html>

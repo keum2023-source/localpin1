@@ -1,4 +1,4 @@
-/* 로컬핀 마케팅 상품·가격 단일 기준 (2026-11-16 리뉴얼 기준, 모두 부가세 별도)
+/* 로컬핀 마케팅 상품·가격 단일 기준 (2026-12-12 2차 리뉴얼 기준, 모두 부가세 별도)
    - HTML의 data-p="키" 요소는 이 값으로 다시 채워집니다. HTML에 적힌 글자는 JS가 꺼져 있을 때 보이는 같은 값입니다.
    - 가격을 바꿀 때는 이 파일을 고친 뒤 `node 가격점검.mjs`로 모든 페이지의 글자가 같은지 확인하세요. */
 window.LP_PRICES = {
@@ -7,6 +7,11 @@ window.LP_PRICES = {
   place:      { name: "플레이스 BRANDING",           won: 99,   unit: "1회" },
   blogBuild:  { name: "블로그 초기 구축",            won: 39,   unit: "1회" },
   home:       { name: "홈페이지 제작",               won: 149,  unit: "1회", from: true },
+  // 홈페이지 4단 (2026-12-12 확정, 묶음 할인은 STANDARD·PREMIUM·MASTER만)
+  homeLight:  { name: "홈페이지 LIGHT",              won: 99,   unit: "1회" },
+  homeStd:    { name: "홈페이지 STANDARD",           won: 149,  unit: "1회" },
+  homePremium:{ name: "홈페이지 PREMIUM",            won: 275,  unit: "1회" },
+  homeMaster: { name: "홈페이지 MASTER",             won: 390,  unit: "1회" },
   searchAd:   { name: "검색광고 세팅",               won: 29,   unit: "1회" },
   searchAdd:  { name: "구축 패키지에 검색광고 세팅 추가", won: 24, unit: "1회", sum: 29 },
   // 구축 패키지 (sum = 따로 할 때 합계)
@@ -17,18 +22,22 @@ window.LP_PRICES = {
   allInOne:   { name: "ALL-IN-ONE (홈페이지 + 플레이스 BRANDING + 블로그)", won: 249, unit: "1회", from: true, sum: 287 },
   placeHomeAd: { name: "SIGNATURE PLUS (SIGNATURE + 검색광고 세팅)", won: 223, unit: "1회", from: true, sum: 277 },
   allInOneAd: { name: "ALL-IN-ONE PLUS (ALL-IN-ONE + 검색광고 세팅)", won: 273, unit: "1회", from: true, sum: 316 },
+  allInOnePremium: { name: "ALL-IN-ONE · PREMIUM 홈페이지", won: 375, unit: "1회", from: true },
+  allInOneMaster: { name: "ALL-IN-ONE MASTER (홈페이지 MASTER + 플레이스 BRANDING + 블로그 + 검색광고)", won: 490, unit: "1회", from: true, sum: 557 },
+  localPremium: { name: "LOCAL PREMIUM (플레이스 BRANDING + 블로그 + 검색광고 + 글 4건·첫 달 관리)", won: 189, unit: "1회", sum: 216.9 },
   // 매달: 정기관리
   basic:      { name: "BASIC",   won: 14.9, unit: "월", minMonths: 1 },
   growth:     { name: "GROWTH",  won: 27.9, unit: "월", minMonths: 3 },
   premium:    { name: "PREMIUM", won: 59.9, unit: "월", minMonths: 3 },
   // 단품 월 관리·결합 (블로그 단품 = 콘텐츠 제작 중심, 2026-11-16 확정)
-  homeCare:   { name: "홈페이지 유지관리", won: 9.9,  unit: "월", minMonths: 1 },
+  homeCare:   { name: "홈페이지 유지관리", won: 4.9,  unit: "월", minMonths: 1 },
   searchAdCare: { name: "검색광고 운영",   won: 9.9,  unit: "월", minMonths: 1 },
   blog4:      { name: "블로그 월 4건",     won: 22,   unit: "월", minMonths: 3 },
   blog8:      { name: "블로그 월 8건",     won: 34.9, unit: "월", minMonths: 3 },
   blog12:     { name: "블로그 월 12건",    won: 49.9, unit: "월", minMonths: 3 },
-  memberCap:  { name: "로컬핀 회원 추가 관리 (GROWTH 3개월 이후, 홈페이지 유지관리·블로그 추가 4건 합산 상한)", won: 9.9, unit: "월" },
-  growthHome: { name: "GROWTH + 홈페이지 유지관리", won: 34.9, unit: "월", minMonths: 3, sum: 37.8 }
+  memberCap:  { name: "로컬핀 회원 기본 관리 (3개월 이후 4개월차부터, 플레이스 기본·홈페이지·블로그 관리)", won: 9.9, unit: "월", sum: 19.8 },
+  growthHomeMember: { name: "GROWTH + 홈페이지 유지관리 · 로컬핀 회원 (4개월차부터, 글쓰기 별도)", won: 12.9, unit: "월" },
+  growthHome: { name: "GROWTH + 홈페이지 유지관리", won: 32.8, unit: "월", minMonths: 3 }
 };
 window.LP_FREE = { placeBasicMonths: 1, placeMonths: 3, homeMonths: 1 };
 window.lpWon = k => { const p = window.LP_PRICES[k]; return p.won + "만원" + (p.from ? "부터" : ""); };
@@ -43,9 +52,9 @@ document.querySelectorAll("[data-save]").forEach(el => { if (window.LP_PRICES[el
    - [data-value="키"] → "총 ○○원 상당의 가치" 한 줄, [data-value-stack="키"] → 항목별 "○○원 상당" 목록 + 합계 + 로컬핀 가격 */
 window.LP_VALUE = {
   placeBasic: [["info", "운영시간·가격·위치 등 기본 정보 정비", 200000], ["doc", "기본 소개글 작성", 200000], ["img", "플레이스 이미지 2종 직접 제작", 160000], ["search", "기본 온라인 상태 진단", 100000], ["cal", "구축 후 1개월 기본 점검", 100000]],
-  place: [["search", "AI 활용 지역·경쟁 환경 분석", 500000], ["chart", "그 지역 동종 업체 정보 비교", 200000], ["chat", "전문성·차별화 메시지 설계", 300000], ["doc", "소개글·서비스 정보 정비", 200000], ["img", "플레이스 이미지 5종 직접 제작", 400000], ["star", "로고 정리 또는 기본형 로고 1종", 500000], ["cal", "구축 후 3개월 기본 점검", 300000]],
-  blogBuild: [["pen", "블로그 프로필·배너·메뉴 버튼 세팅", 300000], ["list", "카테고리 구성", 100000], ["search", "고객 질문·키워드 기획", 200000], ["doc", "초기 콘텐츠 2건 작성", 200000]],
-  home: [["search", "AI 지역 검색·경쟁 홈페이지 분석", 300000], ["chat", "브랜드 메시지·신뢰 중심 기획", 500000], ["web", "반응형 원페이지 디자인·제작 (최대 8개 구간)", 1500000], ["info", "모바일 점검·상담 버튼 연결·검색엔진 설정", 300000], ["pen", "공개 전 통합 수정 2회", 200000], ["cal", "납품 후 1개월 보완", 200000]],
+  place: [["search", "AI 활용 지역·경쟁 환경 분석", 500000], ["chart", "그 지역 동종 업체 정보 비교", 200000], ["chat", "전문성·차별화 메시지 설계", 300000], ["doc", "소개글·서비스 정보 정비", 200000], ["img", "플레이스 이미지 5종 직접 제작", 400000], ["star", "로고 정리 또는 기본형 로고 1종", 500000], ["search", "플레이스 검색 최적화(SEO·GEO) · 키워드·업종·소개글 구조", 200000], ["cal", "구축 후 3개월 기본 점검", 300000]],
+  blogBuild: [["pen", "블로그 프로필·배너·메뉴 버튼 세팅", 300000], ["list", "카테고리 구성", 100000], ["search", "고객 질문·키워드 기획", 200000], ["search", "검색 최적화(SEO·GEO) · 제목·소제목·키워드 구조", 200000], ["doc", "초기 콘텐츠 2건 작성", 200000]],
+  home: [["search", "AI 지역 검색·경쟁 홈페이지 분석", 300000], ["chat", "브랜드 메시지·신뢰 중심 기획", 500000], ["web", "반응형 원페이지 디자인·제작 (최대 8개 구간)", 1500000], ["info", "모바일 점검·상담 버튼 연결·검색엔진 설정", 300000], ["search", "검색 최적화(SEO·GEO) · 검색 등록·제목·설명·AI 검색용 질문·답변", 300000], ["pen", "공개 전 통합 수정 2회", 200000], ["cal", "납품 후 1개월 보완", 200000]],
   basic: [["info", "플레이스 정보 점검 월 1회", 100000], ["doc", "플레이스 소식 월 1건", 100000], ["list", "간단한 관리 보고", 50000], ["search", "최초 기본 키워드 점검", 50000]],
   growth: [["info", "플레이스 정보 점검 월 2회·소식 월 2건", 200000], ["pen", "블로그 콘텐츠 월 3건", 300000], ["search", "검색광고 운영 (광고 계정이 있을 때)", 300000], ["img", "브랜드 이미지 월 1건", 100000], ["search", "AI 활용 키워드 분석 월 1회", 100000], ["chat", "상담 연결 점검·개선 제안", 100000], ["chart", "월간 2쪽 PDF 브랜드 브리핑", 150000]],
   premium: [["info", "플레이스 정보 점검 월 4회·소식 월 4건", 400000], ["pen", "블로그 콘텐츠 월 6건", 600000], ["search", "검색광고 운영 (광고 계정이 있을 때)", 300000], ["img", "브랜드 이미지 월 2건", 200000], ["chat", "상담 연결 점검·개선 제안 월 2건", 150000], ["search", "AI 활용 키워드 분석 월 1회", 100000], ["chart", "분기 경쟁업체 분석·전략 점검", 200000], ["list", "월간 PDF 브랜드 브리핑", 150000]]
