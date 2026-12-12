@@ -415,3 +415,10 @@ body.lpc-has .detail-rail{bottom:112px}
 /* 줄 맞춤 보강 (2026-12-12 적용) */
 .x-cr-head>span{display:block}
 @media(max-width:430px){.x-solo{padding:24px 20px}.x-solo ul{grid-template-columns:1fr}.x-solo li{display:grid;grid-template-columns:30px 1fr;column-gap:8px;align-items:center;padding:12px 14px}.x-solo li i{grid-row:span 2}.x-solo li b{white-space:nowrap}}
+/* 대비 보강: 어두운 구간의 민트 버튼·말풍선은 진한 글씨, 회원 목록 정가 글씨 진하게 */
+.x-dk{--accent-ink:#06210F}
+.x-dk .x-btn-primary{color:#06210F}
+.lm-list s{color:#6B7A72}
+.x-dk .x-pf-tabs .x-on{background:#5FE39A;border-color:#5FE39A;color:#06210F}
+.x-no,.x-pt .x-no{color:#6F7873}
+.x-cr-b strong{color:#C4361C}

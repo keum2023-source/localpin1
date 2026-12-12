@@ -517,3 +517,10 @@ footer.site-foot a{color:#B4C2BA;text-decoration:underline}
 .dk .hf-cmp .h>div small{color:#9DAEA6}
 .dk .hf-cmp .r{border-top-color:rgba(255,255,255,.1)}
 .dk .hf-cmp-note{color:#8C9D94}
+.hf-v .no{color:#6E7580}.hf-v .no::before{color:#8A9099}
+.ai-steps span{color:#5E6A63}
+.ai-cap{color:#66736B}
+.ai-cur.c1 svg{fill:#12804A}.ai-cur.c1 em{background:#12804A}
+.ai-feat i{color:#17874F}
+.ai-feat p{color:#4F5B54}
+.dk .chc-tip,.dk .chc-tip::after{background:#17874F}
