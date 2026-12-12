@@ -58,35 +58,69 @@ body{padding-bottom:120px}
  .c-sum{order:4;text-align:left;flex:1}.c-sum b{font-size:22px}.c-btn{order:5;padding:14px 20px;font-size:15px}
  .cart.open .c-sheet{grid-template-columns:1fr;gap:14px;padding:16px 16px 4px;max-height:50vh;overflow:auto}
 }
+
+.it .for{display:block;font-size:13.5px;color:#17603C;background:#EAF4EE;border-radius:10px;padding:8px 11px;margin:6px 0 10px;line-height:1.45}
+.it .inc{display:block;border-top:1px dashed var(--line);padding-top:10px}
+.it .inc i{display:block;font-style:normal;font-size:13.5px;color:var(--text);line-height:1.5;padding:3px 0 3px 20px;position:relative}
+.it .inc i::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.it .for,.it .inc i,.it .meta,.it p{text-wrap:pretty;word-break:keep-all}
+.it .meta{display:block;font-size:12.5px;color:#5E6A63;margin-top:10px}
+.it .pr{margin-top:auto;padding-top:12px}
+.grp-t .more{margin-left:auto;font-size:14px;font-weight:700;color:var(--accent);white-space:nowrap}.grp-t .more+.more{margin-left:14px}
+.steps{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0}
+.steps li{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:#DFF8EA;background:rgba(95,227,154,.1);border:1px solid rgba(95,227,154,.3);padding:8px 14px 8px 8px;border-radius:999px}
+.steps b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#5FE39A;color:#06210F;font-size:13px}
+.mon{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.mon a{display:flex;flex-direction:column;border:1.5px solid var(--line);border-radius:18px;padding:20px;background:#fff;text-decoration:none;color:inherit;transition:.15s}
+.mon a:hover{border-color:var(--accent)}
+.mon .n{font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--accent)}
+.mon b{font-size:17px;color:var(--ink);margin:4px 0 6px}
+.mon p{font-size:13.5px;color:var(--text);line-height:1.5}
+.mon em{font-style:normal;font-weight:800;color:var(--ink);margin-top:auto;padding-top:12px;font-size:15px}
+.cfaq{margin:40px 0 72px}
+.cfaq h4{font-size:20px;margin:0 0 12px;color:var(--ink)}
+.cfaq details{border-top:1px solid var(--line);padding:14px 0}
+.cfaq summary{font-weight:700;cursor:pointer;color:var(--ink)}
+.cfaq p{font-size:14.5px;color:var(--text);margin-top:8px;line-height:1.6}
+@media(max-width:900px){.mon{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){
+ .it{display:flex;flex-direction:column}
+ .it .pr{text-align:left;font-size:22px}
+ .it .add{margin-top:12px;padding:10px}
+ .mon{grid-template-columns:1fr}
+ .grp-t .more{margin-left:0}
+ .steps li{font-size:13.5px}
+}
 </style></head><body data-cart-page>
 <header class="top dk"><div class="wrap"><a class="logo" href="./"><img src="logo-mark.png" alt="" width="34" height="34">로컬핀 마케팅</a><nav class="nav"><a href="./#owner">로컬핀 소개</a><a href="homepage.html">홈페이지</a><a href="place.html">플레이스</a><a href="blog.html">블로그</a><a href="growth.html">GROWTH</a><a href="cart.html" aria-current="page">상품·패키지</a></nav><a class="btn btn-primary btn-sm" href="./#contact">무료 진단 신청</a></div></header>
 <section class="hero sub dk" style="padding:64px 0 56px"><div class="wrap hero-in"><div>
   <span class="chip">상품 담기</span>
   <h1 style="font-size:clamp(32px,5vw,58px)">필요한 것만 담으면,<br><em>묶음 할인</em>이 바로 보입니다.</h1>
   <p class="lead">담을 때마다 아래 바에서 합계·할인 금액·할인율이 바뀝니다.<br><b>ALL-IN-ONE 249만원부터 ALL-IN-ONE MASTER 490만원까지</b>, 구성은 직접 고르실 수 있습니다.</p>
+  <ol class="steps"><li><b>1</b>필요한 상품 담기</li><li><b>2</b>아래 바에서 할인·합계 확인</li><li><b>3</b>담은 구성으로 무료 진단 신청</li></ol>
 </div></div></section>
 <section style="padding-top:64px"><div class="wrap">
-  <div class="grp-t"><i>01</i><h3>네이버 플레이스</h3><span>지역 손님이 처음 만나는 곳</span></div>
+  <div class="grp-t"><i>01</i><h3>네이버 플레이스</h3><span>지역 손님이 처음 만나는 곳</span><a class="more" href="place.html">자세히 보기 →</a></div>
   <div class="items two" data-g="place">
-    <button class="it" data-cart="brand" data-pr="99" data-n="플레이스 BRANDING"><span class="best">묶음 할인 대상</span><span class="n">BRANDING</span><b>플레이스 브랜딩</b><p>AI 지역·경쟁 분석, 이미지 5종, 3개월 무상 점검</p><span class="pr">99<small>만원</small></span><span class="add">담기</span></button>
-    <button class="it" data-cart="basic" data-pr="49" data-n="플레이스 BASIC"><span class="n">BASIC</span><b>플레이스 기본 정비</b><p>기본 정보 정비, 이미지 2종, 1개월 무상 점검</p><span class="pr">49<small>만원</small></span><span class="add">담기</span></button>
+    <button class="it" data-cart="brand" data-pr="99" data-n="플레이스 BRANDING"><span class="best">묶음 할인 대상</span><span class="n">BRANDING</span><b>플레이스 브랜딩</b><p>AI 지역·경쟁 분석, 이미지 5종, 3개월 무상 점검</p><span class="for">원장님 강점이 첫 화면에 보여야 할 때</span><span class="inc"><i>AI 지역·경쟁 분석, 동종 업체 비교</i><i>차별화 메시지 설계와 소개글·키워드 정비</i><i>이미지 5종 직접 제작, 로고 기본형 1종</i><i>톡톡·예약 등 상담 연결 점검</i></span><span class="meta">약 2주 · 수정 1회 · 3개월 무상 점검</span><span class="pr">99<small>만원</small></span><span class="add">담기</span></button>
+    <button class="it" data-cart="basic" data-pr="49" data-n="플레이스 BASIC"><span class="n">BASIC</span><b>플레이스 기본 정비</b><p>기본 정보 정비, 이미지 2종, 1개월 무상 점검</p><span class="for">기본 정보만 깔끔하게 정리하고 싶을 때</span><span class="inc"><i>영업시간·전화·주소·메뉴 등 기본 정보 정비</i><i>소개글 정리</i><i>플레이스 이미지 2종 제작</i><i>상담 연결 점검</i></span><span class="meta">약 2주 · 1개월 무상 점검</span><span class="pr">49<small>만원</small></span><span class="add">담기</span></button>
   </div>
-  <div class="grp-t"><i>02</i><h3>홈페이지</h3><span>믿음을 확인하는 곳 · 하나만 고르세요</span></div>
+  <div class="grp-t"><i>02</i><h3>홈페이지</h3><span>믿음을 확인하는 곳 · 하나만 고르세요</span><a class="more" href="homepage.html">자세히 보기 →</a></div>
   <div class="items" data-g="home">
-    <button class="it" data-cart="light" data-pr="99" data-n="홈페이지 LIGHT"><span class="n">LIGHT</span><b>빠르게 여는 원페이지</b><p>원페이지 5구간 · 묶음 할인 제외</p><span class="pr">99<small>만원</small></span><span class="add">담기</span></button>
-    <button class="it" data-cart="std" data-pr="149" data-n="홈페이지 STANDARD"><span class="best">로컬핀 추천</span><span class="n">STANDARD</span><b>맞춤형 1:1 홈페이지&nbsp;제작</b><p>원페이지 최대 8구간, 글 전부 작성, SEO·GEO</p><span class="pr">149<small>만원</small></span><span class="add">담기</span></button>
-    <button class="it" data-cart="prem" data-pr="275" data-n="홈페이지 PREMIUM"><span class="n">PREMIUM</span><b>여러 페이지 브랜드 홈페이지</b><p>메인 + 서브 4장, 시안 2종, 로고 기본형</p><span class="pr">275<small>만원</small></span><span class="add">담기</span></button>
-    <button class="it" data-cart="master" data-pr="390" data-n="홈페이지 MASTER"><span class="best">전문 디자인</span><span class="n">MASTER</span><b>전문 디자인 브랜드 사이트</b><p>총 10페이지, 시안 3종, 브랜드 키트, 무상 보완&nbsp;6개월</p><span class="pr">390<small>만원</small></span><span class="add">담기</span></button>
+    <button class="it" data-cart="light" data-pr="99" data-n="홈페이지 LIGHT"><span class="n">LIGHT</span><b>빠르게 여는 원페이지</b><p>원페이지 5구간 · 묶음 할인 제외</p><span class="for">빨리 열어야 하고, 한 화면으로 충분할 때</span><span class="inc"><i>원페이지 5구간</i><i>휴대폰·PC 화면 점검과 상담 버튼 연결</i><i>네이버·구글 기본 검색 설정</i><i>기본 호스팅 무료 (도메인은 원장님 명의)</i></span><span class="meta">약 7영업일 · 수정 1회 · 무상 보완 2주</span><span class="pr">99<small>만원</small></span><span class="add">담기</span></button>
+    <button class="it" data-cart="std" data-pr="149" data-n="홈페이지 STANDARD"><span class="best">로컬핀 추천</span><span class="n">STANDARD</span><b>맞춤형 1:1 홈페이지&nbsp;제작</b><p>원페이지 최대 8구간, 글 전부 작성, SEO·GEO</p><span class="for">대부분의 업장에 맞는 기본 브랜드 홈페이지</span><span class="inc"><i>AI 경쟁 분석 기반 기획, 최대 8구간</i><i>원고 없이 맡기셔도 글 전부 작성</i><i>검색 최적화(SEO·GEO) 기본 설정</i><i>원하는 디자인을 가져오시면 반영</i></span><span class="meta">2~3주 · 통합 수정 2회 · 무상 보완 1개월</span><span class="pr">149<small>만원</small></span><span class="add">담기</span></button>
+    <button class="it" data-cart="prem" data-pr="275" data-n="홈페이지 PREMIUM"><span class="n">PREMIUM</span><b>여러 페이지 브랜드 홈페이지</b><p>메인 + 서브 4장, 시안 2종, 로고 기본형</p><span class="for">과정·서비스가 많아 페이지를 나눠야 할 때</span><span class="inc"><i>메인 + 서브 4장</i><i>첫 화면 시안 2종 중 선택</i><i>로고 기본형 1종</i><i>STANDARD 범위 전부 포함</i></span><span class="meta">4~5주 · 수정 3회 · 무상 보완 3개월</span><span class="pr">275<small>만원</small></span><span class="add">담기</span></button>
+    <button class="it" data-cart="master" data-pr="390" data-n="홈페이지 MASTER"><span class="best">전문 디자인</span><span class="n">MASTER</span><b>전문 디자인 브랜드 사이트</b><p>총 10페이지, 시안 3종, 브랜드 키트</p><span class="for">업장의 얼굴이 될 사이트가 필요할 때</span><span class="inc"><i>총 10페이지, 첫 화면 시안 3종</i><i>대표 인터뷰 60분과 전체 글 작성</i><i>브랜드 키트 (로고 세트·색·글꼴·명함)</i><i>사진 전체 보정과 촬영 안내서</i></span><span class="meta">6~7주 · 수정 5회 · 무상 보완 6개월</span><span class="pr">390<small>만원</small></span><span class="add">담기</span></button>
   </div>
-  <div class="grp-t"><i>03</i><h3>블로그 · 검색광고</h3><span>관심을 만들고, 찾아오게 하는 곳</span></div>
+  <div class="grp-t"><i>03</i><h3>블로그 · 검색광고</h3><span>관심을 만들고, 찾아오게 하는 곳</span><a class="more" href="blog.html">블로그 자세히 →</a><a class="more" href="place.html#search-ad">검색광고 자세히 →</a></div>
   <div class="items two">
-    <div data-g="blog" style="display:contents"><button class="it" data-cart="blog" data-pr="39" data-n="블로그 초기 구축"><span class="n">BLOG</span><b>블로그 초기 구축</b><p>배너·메뉴·프로필 세팅, 핵심 글 2건</p><span class="pr">39<small>만원</small></span><span class="add">담기</span></button></div>
-    <div data-g="ad" style="display:contents"><button class="it" data-cart="ad" data-pr="29" data-n="검색광고 세팅"><span class="n">SEARCH AD</span><b>검색광고 세팅</b><p>광고비 수수료 0%, 우리 동네 키워드 구성</p><span class="pr">29<small>만원</small></span><span class="add">담기</span></button></div>
+    <div data-g="blog" style="display:contents"><button class="it" data-cart="blog" data-pr="39" data-n="블로그 초기 구축"><span class="n">BLOG</span><b>블로그 초기 구축</b><p>배너·메뉴·프로필 세팅, 핵심 글 2건</p><span class="for">블로그가 비어 있거나 소개가 안 보일 때</span><span class="inc"><i>배너·메뉴·프로필 브랜드 세팅</i><i>카테고리 구성</i><i>고객 질문·키워드 기획</i><i>초기 콘텐츠 2건 (월 운영 글과 별도)</i></span><span class="meta">약 1주 · 이미 잘 정리된 블로그엔 권하지 않음</span><span class="pr">39<small>만원</small></span><span class="add">담기</span></button></div>
+    <div data-g="ad" style="display:contents"><button class="it" data-cart="ad" data-pr="29" data-n="검색광고 세팅"><span class="n">SEARCH AD</span><b>검색광고 세팅</b><p>광고비 수수료 0%, 우리 동네 키워드 구성</p><span class="for">광고비는 쓰는데 전화로 이어지는지 모를 때</span><span class="inc"><i>계정 점검과 우리 동네 지역 설정</i><i>손님이 실제 찾는 키워드·광고 문구 구성</i><i>광고 → 플레이스·홈페이지 연결</i><i>광고비 수수료 0%, 원장님 계정에 직접&nbsp;충전</i></span><span class="meta">1회 세팅 · 매달 운영 월&nbsp;9.9만원</span><span class="pr">29<small>만원</small></span><span class="add">담기</span></button></div>
   </div>
   <div class="grp-t"><i>04</i><h3>상위 패키지 한 번에 담기</h3><span>눌러서 구성을 통째로 담아 보세요</span></div>
   <div class="items two">
-    <button class="it" data-cart-set="brand,master,blog,ad"><span class="best">최상위</span><span class="n">ALL-IN-ONE MASTER</span><b>홈페이지 + 마케팅 전체&nbsp;구축</b><p>MASTER 홈페이지 + 플레이스 BRANDING + 블로그 + 검색광고</p><span class="pr">490<small>만원부터</small></span><span class="add">이 구성 담기</span></button>
-    <button class="it" data-cart-set="brand,blog,ad,plus"><span class="n">LOCAL PREMIUM</span><b>플레이스 + 블로그 + 검색광고</b><p>초기 핵심 글 6건, 첫 달 운영 관리 포함</p><span class="pr">189<small>만원</small></span><span class="add">이 구성 담기</span></button>
+    <button class="it" data-cart-set="brand,master,blog,ad"><span class="best">최상위</span><span class="n">ALL-IN-ONE MASTER</span><b>홈페이지 + 마케팅 전체&nbsp;구축</b><p>홈페이지 MASTER + 플레이스 + 블로그 +<p>홈페이지 MASTER + 플레이스 + 블로그 + 검색광고</p>nbsp;검색광고</p><span class="for">네 채널을 최고 수준으로 한&nbsp;번에</span><span class="inc"><i>홈페이지 MASTER (10페이지·브랜드&nbsp;키트)</i><i>플레이스 BRANDING</i><i>블로그 초기 구축</i><i>검색광고 세팅</i></span><span class="meta">따로 하면 557만원 · 67만원 할인</span><span class="pr">490<small>만원부터</small></span><span class="add">이 구성 담기</span></button>
+    <button class="it" data-cart-set="brand,blog,ad,plus"><span class="n">LOCAL PREMIUM</span><b>플레이스 + 블로그 + 검색광고</b><p>초기 핵심 글 6건, 첫 달 운영 관리 포함</p><span class="for">홈페이지는 있고, 찾아오는 길을 키울&nbsp;때</span><span class="inc"><i>플레이스 BRANDING</i><i>블로그 초기 구축 + 핵심 글 4건 추가</i><i>검색광고 세팅</i><i>첫 달 운영 관리 (GROWTH 1개월)</i></span><span class="meta">따로 하면 216.9만원 · 27.9만원 할인</span><span class="pr">189<small>만원</small></span><span class="add">이 구성 담기</span></button>
   </div>
   <div class="rule"><h4>이렇게 담으면 묶음 할인이 됩니다</h4>
     <ul>
@@ -100,6 +134,23 @@ body{padding-bottom:120px}
       <li><span>플레이스 + 블로그 + 검색광고 + 글 4건·첫 달 관리 <small>(LOCAL PREMIUM)</small></span><b>27.9만원 할인</b></li>
     </ul>
     <p>홈페이지 묶음 할인은 STANDARD·PREMIUM·MASTER에 적용됩니다 · 모든 금액은 1회 구축 비용, 부가세 별도 · 최종 금액은 무료 진단 후 서면 견적으로 확정합니다</p></div>
+</div></section>
+
+<section style="padding-top:8px"><div class="wrap">
+  <div class="grp-t"><i>05</i><h3>만든 뒤 매달 관리는 따로 고르세요</h3><span>구축비와 별도 · 담기 대신 진단 때 함께 정합니다</span></div>
+  <div class="mon">
+    <a href="growth.html"><span class="n">GROWTH · 로컬핀 추천</span><b>플레이스 + 블로그 + 검색광고 운영</b><p>블로그 글 월 3건, 플레이스 점검·소식, 브랜드 이미지, 월간 PDF 브리핑</p><em>월 27.9만원 · 최소 3개월</em></a>
+    <a href="growth.html#member"><span class="n">홈페이지까지</span><b>GROWTH + 홈페이지 유지관리</b><p>처음 3개월 월 32.8만원, 4개월차부터 로컬핀 회원 월 12.9만원</p><em>블로그 글쓰기는 4개월차부터 별도</em></a>
+    <a href="blog.html#blog-only"><span class="n">블로그만</span><b>블로그 단품</b><p>월 4·8·12건, 처음도 연장도 3개월 단위. 6개월 한 번에 결제하면 4~6개월째 회원 요금</p><em>월 22만원부터</em></a>
+    <a href="homepage.html"><span class="n">홈페이지만</span><b>홈페이지 유지관리</b><p>월 1회 접속·신청 테스트, 도메인·보안 만료 확인, 경미한 수정</p><em>월 4.9만원 · 1개월 단위</em></a>
+  </div>
+  <div class="cfaq">
+    <h4>담기 전에 많이 물어보세요</h4>
+    <details><summary>여기서 담으면 바로 결제되나요?</summary><p>아니요. 담은 구성은 신청서의 관심 구성으로만 넘어갑니다. 무료 브랜드 진단 뒤 서면 견적을 드리고, 동의하신 경우에만 계약합니다.</p></details>
+    <details><summary>보이는 금액이 최종 금액인가요?</summary><p>표시 금액은 기본 범위 기준 1회 구축 비용이며 부가세 별도입니다. 페이지 수·추가 기능에 따라 달라질 수 있어, 최종 금액은 진단 후 서면 견적으로 확정합니다.</p></details>
+    <details><summary>무엇부터 담아야 할지 모르겠어요.</summary><p>비워 두고 신청하셔도 됩니다. 지금 채널을 먼저 보고 꼭 필요한 것부터 알려 드립니다. 하나만 맡기셔도 됩니다.</p></details>
+    <details><summary>계정 비밀번호를 드려야 하나요?</summary><p>드리지 않으셔도 됩니다. 플레이스·검색광고는 공식 관리자 초대 기능으로 권한만 받습니다.</p></details>
+  </div>
 </div></section>
 
 <footer class="site-foot dk"><div class="wrap">
