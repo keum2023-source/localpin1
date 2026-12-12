@@ -65,7 +65,7 @@ function nudge(){const cur=calc(sel);let best=null;
 const RAIL={'플레이스 BASIC':'basic','플레이스 BRANDING':'brand','플레이스 BRANDING + 블로그':'brand,blog','플레이스 BRANDING + 검색광고':'brand,ad','홈페이지 + 플레이스 BASIC':'basic,std','SIGNATURE · 홈페이지 + 플레이스 BRANDING':'brand,std','ALL-IN-ONE · 홈페이지 + 플레이스 BRANDING + 블로그':'brand,std,blog','SIGNATURE PLUS · SIGNATURE + 검색광고':'brand,std,ad','ALL-IN-ONE PLUS · ALL-IN-ONE + 검색광고':'brand,std,blog,ad','블로그 초기 구축':'blog','홈페이지 제작':'std'};const E=()=>({place:null,home:null,blog:null,ad:null,plus:null});
 function setOf(str){const o={place:null,home:null,blog:null,ad:null,plus:null};str.split(',').forEach(k=>o[G[k]]=k);return o;}
 function sameSet(str){const o=setOf(str);return ['place','home','blog','ad','plus'].every(g=>o[g]===sel[g]);}
-function railBtn(){const p=document.getElementById('rail-panel');if(!p)return;const h=p.querySelector('h2');const set=(h&&RAIL[h.textContent.trim()])||'';
+function railBtn(){const p=document.getElementById('rail-panel');if(!p)return;const h=p.querySelector('h2');const set=p.dataset.railSet||(h&&RAIL[h.textContent.trim()])||'';
   let b=document.getElementById('lpc-rail');
   if(!b){p.insertAdjacentHTML('afterend','<button type="button" id="lpc-rail" class="lpc-add light" data-cart-set="" style="display:none;box-sizing:border-box;width:calc(100% - 40px);margin:10px 20px 0;flex:0 0 auto;padding:13px"></button>');b=document.getElementById('lpc-rail');}
   if(b.dataset.cartSet===set)return; b.dataset.cartSet=set; b.style.display=set?"block":"none"; if(set)render();}

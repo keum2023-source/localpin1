@@ -1,4 +1,4 @@
-/* 로컬핀 마케팅 상품·가격 단일 기준 (2026-12-12 2차 리뉴얼 기준, 모두 부가세 별도)
+/* 로컬핀 마케팅 상품·가격 단일 기준 (2026-12-12 2차 리뉴얼 기준, 같은 날 월 관리·회원 요금 인하, 모두 부가세 별도)
    - HTML의 data-p="키" 요소는 이 값으로 다시 채워집니다. HTML에 적힌 글자는 JS가 꺼져 있을 때 보이는 같은 값입니다.
    - 가격을 바꿀 때는 이 파일을 고친 뒤 `node 가격점검.mjs`로 모든 페이지의 글자가 같은지 확인하세요. */
 window.LP_PRICES = {
@@ -26,22 +26,22 @@ window.LP_PRICES = {
   allInOneMaster: { name: "ALL-IN-ONE MASTER (홈페이지 MASTER + 플레이스 BRANDING + 블로그 + 검색광고)", won: 490, unit: "1회", from: true, sum: 557 },
   localPremium: { name: "LOCAL PREMIUM (플레이스 BRANDING + 블로그 + 검색광고 + 글 4건·첫 달 관리)", won: 189, unit: "1회", sum: 216.9 },
   // 매달: 정기관리
-  basic:      { name: "BASIC",   won: 14.9, unit: "월", minMonths: 1 },
+  basic:      { name: "BASIC",   won: 12.9, unit: "월", minMonths: 1 },
   growth:     { name: "GROWTH",  won: 27.9, unit: "월", minMonths: 3 },
-  premium:    { name: "PREMIUM", won: 59.9, unit: "월", minMonths: 3 },
+  premium:    { name: "PREMIUM", won: 54.9, unit: "월", minMonths: 3 },
   // 단품 월 관리·결합 (블로그 단품 = 콘텐츠 제작 중심, 2026-11-16 확정)
-  homeCare:   { name: "홈페이지 유지관리", won: 4.9,  unit: "월", minMonths: 1 },
+  homeCare:   { name: "홈페이지 유지관리", won: 3.9,  unit: "월", minMonths: 1 },
   searchAdCare: { name: "검색광고 운영",   won: 9.9,  unit: "월", minMonths: 1 },
   blog4:      { name: "블로그 월 4건",     won: 22,   unit: "월", minMonths: 3, step: 3 },
   blog8:      { name: "블로그 월 8건",     won: 34.9, unit: "월", minMonths: 3, step: 3 },
   blog12:     { name: "블로그 월 12건",    won: 49.9, unit: "월", minMonths: 3, step: 3 },
   // 블로그 글 회원 요금 (2026-12-12 확정): 4개월차부터만. 월 관리 3개월 이상 회원, 또는 블로그 단품 6개월 한 번에 결제 시 4~6개월째
-  blogM4:     { name: "블로그 월 4건 · 회원",  won: 17.9, unit: "월" },
-  blogM8:     { name: "블로그 월 8건 · 회원",  won: 27.9, unit: "월" },
-  blogM12:    { name: "블로그 월 12건 · 회원", won: 39.9, unit: "월" },
-  memberCap:  { name: "로컬핀 회원 기본 관리 (3개월 이후 4개월차부터, 플레이스 기본·홈페이지·블로그 관리)", won: 9.9, unit: "월", sum: 19.8 },
-  growthHomeMember: { name: "GROWTH + 홈페이지 유지관리 · 로컬핀 회원 (4개월차부터, 글쓰기 별도)", won: 12.9, unit: "월" },
-  growthHome: { name: "GROWTH + 홈페이지 유지관리", won: 32.8, unit: "월", minMonths: 3 }
+  blogM4:     { name: "블로그 월 4건 · 회원",  won: 15.9, unit: "월" },
+  blogM8:     { name: "블로그 월 8건 · 회원",  won: 24.9, unit: "월" },
+  blogM12:    { name: "블로그 월 12건 · 회원", won: 34.9, unit: "월" },
+  memberCap:  { name: "로컬핀 회원 기본 관리 (3개월 이후 4개월차부터, 플레이스 기본·홈페이지·블로그 관리)", won: 6.9, unit: "월", sum: 16.8 },
+  growthHomeMember: { name: "GROWTH + 홈페이지 유지관리 · 로컬핀 회원 (4개월차부터, 글쓰기 별도)", won: 9.9, unit: "월" },
+  growthHome: { name: "GROWTH + 홈페이지 유지관리", won: 28.9, unit: "월", minMonths: 3 }
 };
 window.LP_FREE = { placeBasicMonths: 1, placeMonths: 3, homeMonths: 1 };
 window.lpWon = k => { const p = window.LP_PRICES[k]; return p.won + "만원" + (p.from ? "부터" : ""); };
@@ -68,6 +68,10 @@ window.LP_VALUE.blog8 = [["pen", "블로그 글 월 8건 주제·원고·발행"
 window.LP_VALUE.blog12 = [["pen", "블로그 글 월 12건 주제·원고·발행", 1200000], ["img", "글마다 본문 이미지 제작", 240000], ["info", "블로그 기본 상태 확인", 50000], ["chart", "방문자·검색어 월간 요약", 50000]];
 window.LP_VALUE.searchAd = [["search", "AI 활용 지역+업종 키워드 조사·검색량 표", 200000], ["list", "캠페인·광고그룹 구조 설계", 150000], ["pen", "광고 문구·확장 소재 작성 (과장·보장 표현 검토)", 200000], ["info", "노출 지역·시간·매체·제외 키워드 설정", 100000], ["chat", "전화·신청 집계(전환 추적) 연결", 150000], ["chart", "시작 2주 뒤 성과 보고 입찰가 조정 1회", 100000]];
 window.LP_VALUE.searchAdCare = [["chart", "주 1회 입찰가·키워드 점검", 120000], ["search", "돈 새는 검색어·안 쓰는 키워드 정리", 60000], ["pen", "개강·예약 일정이 바뀌면 문구 갱신", 50000], ["list", "월 성과 한 장 보고 (전화·신청 수 포함)", 70000]];
+window.LP_VALUE.homeLight = [["web", "반응형 원페이지 디자인·제작 (5개 구간)", 800000], ["doc", "주신 자료를 다듬어 글 정리", 200000], ["info", "모바일 점검·상담 버튼 연결·검색 등록", 300000], ["pen", "공개 전 수정 1회", 100000], ["cal", "납품 후 2주 보완", 100000]];
+window.LP_VALUE.homeStd = [["web", "STANDARD 범위 전체", "home"]];
+window.LP_VALUE.homePremium = [["web", "STANDARD 범위 전체", "home"], ["web", "서브 4페이지 디자인·제작", 1200000], ["search", "과정·서비스마다 따로 검색되는 페이지와 검색 정보", 400000], ["img", "첫 화면 시안 2종", 300000], ["star", "로고 기본형 1종", 500000], ["doc", "후기·소식 페이지", 200000], ["cal", "수정 1회 추가 · 무상 보완 3개월로 연장", 200000]];
+window.LP_VALUE.homeMaster = [["web", "PREMIUM 범위 전체", "homePremium"], ["web", "서브 5페이지 추가 (총 10페이지)", 1500000], ["img", "첫 화면 시안 1종 추가 (총 3종)", 200000], ["chat", "대표 인터뷰 60분과 전체 글 작성", 600000], ["star", "브랜드 키트 (로고 세트·색·글꼴 안내·명함 디자인)", 800000], ["img", "업장 사진 전체 보정·촬영 안내서", 400000], ["cal", "수정 2회 추가 · 무상 보완 6개월로 연장", 300000]];
 window.LP_VALUE.placeAd = [["star", "플레이스 BRANDING 전체", "place"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.LP_VALUE.placeBlog = [["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"]];
 window.LP_VALUE.webBasic = [["web", "홈페이지 제작 전체", "home"], ["info", "플레이스 BASIC 전체", "placeBasic"]];

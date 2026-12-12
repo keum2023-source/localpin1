@@ -138,6 +138,28 @@
   const primary = rail.querySelector(".rail-primary");
   const secondary = rail.querySelector(".rail-secondary");
 
+  // 홈페이지가 들어간 구성은 홈페이지 단계(LIGHT·STANDARD·PREMIUM·MASTER)를 패널에서 바로 고릅니다. 2026-12-12
+  const TIER = {
+    light:  { nm: "LIGHT",    won: 99,  d: "원페이지 5개 구간 · 약 7영업일", items: ["반응형 원페이지 (5개 구간)", "주신 자료를 다듬어 글 정리", "휴대폰 맞춤·상담 버튼·지도·검색 등록", "공개 전 수정 1회 · 납품 후 2주 보완"] },
+    std:    { nm: "STANDARD", won: 149, d: "원페이지 최대 8개 구간 · 2~3주", items: ["AI 지역 검색·경쟁 홈페이지 분석", "글 전부 작성 · 브랜드 메시지 기획", "반응형 원페이지 (최대 8개 구간)", "공개 전 수정 2회 · 납품 후 1개월 보완"] },
+    prem:   { nm: "PREMIUM",  won: 275, d: "메인+서브 4페이지 · 로고 기본형 · 4~5주", items: ["STANDARD 범위 전체", "서브 4페이지 · 과정·서비스마다 따로 검색되게", "첫 화면 시안 2종 · 로고 기본형 1종 · 후기·소식 페이지", "공개 전 수정 3회 · 납품 후 3개월 보완"] },
+    master: { nm: "MASTER",   won: 390, d: "메인+서브 9페이지 · 브랜드 키트 · 6~7주", items: ["PREMIUM 범위 전체", "메인+서브 9페이지 (총 10페이지) · 첫 화면 시안 3종", "대표 인터뷰 60분 · 브랜드 키트 (로고 세트·색·글꼴·명함 디자인)", "공개 전 수정 5회 · 납품 후 6개월 보완"] },
+  };
+  const BASE = { home: [], webBasic: ["basic"], placeHome: ["brand"], placeHomeAd: ["brand", "ad"], allInOne: ["brand", "blog"], allInOneAd: ["brand", "blog", "ad"] };
+  const PART = { brand: 99, basic: 49, blog: 39, ad: 29 };
+  let tier = "std";
+  function tierPrice(key, t) {
+    const b = BASE[key], has = k => b.includes(k), d = window.LP_PRICES ? TIER[t].won - 149 : 0;
+    const sum = Math.round((b.reduce((a, k) => a + PART[k], 0) + TIER[t].won) * 10) / 10;
+    let won = sum, name = "";
+    if (key === "home") won = TIER[t].won;
+    else if (has("brand") && has("blog") && t === "master") { won = 490; name = "ALL-IN-ONE MASTER"; return { won, sum: has("ad") ? sum : Math.round((sum + PART.ad) * 10) / 10, name }; }
+    else if (has("brand") && has("blog")) { won = 249 + d + (has("ad") ? 24 : 0); }
+    else if (has("brand")) { won = 199 + d + (has("ad") ? 24 : 0); }
+    else if (has("basic")) { won = 179 + d; }
+    return { won, sum, name };
+  }
+
   function select(index, moveFocus = false) {
     const p = list[index];
     if (!p) return;
@@ -151,22 +173,31 @@
     const term = p.unit === "월" ? (mm === 1 ? "1개월 단위" : `최소 ${mm}개월`) : "1회";
     const price = window.LP_PRICES[p.key];
     const mo = p.unit === "월" ? "월 " : "";
-    const saving = price.sum ? `<p class="rail-saving"><span>각각 ${mo}<s>${escapeHtml(window.lpSum(p.key))}</s> → 함께 ${mo}${escapeHtml(window.lpWon(p.key))}</span><strong>${p.unit === "월" ? "매월 " : price.from ? "기본 구성 기준 " : ""}${escapeHtml(window.lpSave(p.key))} 절약</strong></p>` : "";
+    const tiered = p.key in BASE;
+    if (tiered && p.key !== "home" && tier === "light") tier = "std"; // LIGHT는 묶음 할인 제외라 홈페이지만 고를 때만
+    const tp = tiered ? tierPrice(p.key, tier) : null;
+    const wonText = tiered ? `${tp.won}만원${tier === "light" ? "" : "부터"}` : window.lpWon(p.key);
+    const cartKeys = tiered ? [...BASE[p.key], tier].concat(tp.name ? ["ad"] : []) : null;
+    const tierBox = tiered ? `<div class="rail-tier"><span>홈페이지 단계</span><div>${Object.entries(TIER).filter(([k]) => p.key === "home" || k !== "light").map(([k, v]) => `<button type="button" data-tier="${k}" aria-pressed="${k === tier}">${v.nm}${k === "prem" ? "<i>추천</i>" : ""}<small>${v.won}만원</small></button>`).join("")}</div><p>${escapeHtml(TIER[tier].d)}</p></div>` : "";
+    const saving = tiered ? (p.key !== "home" && tp.sum > tp.won ? `<p class="rail-saving"><span>각각 <s>${tp.sum}만원</s> → 함께 ${wonText}</span><strong>${Math.round((tp.sum - tp.won) * 10) / 10}만원 절약</strong></p>` : "") : price.sum ? `<p class="rail-saving"><span>각각 ${mo}<s>${escapeHtml(window.lpSum(p.key))}</s> → 함께 ${mo}${escapeHtml(window.lpWon(p.key))}</span><strong>${p.unit === "월" ? "매월 " : price.from ? "기본 구성 기준 " : ""}${escapeHtml(window.lpSave(p.key))} 절약</strong></p>` : "";
     panel.innerHTML = `
       <span class="rail-kicker">${escapeHtml(p.unit === "월" ? "매달 정기관리" : "처음 한 번 구축")}</span>
-      <h2>${escapeHtml(p.name)}</h2>
-      <p class="rail-price"><strong>${p.unit === "월" ? "월 " : ""}${escapeHtml(window.lpWon(p.key))}</strong><small>${escapeHtml(term)} · 부가세 별도</small></p>
+      <h2>${escapeHtml(tiered && tp.name ? tp.name + " · 홈페이지 MASTER + 플레이스 BRANDING + 블로그 + 검색광고" : p.name)}</h2>
+      ${tierBox}
+      <p class="rail-price"><strong>${p.unit === "월" ? "월 " : ""}${escapeHtml(wonText)}</strong><small>${escapeHtml(term)} · 부가세 별도</small></p>
       ${saving}
       <p class="rail-intro">${escapeHtml(p.intro)}</p>
-      <ul class="rail-list">${p.items.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+      <ul class="rail-list">${(tiered ? (p.key === "home" ? TIER[tier].items : [`홈페이지 ${TIER[tier].nm} 범위 (${TIER[tier].d.split(" · ")[0]})`].concat(p.items.filter(x => !/홈페이지/.test(x)))) : p.items).map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
       <p class="rail-note">${escapeHtml(p.note)}</p>
     `;
+    panel.dataset.railSet = cartKeys ? cartKeys.join(",") : "";
+    panel.querySelectorAll("[data-tier]").forEach(btn => btn.addEventListener("click", () => { tier = btn.dataset.tier; select(index); }));
     const href = p.pick ? `./?pick=${encodeURIComponent(p.pick)}#contact` : "./#contact"; // 월 관리만 고른 경우 구축 카드는 고르지 않음
     primary.href = href;
     primary.textContent = p.unit === "월" ? "관리 신청하기" : "제작 신청하기";
     secondary.href = href;
     const minMonths = window.LP_PRICES[p.key].minMonths;
-    const selected = `${p.name} · ${p.unit === "월" ? "월 " : ""}${window.lpWon(p.key)}
+    const selected = `${tiered && tp.name ? tp.name : p.name}${tiered ? " (홈페이지 " + TIER[tier].nm + ")" : ""} · ${p.unit === "월" ? "월 " : ""}${wonText}
       ${minMonths ? (minMonths === 1 ? " · 1개월 단위" : ` · 최소 ${minMonths}개월`) : " · 1회"}${kind === "growth" ? " · 초기 구축 필요 여부 무료 브랜드 진단" : ""}`.replace(/\s+/g, " ").trim();
     primary.dataset.offer = `[${p.unit === "월" ? "관리 신청" : "제작 신청"}] ${selected}`;
     secondary.dataset.offer = `[무료 브랜드 진단] ${selected}`;
