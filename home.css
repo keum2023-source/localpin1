@@ -524,3 +524,8 @@ footer.site-foot a{color:#B4C2BA;text-decoration:underline}
 .ai-feat i{color:#17874F}
 .ai-feat p{color:#4F5B54}
 .dk .chc-tip,.dk .chc-tip::after{background:#17874F}
+/* 휴대폰 상단바: 메뉴 6개가 한 줄에 들어가게 */
+@media(max-width:600px){.nav{justify-content:space-between;margin:0;gap:0}.nav a{padding:6px 4px;font-size:13px;letter-spacing:-.03em}}
+@media(max-width:350px){.nav a{font-size:12px;padding:6px 2px}}
+@media(max-width:400px){.nav a{font-size:12px;padding:6px 2px;letter-spacing:-.05em}}
+@media(max-width:340px){.nav a{font-size:11px;padding:6px 1px}}
