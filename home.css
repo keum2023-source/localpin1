@@ -505,3 +505,15 @@ footer.site-foot .logo{color:#fff;font-weight:800;display:flex;align-items:cente
 footer.site-foot a{color:#B4C2BA;text-decoration:underline}
 @media(max-width:900px){footer.site-foot{padding-bottom:110px}}
 .fm [hidden],[hidden]{display:none!important}
+/* 다섯 분야 카드: '보통은' 칸 높이를 맞춰 가운데 점선이 한 줄에 오게 */
+@media(min-width:901px){
+ .hf-v{grid-template-rows:auto auto auto 1fr}
+ .hf-v li{display:grid;grid-template-rows:subgrid;grid-row:span 4;align-content:start}
+ .hf-v .no{align-self:stretch}
+}
+/* 검은 비교표 글자 조금 더 선명하게 */
+.dk .hf-cmp .r>div{color:#A3B3AC}
+.dk .hf-cmp .r>div:first-child{color:#EEF4F0}
+.dk .hf-cmp .h>div small{color:#9DAEA6}
+.dk .hf-cmp .r{border-top-color:rgba(255,255,255,.1)}
+.dk .hf-cmp-note{color:#8C9D94}

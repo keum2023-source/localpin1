@@ -32,9 +32,13 @@ window.LP_PRICES = {
   // 단품 월 관리·결합 (블로그 단품 = 콘텐츠 제작 중심, 2026-11-16 확정)
   homeCare:   { name: "홈페이지 유지관리", won: 4.9,  unit: "월", minMonths: 1 },
   searchAdCare: { name: "검색광고 운영",   won: 9.9,  unit: "월", minMonths: 1 },
-  blog4:      { name: "블로그 월 4건",     won: 22,   unit: "월", minMonths: 3 },
-  blog8:      { name: "블로그 월 8건",     won: 34.9, unit: "월", minMonths: 3 },
-  blog12:     { name: "블로그 월 12건",    won: 49.9, unit: "월", minMonths: 3 },
+  blog4:      { name: "블로그 월 4건",     won: 22,   unit: "월", minMonths: 3, step: 3 },
+  blog8:      { name: "블로그 월 8건",     won: 34.9, unit: "월", minMonths: 3, step: 3 },
+  blog12:     { name: "블로그 월 12건",    won: 49.9, unit: "월", minMonths: 3, step: 3 },
+  // 블로그 글 회원 요금 (2026-12-12 확정): 4개월차부터만. 월 관리 3개월 이상 회원, 또는 블로그 단품 6개월 한 번에 결제 시 4~6개월째
+  blogM4:     { name: "블로그 월 4건 · 회원",  won: 17.9, unit: "월" },
+  blogM8:     { name: "블로그 월 8건 · 회원",  won: 27.9, unit: "월" },
+  blogM12:    { name: "블로그 월 12건 · 회원", won: 39.9, unit: "월" },
   memberCap:  { name: "로컬핀 회원 기본 관리 (3개월 이후 4개월차부터, 플레이스 기본·홈페이지·블로그 관리)", won: 9.9, unit: "월", sum: 19.8 },
   growthHomeMember: { name: "GROWTH + 홈페이지 유지관리 · 로컬핀 회원 (4개월차부터, 글쓰기 별도)", won: 12.9, unit: "월" },
   growthHome: { name: "GROWTH + 홈페이지 유지관리", won: 32.8, unit: "월", minMonths: 3 }
