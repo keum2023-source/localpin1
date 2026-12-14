@@ -26,3 +26,7 @@
   /* 상세 안 덜 중요한 덩어리 */
   .hp-anatomy, #cases-place .dsg-teaser, #search-ad .sa-flow { display: none !important; }
 }
+
+/* 문구 고치기 도구로 바꾼 글자 크기 (휴대폰 --fz-m, PC --fz-p) */
+[data-fz]{zoom:var(--fz-m,1)}
+@media (min-width:601px){[data-fz]{zoom:var(--fz-p,1)}}

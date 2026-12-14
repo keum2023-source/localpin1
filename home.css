@@ -559,3 +559,7 @@ footer.site-foot a{color:#B4C2BA;text-decoration:underline}
  .dk .hf-cmp .r>div:last-child{background:rgba(45,190,116,.12)}
  .dk .hf-cmp .h>div:last-child{background:linear-gradient(160deg,#1C8A52,#0E4A2C)!important}
 }
+
+/* 문구 고치기 도구로 바꾼 글자 크기 (휴대폰 --fz-m, PC --fz-p) */
+[data-fz]{zoom:var(--fz-m,1)}
+@media (min-width:601px){[data-fz]{zoom:var(--fz-p,1)}}
