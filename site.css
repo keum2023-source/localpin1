@@ -3332,3 +3332,13 @@ h1, h2, h3, h4, .h2, .lead, p, li, dt, dd, th, td, summary, figcaption, label, s
   .pv { font-size: 13px; white-space: nowrap; }
   .ap-name em, .offer-card em, .scope-cmp span { white-space: nowrap; }
 }
+
+/* 정가 → 지금 가격 (261214) */
+.lp-was { display: inline-block; margin-right: 6px; color: #8a948e; font-size: .5em; font-weight: 600; text-decoration-thickness: 1.5px; letter-spacing: -0.01em; vertical-align: middle; white-space: nowrap; }
+.lp-was-s { font-size: .82em; }
+.lp-off { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 6px; background: #fde8e4; color: #c63a22; font-size: 12px; font-style: normal; font-weight: 800; vertical-align: middle; white-space: nowrap; letter-spacing: 0; }
+td .lp-off, th .lp-off { margin-left: 3px; padding: 0 4px; font-size: 10.5px; }
+.x-dk .lp-was, .dk .lp-was, .price-card .lp-was, .lux .lp-was, .featured.dark .lp-was { color: rgba(255,255,255,.55); }
+.x-dk .lp-off, .dk .lp-off, .price-card .lp-off { background: #ffde3d; color: #1b2a22; }
+.offer-price small, .sa-price small { display: inline-block; white-space: nowrap; }
+@media (max-width: 600px) { td .lp-was, td .lp-off, th .lp-was, th .lp-off { display: none; } }

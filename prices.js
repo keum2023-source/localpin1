@@ -22,8 +22,12 @@ window.LP_PRICES = {
   allInOne:   { name: "ALL-IN-ONE (홈페이지 + 플레이스 BRANDING + 블로그)", won: 249, unit: "1회", from: true, sum: 287 },
   placeHomeAd: { name: "SIGNATURE PLUS (SIGNATURE + 검색광고 세팅)", won: 223, unit: "1회", from: true, sum: 277 },
   allInOneAd: { name: "ALL-IN-ONE PLUS (ALL-IN-ONE + 검색광고 세팅)", won: 273, unit: "1회", from: true, sum: 316 },
-  allInOnePremium: { name: "ALL-IN-ONE · PREMIUM 홈페이지", won: 375, unit: "1회", from: true },
-  allInOneMaster: { name: "ALL-IN-ONE MASTER (홈페이지 MASTER + 플레이스 BRANDING + 블로그 + 검색광고)", won: 490, unit: "1회", from: true, sum: 557 },
+  allInOnePremium: { name: "ALL-IN-ONE PREMIUM (홈페이지 PREMIUM + 플레이스 BRANDING + 블로그)", won: 349, unit: "1회", from: true, sum: 413 },
+  allInOnePremiumAd: { name: "ALL-IN-ONE PREMIUM PLUS (+ 검색광고 세팅)", won: 375, unit: "1회", from: true, sum: 442 },
+  allInOneMaster: { name: "ALL-IN-ONE MASTER (홈페이지 MASTER + 플레이스 BRANDING + 블로그 + 검색광고)", won: 469, unit: "1회", from: true, sum: 557 },
+  // 기간 패키지 (2026-12-14): 구축 + 운영을 한 번에. sum = 지금 요금으로 따로 할 때 합계
+  aioPremium6: { name: "ALL-IN-ONE PREMIUM 6개월 (PREMIUM PLUS 구축 + 6개월 운영)", won: 529, unit: "1회", from: true, sum: 665.5 },
+  aioMaster12: { name: "ALL-IN-ONE MASTER 1년 (MASTER 구축 + 12개월 운영)", won: 790, unit: "1회", from: true, sum: 994.7 },
   localPremium: { name: "LOCAL PREMIUM (플레이스 BRANDING + 블로그 + 검색광고 + 글 4건·첫 달 관리)", won: 189, unit: "1회", sum: 216.9 },
   // 매달: 정기관리
   basic:      { name: "BASIC",   won: 12.9, unit: "월", minMonths: 1 },
@@ -43,11 +47,30 @@ window.LP_PRICES = {
   growthHomeMember: { name: "GROWTH + 홈페이지 유지관리 · 로컬핀 회원 (4개월차부터, 글쓰기 별도)", won: 9.9, unit: "월" },
   growthHome: { name: "GROWTH + 홈페이지 유지관리", won: 28.9, unit: "월", minMonths: 3 }
 };
+/* 정가 (2026-12-14 대표님 지시: "원래 ○○만원 → 지금 ○○만원"). 단품·월 관리는 정가, 패키지 정가는 구성 상품 정가의 합.
+   견적서·계약서에도 같은 정가와 할인을 적어 실제로 쓰는 요금으로 맞춥니다. 기간 패키지는 정가 대신 '따로 할 때 합계(sum)'를 보여 줍니다. */
+window.LP_LIST = { placeBasic: 69, place: 139, blogBuild: 55, homeLight: 139, homeStd: 209, home: 209, homePremium: 389, homeMaster: 549, searchAd: 39,
+  basic: 17.9, growth: 39.9, premium: 76.9, homeCare: 5.9, searchAdCare: 13.9, blog4: 29.9, blog8: 47.9, blog12: 69.9 };
+(L => { const a = (...k) => Math.round(k.reduce((x, y) => x + L[y], 0) * 10) / 10;
+  Object.assign(L, { placeBlog: a("place", "blogBuild"), placeAd: a("place", "searchAd"), webBasic: a("homeStd", "placeBasic"), placeHome: a("homeStd", "place"),
+    allInOne: a("homeStd", "place", "blogBuild"), placeHomeAd: a("homeStd", "place", "searchAd"), allInOneAd: a("homeStd", "place", "blogBuild", "searchAd"),
+    allInOnePremium: a("homePremium", "place", "blogBuild"), allInOnePremiumAd: a("homePremium", "place", "blogBuild", "searchAd"),
+    allInOneMaster: a("homeMaster", "place", "blogBuild", "searchAd"), localPremium: Math.round((a("place", "blogBuild", "searchAd") + 70) * 10) / 10, growthHome: a("growth", "homeCare") });
+})(window.LP_LIST);
+window.lpOff = (was, now) => Math.round((1 - now / was) * 100);
 window.LP_FREE = { placeBasicMonths: 1, placeMonths: 3, homeMonths: 1 };
 window.lpWon = k => { const p = window.LP_PRICES[k]; return p.won + "만원" + (p.from ? "부터" : ""); };
 window.lpSum = k => { const p = window.LP_PRICES[k]; return p.sum + "만원" + (p.from ? "부터" : ""); };
 window.lpSave = k => { const p = window.LP_PRICES[k]; return Number((p.sum - p.won).toFixed(1)) + "만원"; };
 document.querySelectorAll("[data-p]").forEach(el => { if (window.LP_PRICES[el.dataset.p]) el.textContent = window.lpWon(el.dataset.p); });
+document.querySelectorAll("[data-p]").forEach(el => {
+  const k = el.dataset.p, p = window.LP_PRICES[k]; if (!p || el.dataset.noList !== undefined || el.closest("[data-no-list]")) return;
+  const was = window.LP_LIST[k] || (p.sum && !window.LP_LIST[k] && /^aio/.test(k) ? p.sum : 0); if (!was || was <= p.won) return;
+  const box = el.closest(".offer-price,.ap-price,.pc-price,.sa-price,.xs-price,.core-growth-price,.lp-price,td,th"); if (!box || box.textContent.trim().length > 34 || box.querySelector(".lp-was")) return;
+  const tag = el.closest("td,th") ? "lp-was lp-was-s" : "lp-was";
+  el.insertAdjacentHTML("beforebegin", `<s class="${tag}" title="${/^aio/.test(k) ? "따로 할 때 합계" : "정가"}">${was}만원</s>`);
+  el.insertAdjacentHTML("afterend", `<em class="lp-off">${window.lpOff(was, p.won)}%↓</em>`);
+});
 document.querySelectorAll("[data-sum]").forEach(el => { if (window.LP_PRICES[el.dataset.sum]?.sum) el.textContent = window.lpSum(el.dataset.sum); });
 document.querySelectorAll("[data-save]").forEach(el => { if (window.LP_PRICES[el.dataset.save]?.sum) el.textContent = window.lpSave(el.dataset.save); });
 

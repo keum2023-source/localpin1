@@ -46,10 +46,12 @@ body.lpc-has{padding-bottom:110px}
 document.head.insertAdjacentHTML('beforeend','<style>'+css+'</style>');
 document.body.insertAdjacentHTML('beforeend','<div class="lpc" id="lpc"><div class="lpc-in"><div class="lpc-sheet"><div><h5>담은 상품</h5><ul class="lpc-list" id="lpc-l"></ul><a class="lpc-more" href="cart.html">다른 상품도 담아 보기 →</a></div><div><h5>금액 정리</h5><ul class="lpc-calc" id="lpc-c"></ul></div></div><div class="lpc-bar"><div class="lpc-chips" id="lpc-chips"></div><button class="lpc-tog" id="lpc-t" aria-label="담은 상품 자세히 보기">▲</button><span class="lpc-nudge" id="lpc-n"></span><div class="lpc-sum" id="lpc-s"></div><a class="lpc-btn" href="./#contact">이 구성으로 무료 진단 신청</a></div></div></div>');
 function calc(s){
+  if(s.place==='brand'&&s.home==='master'&&s.blog&&!s.ad)s=Object.assign({},s,{ad:'ad'});
   const ks=[s.place,s.home,s.blog,s.ad,s.plus].filter(Boolean); const sum=r1(ks.reduce((a,k)=>a+P[k],0));const pl=s.plus?49.9:0;
   const ok=s.home==='std'||s.home==='prem'||s.home==='master', d=ok?P[s.home]-149:0, light=s.home==='light'?99:0;
   let t=sum,name='';
-  if(s.place==='brand'&&s.home==='master'&&s.blog){t=490+pl;name='ALL-IN-ONE MASTER';}
+  if(s.place==='brand'&&s.home==='master'&&s.blog){t=469+pl;name='ALL-IN-ONE MASTER';}
+  else if(s.place==='brand'&&s.home==='prem'&&s.blog){t=(s.ad?375:349)+pl;name=s.ad?'ALL-IN-ONE PREMIUM PLUS':'ALL-IN-ONE PREMIUM';}
   else if(s.place==='brand'&&ok&&s.blog){t=249+d+(s.ad?24:0)+pl;name=s.ad?'ALL-IN-ONE PLUS':'ALL-IN-ONE';}
   else if(s.place==='brand'&&ok){t=199+d+(s.ad?24:0)+pl;name=s.ad?'SIGNATURE PLUS':'SIGNATURE';}
   else if(s.place==='basic'&&ok){t=179+d+(s.blog?39:0)+(s.ad?29:0)+pl;name='홈페이지 + 플레이스 BASIC';}
@@ -58,6 +60,8 @@ function calc(s){
   else if(s.place==='brand'&&s.ad){t=115+light+pl;name='BRANDING + 검색광고';}
   t=r1(t);return {ks,sum,t,name,save:r1(sum-t)};
 }
+const LK={brand:'place',basic:'placeBasic',light:'homeLight',std:'homeStd',prem:'homePremium',master:'homeMaster',blog:'blogBuild',ad:'searchAd'};
+function listOf(ks){const L=window.LP_LIST||{};return r1(ks.reduce((a,k)=>a+(k==='plus'?70:(L[LK[k]]||P[k])),0));}
 function nudge(){const cur=calc(sel);let best=null;
   for(const k of ['brand','std','blog','ad']){const g=G[k]; if(sel[g]===k) continue; if(g==='home'&&(sel.home==='prem'||sel.home==='master')) continue;
     const n=calc(Object.assign({},sel,{[g]:k})); const extra=r1(n.save-cur.save); if(extra>0&&(!best||extra>best.extra)) best={k,extra};}
@@ -78,13 +82,13 @@ function render(){
   document.querySelectorAll('[data-cart-set]').forEach(b=>{if(!b.dataset.cartSet)return;const on=sameSet(b.dataset.cartSet);b.classList.toggle('on',on);const t=b.classList.contains('it')?b.querySelector('.add'):b;if(t)t.textContent=on?'✓ 이 구성을 담았어요':'이 구성 담기';});
   const c=calc(sel),has=c.ks.length>0,el=document.getElementById('lpc');
   el.classList.toggle('hide',!has&&!always); document.body.classList.toggle('lpc-has',has||always);
-  const rate=c.save?Math.round(c.save/c.sum*1000)/10:0;
+  const rate=c.save?Math.round(c.save/c.sum*1000)/10:0; const was=listOf(c.ks), off=was>c.t?Math.round((1-c.t/was)*100):0;
   document.getElementById('lpc-chips').innerHTML=has?((c.name?'<span class="pk">'+c.name+'</span>':'')+c.ks.map(k=>'<span>'+N[k]+'</span>').join('')):'<em>상품을 담으면 합계와 묶음 할인이 여기에 보입니다</em>';
-  document.getElementById('lpc-s').innerHTML=has?((c.save?'<s>'+c.sum+'만원</s><span class="off">'+rate+'% 할인</span>':'')+'<b>'+c.t+'<small> 만원'+(sel.home&&sel.home!=='light'?'부터':'')+' · 부가세 별도</small></b>'):'<b>0<small> 만원</small></b>';
+  document.getElementById('lpc-s').innerHTML=has?((off?'<s>정가 '+was+'만원</s><span class="off">'+off+'% 할인</span>':'')+'<b>'+c.t+'<small> 만원'+(sel.home&&sel.home!=='light'?'부터':'')+' · 부가세 별도</small></b>'):'<b>0<small> 만원</small></b>';
   try{document.dispatchEvent(new CustomEvent('lpcart'))}catch(e){}
-  const n=nudge(); document.getElementById('lpc-n').textContent=(c.name==='ALL-IN-ONE MASTER'&&!sel.ad)?'＋ 검색광고 세팅이 이 패키지에 포함됩니다 (담아도 같은 금액)':n?('＋ '+N[n.k]+' 담으면 '+n.extra+'만원 더 할인'):(c.save?'✓ 받을 수 있는 묶음 할인을 모두 받았어요':'');
-  document.getElementById('lpc-l').innerHTML=c.ks.map(k=>'<li><b>'+N[k]+'</b><span>'+P[k]+'만원</span><button data-rm="'+k+'">빼기</button></li>').join('')||'<li>아직 담은 상품이 없습니다</li>';
-  document.getElementById('lpc-c').innerHTML='<li><span>따로 진행할 때 합계</span><span>'+c.sum+'만원</span></li>'+(c.save?'<li class="d"><span>'+c.name+' 묶음 할인 ('+rate+'%)</span><span>−'+c.save+'만원</span></li>':'<li><span>묶음 할인</span><span>없음</span></li>')+'<li class="t"><span>견적 금액</span><span>'+c.t+'만원</span></li>';
+  const n=nudge(); document.getElementById('lpc-n').textContent=(c.name==='ALL-IN-ONE MASTER'&&!sel.ad)?'✓ ALL-IN-ONE MASTER에는 검색광고 세팅이 기본으로 들어 있어요':n?('＋ '+N[n.k]+' 담으면 '+n.extra+'만원 더 할인'):(c.save?'✓ 받을 수 있는 묶음 할인을 모두 받았어요':'');
+  document.getElementById('lpc-l').innerHTML=c.ks.map(k=>'<li><b>'+N[k]+'</b><span>'+((window.LP_LIST||{})[LK[k]]?'<s>'+window.LP_LIST[LK[k]]+'</s> ':'')+P[k]+'만원</span><button data-rm="'+k+'">빼기</button></li>').join('')||'<li>아직 담은 상품이 없습니다</li>';
+  document.getElementById('lpc-c').innerHTML='<li><span>정가 합계</span><span>'+was+'만원</span></li><li class="d"><span>정가에서 로컬핀 할인</span><span>−'+r1(was-c.sum)+'만원</span></li><li><span>따로 진행할 때 합계</span><span>'+c.sum+'만원</span></li>'+(c.save?'<li class="d"><span>'+c.name+' 묶음 할인 ('+rate+'%)</span><span>−'+c.save+'만원</span></li>':'<li><span>묶음 할인</span><span>없음</span></li>')+'<li class="t"><span>견적 금액 (정가에서 '+off+'% 할인)</span><span>'+c.t+'만원</span></li>';
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-cart]'); if(b){e.preventDefault();const k=b.dataset.cart,g=G[k];sel[g]=sel[g]===k?null:k;render();return;}
@@ -94,4 +98,11 @@ document.addEventListener('click',e=>{
 });
 if(new URLSearchParams(location.search).get('open'))document.getElementById('lpc').classList.add('open');
 render();railBtn();
+// 카드 가격 위에 정가(패키지는 구성 정가의 합, 기간 패키지는 따로 할 때 합계) 취소선
+(function(){const L=window.LP_LIST||{},PR=window.LP_PRICES||{};
+  document.querySelectorAll('.it .pr').forEach(pr=>{if(pr.querySelector('s'))return;const it=pr.closest('.it');let was=0,now=parseFloat(pr.textContent);
+    const lk=pr.dataset.lk; if(lk&&/^aio/.test(lk)&&PR[lk])was=PR[lk].sum; else if(lk&&L[lk])was=L[lk];
+    else if(it.dataset.cart)was=L[LK[it.dataset.cart]]||0; else if(it.dataset.cartSet)was=listOf(it.dataset.cartSet.split(','));
+    if(!was||was<=now)return; pr.insertAdjacentHTML('afterbegin','<s>'+(/^aio/.test(lk||'')?'따로 ':'정가 ')+was+'만원</s>'); pr.insertAdjacentHTML('beforeend','<em>'+Math.round((1-now/was)*100)+'%↓</em>');});
+})();
 })();
