@@ -1,0 +1,28 @@
+/* 휴대폰 전용 정리 (600px 이하). PC에는 아무 영향 없음. 261214 */
+@media (max-width: 600px) {
+  .m-hide { display: none !important; }
+  main section, body > section { padding-top: 44px !important; padding-bottom: 44px !important; }
+  main section.sec-tight { padding-top: 32px !important; padding-bottom: 32px !important; }
+  /* 두 칸 격자: PC처럼 나란히 */
+  .m-g2 { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+  .m-g2 > * { min-width: 0; margin: 0 !important; padding: 12px !important; font-size: 13px; line-height: 1.45; }
+  .m-g2 > * h3, .m-g2 > * h4, .m-g2 > * b:first-child { font-size: 13.5px; word-break: keep-all; line-height: 1.35; }
+  .m-g2 > * p { font-size: 12.5px; line-height: 1.5; margin: 4px 0 0; }
+  /* 옆으로 넘기기: 카드 한 장 높이만 차지 */
+  .m-sw { display: flex !important; flex-wrap: nowrap !important; gap: 10px !important; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+          margin-left: -20px !important; margin-right: -20px !important; padding: 4px 20px 14px !important; scrollbar-width: none; grid-template-columns: none !important; }
+  .m-sw::-webkit-scrollbar { display: none; }
+  .m-sw > * { flex: 0 0 88% !important; max-width: 88% !important; scroll-snap-align: center; margin: 0 !important; }
+  .m-sw-hint { display: flex; align-items: center; justify-content: center; gap: 6px; margin: -4px 0 6px; font-size: 12px; color: #6b7a72; }
+  .m-sw-dots { display: inline-flex; gap: 4px; }
+  .m-sw-dots i { width: 6px; height: 6px; border-radius: 50%; background: #c9d6ce; }
+  .m-sw-dots i.on { background: #17874F; width: 16px; border-radius: 3px; }
+  .x-dk .m-sw-hint, .dk .m-sw-hint, .lux .m-sw-hint { color: #a9c2b4; }
+  /* 가치 목록은 접고, 합계·가격만 */
+  .vk:not(.m-open) .vk-list, .vk:not(.m-open) .vk-note { display: none; }
+  .m-vk-btn { display: block; width: 100%; margin: 6px 0 10px; padding: 10px; border: 1px solid #cfe0d6; border-radius: 10px; background: #f3f9f5; color: #17874F; font: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; }
+  /* 메인 비교표는 핵심 4줄만 */
+  .hf-cmp .r:nth-child(n+6) { display: none; }
+  /* 상세 안 덜 중요한 덩어리 */
+  .hp-anatomy, #cases-place .dsg-teaser, #search-ad .sa-flow { display: none !important; }
+}
