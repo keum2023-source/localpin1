@@ -329,7 +329,7 @@ header.top.x-dk .logo,header.top.x-dk .logo *{color:#fff}header.top.x-dk nav a{c
 .d-hero.x-dk h1{color:#fff;font-size:clamp(31px,4.6vw,54px);letter-spacing:-.045em}
 .d-hero.x-dk h1 .hl{background:none;color:#5FE39A}.d-hero.x-dk .back{color:#8C9D94}
 .d-hero.x-dk .price-card{background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 80px rgba(0,0,0,.4);backdrop-filter:blur(10px)}
-.d-hero.x-dk .price-card{color:#F2FAF5}.d-hero.x-dk .price-card .pc-k,.d-hero.x-dk .price-card .pc-note{color:#CFE3D7;opacity:1}.d-hero.x-dk .price-card .pc-list li::before{color:#5FE39A}.d-hero.x-dk .price-card .pc-note a{color:#9FF0C3}
+.d-hero.x-dk .price-card{color:#F2FAF5}.d-hero.x-dk .price-card .pc-k,.d-hero.x-dk .price-card .pc-note,.d-hero.x-dk .price-card .pc-value,.d-hero.x-dk .price-card .pc-value *{color:#CFE3D7;opacity:1}.d-hero.x-dk .price-card .pc-list li::before{color:#5FE39A}.d-hero.x-dk .price-card .pc-note a{color:#9FF0C3}
 .d-hero.x-dk .btn{background:linear-gradient(180deg,#2DBE74,#17874F);color:#fff;box-shadow:0 8px 30px rgba(45,190,116,.35)}
 .x-waves{position:absolute;left:0;right:0;bottom:0;width:100%;height:70%;pointer-events:none}
 .x-dk .x-pf{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.025));border-color:rgba(255,255,255,.1)}
