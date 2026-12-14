@@ -100,6 +100,9 @@ window.LP_VALUE.placeBlog = [["star", "플레이스 BRANDING 전체", "place"], 
 window.LP_VALUE.webBasic = [["web", "홈페이지 제작 전체", "home"], ["info", "플레이스 BASIC 전체", "placeBasic"]];
 window.LP_VALUE.placeHome = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"]];
 window.LP_VALUE.allInOne = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"]];
+window.LP_VALUE.allInOnePremium = [["web", "홈페이지 PREMIUM 전체", "homePremium"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"]];
+window.LP_VALUE.allInOnePremiumAd = [["web", "홈페이지 PREMIUM 전체", "homePremium"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"], ["search", "검색광고 세팅 전체", "searchAd"]];
+window.LP_VALUE.allInOneMaster = [["web", "홈페이지 MASTER 전체", "homeMaster"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.LP_VALUE.placeHomeAd = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.LP_VALUE.allInOneAd = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.lpValueItems = k => (window.LP_VALUE[k] || []).map(([ic, name, v]) => [ic, name, typeof v === "string" ? window.lpValueItems(v).reduce((s, x) => s + x[2], 0) : v]);

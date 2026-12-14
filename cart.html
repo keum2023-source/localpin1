@@ -94,15 +94,155 @@ a.it{text-decoration:none;color:inherit}
  .grp-t .more{margin-left:0}
  .steps li{font-size:13.5px}
 }
+
+/* ===== 상세페이지형 구성 (261214) ===== */
+.cx-hero{padding:72px 0 76px;overflow:hidden}
+.cx-hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.cx-hero h1{font-size:clamp(34px,4.6vw,56px)}
+.cx-jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.cx-jump a{font-size:14.5px;font-weight:700;color:#DFF8EA;background:rgba(95,227,154,.1);border:1px solid rgba(95,227,154,.32);padding:9px 15px;border-radius:999px;text-decoration:none}
+.cx-jump a:hover{background:rgba(95,227,154,.22)}
+.cx-col{position:relative;height:430px}
+.cx-col figure{position:absolute;margin:0;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.14)}
+.cx-col img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.cx-col figcaption{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#0F2A1C;background:#D8F56A;padding:5px 10px 5px 8px;border-radius:999px}
+.cx-col figcaption svg,.chs svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.cx-col .c1{left:0;top:20px;width:76%;height:280px}
+.cx-col .c2{right:0;top:0;width:31%;height:250px;border-radius:22px;border:5px solid #0A0F0C}
+.cx-col .c3{left:9%;bottom:0;width:44%;height:150px}
+.cx-col .c4{right:4%;bottom:6px;width:34%;height:170px}
+.cx-note{text-align:center;font-size:14.5px;color:var(--muted);margin-top:26px}
+.chs{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 2px}
+.chs i{display:inline-flex;align-items:center;gap:5px;font-style:normal;font-size:12.5px;font-weight:700;padding:4px 9px 4px 7px;border-radius:999px;white-space:nowrap}
+.chs i.on{background:#E3F4EA;color:#17603C}
+.chs i.off{background:#F1F3F2;color:#A3ADA7;text-decoration:line-through}
+/* 상황별 */
+.sits{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.it.sit{padding:0;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.sit-img{display:block;height:150px;overflow:hidden;background:#EEF2EF}
+.sit-img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .3s}
+.it.sit:hover .sit-img img{transform:scale(1.04)}
+.sit-body{display:flex;flex-direction:column;flex:1;padding:18px 18px 18px}
+.sit-q{font-size:18.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.3}
+.sit-s{font-size:13.5px;color:var(--muted);margin:6px 0 12px;line-height:1.5;word-break:keep-all}
+.sit-to{font-size:11.5px;font-weight:800;letter-spacing:.08em;color:var(--accent);border-top:1px dashed var(--line);padding-top:12px}
+.it.sit b{font-size:17px;margin:2px 0 0}
+.it.sit .add,.it.bc .add{display:block;text-align:center;margin-top:12px;padding:11px;border-radius:12px;background:#EAF4EE;color:#17603C;font-weight:700;font-size:14.5px}
+.it.on .add{background:#2DBE74;color:#fff}
+/* 추천 3가지 */
+.bcs{display:grid;grid-template-columns:1fr 1.08fr 1fr;gap:18px;align-items:stretch}
+.it.bc{padding:0;overflow:visible;display:flex;flex-direction:column;align-items:stretch!important}
+.it.sit{align-items:stretch!important}
+.it.bc .rb{position:absolute;top:-13px;left:50%;transform:translateX(-50%);z-index:2;font-size:12.5px;font-weight:800;background:#fff;color:var(--accent);border:1.5px solid var(--accent);padding:4px 14px;border-radius:999px;white-space:nowrap}
+.it.bc.hot{border:2px solid var(--accent);box-shadow:0 24px 60px rgba(23,96,60,.18);transform:translateY(-8px)}
+.it.bc.hot .rb{background:var(--accent);color:#fff}
+.viz{position:relative;display:block;height:190px;margin:0;border-radius:18px 18px 0 0;overflow:hidden;background:linear-gradient(160deg,#E3F1E8,#F6FAF7)}
+.viz img{position:absolute;object-fit:cover;object-position:top;border-radius:10px;box-shadow:0 10px 26px rgba(16,48,31,.22);background:#fff}
+.viz .v1{left:7%;top:22px;width:66%;height:150px}
+.viz .v2{right:7%;top:14px;width:26%;height:160px;border-radius:14px;border:3px solid #10301F}
+.viz.n3 .v1{width:58%}
+.viz .v3{left:42%;bottom:-6px;width:30%;height:84px;border:2px solid #fff}
+.it.bc.hot .viz{background:linear-gradient(160deg,#17603C,#0F4A2D)}
+.bc-body{display:flex;flex-direction:column;flex:1;padding:18px 22px 22px}
+.it.bc b{font-size:21px}
+.bc-val{font-size:13px;color:var(--muted);margin-top:12px}.bc-val b{font-size:13px!important;color:var(--ink);margin:0!important;display:inline!important}
+.bc-per{font-size:12.5px;color:#5E6A63;margin-top:2px}
+.it.bc .pr{font-size:30px;padding-top:4px}
+/* 비교표 */
+.cmp-wrap{overflow-x:auto;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.cmp{width:100%;min-width:900px;border-collapse:collapse;font-size:14px}
+.cmp th,.cmp td{padding:13px 12px;text-align:center;border-bottom:1px solid #EDF1EE;vertical-align:middle;word-break:keep-all}
+.cmp thead th{font-size:13px;font-weight:800;letter-spacing:.04em;color:var(--ink);background:#F6FAF7;padding-top:22px;position:relative}
+.cmp thead th em{position:absolute;top:4px;left:50%;transform:translateX(-50%);font-style:normal;font-size:10.5px;background:var(--accent);color:#fff;padding:1px 8px;border-radius:999px}
+.cmp tbody th{text-align:left;font-weight:700;color:var(--ink);white-space:nowrap;background:#fff;position:sticky;left:0;z-index:1}
+.cmp td small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.cmp .y{color:var(--accent);font-weight:900;font-size:16px}.cmp .no{color:#C4CCC7}
+.cmp .hot{background:#EFF8F2}.cmp thead th.hot{background:#DDF0E4}
+.cmp .lst s{color:#8a948e;font-size:13px}
+.cmp .now b{display:block;font-size:17px;color:var(--ink);letter-spacing:-.03em}
+.cmp .now .off{display:inline-block;margin-top:4px;font-size:11.5px;font-weight:800;background:#fde8e4;color:#c63a22;padding:1px 7px;border-radius:6px}
+.cmp .act td{border-bottom:0}
+.cbtn{white-space:nowrap;font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid var(--accent);background:#fff;color:var(--accent);padding:8px 16px;border-radius:999px;cursor:pointer}
+.cbtn.on{background:var(--accent);color:#fff}
+.cmp-hint{display:none}
+.sit-hint{display:none;text-align:center;font-size:13px;color:var(--muted);margin-top:4px}
+/* 기간 패키지 */
+.cx-period .it{--bg:#fff;--tint:#F3F8F5;--ink:#14171D;--text:#303338;--muted:#5B626C;--line:#E6EAE7;color:#303338;background:#fff}
+.cx-period{background:linear-gradient(180deg,#0E1F16,#0A1510)}
+.cx-period .sec-head h2{color:#fff}.cx-period .sec-head p{color:#B9CDC2}
+.per-viz{display:flex;align-items:stretch;justify-content:center;gap:0;margin:0 auto 30px;max-width:900px}
+.per-viz span{flex:1;background:rgba(95,227,154,.08);border:1px solid rgba(95,227,154,.28);border-radius:16px;padding:14px 16px;color:#E6EFEA;font-weight:700;font-size:15px;text-align:center}
+.per-viz span b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#5FE39A;color:#06210F;font-size:13px;margin-right:6px}
+.per-viz small{display:block;font-size:12.5px;font-weight:500;color:#A9BEB2;margin-top:4px}
+.per-viz i{flex:0 0 28px;align-self:center;height:2px;background:#5FE39A;position:relative}
+.per-viz i::after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-left-color:#5FE39A}
+@media(max-width:1000px){.sits{grid-template-columns:1fr 1fr}.bcs{grid-template-columns:1fr}.it.bc.hot{transform:none}.cx-hero-in{grid-template-columns:1fr}.cx-col{height:340px;max-width:560px}}
+@media(max-width:600px){
+ .cx-hero{padding:44px 0 40px}.cx-jump a{font-size:13px;padding:7px 11px}
+ .cx-col{height:250px;margin-top:6px}.cx-col .c1{height:170px;top:12px}.cx-col .c2{height:160px}.cx-col .c3{height:96px}.cx-col .c4{height:110px}.cx-col figcaption{font-size:11px;left:6px;bottom:6px}
+ .sits{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:4px 20px 14px;scrollbar-width:none}
+ .sits::-webkit-scrollbar{display:none}
+ .it.sit{flex:0 0 84%;scroll-snap-align:center}
+ .sit-img{height:130px}
+ .sit-hint{display:block!important}
+ .bcs .hot{order:-1}
+ .sit-body{padding:14px 14px 14px}.sit-q{font-size:16.5px}.sit-s{font-size:12.5px;margin:4px 0 8px}
+ .it.sit .pr{font-size:20px;text-align:left}
+ .viz{height:160px}.viz .v1{height:124px}.viz .v2{height:132px}
+ .bc-body{padding:16px 18px 18px}.it.bc .pr{font-size:26px;text-align:left}
+ .cmp-hint{display:block;text-align:right;margin-top:8px}
+ .cmp{min-width:760px;font-size:13px}.cmp th,.cmp td{padding:10px 8px}
+ .per-viz{flex-direction:column;gap:8px}.per-viz i{display:none}
+}
 </style></head><body data-cart-page>
 <header class="top dk"><div class="wrap"><a class="logo" href="./"><img src="logo-mark.png" alt="" width="34" height="34">로컬핀 마케팅</a><nav class="nav"><a href="./#owner">로컬핀 소개</a><a href="homepage.html">홈페이지</a><a href="place.html">플레이스</a><a href="blog.html">블로그</a><a href="growth.html">GROWTH</a><a href="cart.html" aria-current="page">상품·패키지</a></nav><a class="btn btn-primary btn-sm" href="./#contact">무료 진단 신청</a></div></header>
-<section class="hero sub dk" style="padding:64px 0 56px"><div class="wrap hero-in"><div>
-  <span class="chip">상품 담기</span>
-  <h1 style="font-size:clamp(32px,5vw,58px)">필요한 것만 담으면,<br><em>묶음 할인</em>이 바로 보입니다.</h1>
-  <p class="lead"><b>담는 상품은 모두 템플릿 없는 1:1 맞춤 제작입니다.</b><br>담을 때마다 아래 바에서 합계·할인 금액·할인율이 바뀝니다.<br><b>ALL-IN-ONE 249만원부터 ALL-IN-ONE MASTER 469만원까지</b>, 구성은 직접 고르실 수 있습니다.</p>
-  <ol class="steps"><li><b>1</b>필요한 상품 담기</li><li><b>2</b>아래 바에서 할인·합계 확인</li><li><b>3</b>담은 구성으로 무료 진단 신청</li></ol>
+<section class="hero sub dk cx-hero"><div class="wrap cx-hero-in"><div>
+  <span class="chip">상품 · 패키지</span>
+  <h1>무엇을 맡길지,<br><em>한눈에 고르세요.</em></h1>
+  <p class="lead"><b>모든 상품은 템플릿 없는 1:1 맞춤 제작입니다.</b><br>지금 상황을 고르면 맞는 구성을 바로 보여 드리고, 담을 때마다 아래 바에서 정가·할인·견적 금액이 바뀝니다.</p>
+  <nav class="cx-jump"><a href="#situation">① 상황별 추천</a><a href="#best">② 추천 패키지 3가지</a><a href="#compare">③ 한눈에 비교</a><a href="#build">④ 직접 골라 담기</a></nav>
+</div>
+<div class="cx-col" aria-hidden="true">
+  <figure class="c1"><img src="gal-sd-pc.webp" alt="" loading="eager"><figcaption><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>홈페이지</figcaption></figure>
+  <figure class="c2"><img src="sd-place-1.jpg" alt=""><figcaption><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>플레이스</figcaption></figure>
+  <figure class="c3"><img src="blog-info.webp" alt=""><figcaption><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>블로그</figcaption></figure>
+  <figure class="c4"><img src="ps-sh-1.webp" alt=""><figcaption><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>홍보 이미지</figcaption></figure>
 </div></div></section>
-<section style="padding-top:64px"><div class="wrap">
+<section id="situation" class="tinted"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">STEP 1 · 상황별 추천</span><h2>지금 우리 업장은<br><em>어느 쪽에 가깝나요?</em></h2><p>가장 가까운 상황을 누르면 그 구성이 바로 담깁니다.</p></div>
+  <div class="sits">
+<button class="it sit" data-cart-set="brand,std,blog"><span class="sit-img"><img src="gal-ondam-pc.webp" alt="" loading="lazy"></span><span class="sit-body"><span class="sit-q">아직 제대로 된 게 없어요</span><span class="sit-s">홈페이지도 없고, 플레이스·블로그도 손을 못&nbsp;댔어요</span><span class="sit-to">추천 구성</span><b>ALL-IN-ONE</b><span class="chs"><i class="on"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>홈페이지 STANDARD</i><i class="on"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>플레이스</i><i class="on"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>블로그</i><i class="off"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>검색광고</i></span><span class="pr" data-lk="allInOne"></span><span class="add">이 구성 담기</span></span></button>
+<button class="it sit" data-cart-set="brand,blog,ad,plus"><span class="sit-img"><img src="blog-info.webp" alt="" loading="lazy"></span><span class="sit-body"><span class="sit-q">홈페이지는 이미 있어요</span><span class="sit-s">손님이 찾아오는 길(검색·플레이스·블로그)을 키우고&nbsp;싶어요</span><span class="sit-to">추천 구성</span><b>LOCAL PREMIUM</b><span class="chs"><i class="off"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>홈페이지</i><i class="on"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>플레이스</i><i class="on"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>블로그</i><i class="on"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>검색광고</i><i class="on"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg>첫 달 관리</i></span><span class="pr" data-lk="localPremium"></span><span class="add">이 구성 담기</span></span></button>
+<button class="it sit" data-cart-set="brand"><span class="sit-img"><img src="sd-place-2.jpg" alt="" loading="lazy"></span><span class="sit-body"><span class="sit-q">플레이스부터 급해요</span><span class="sit-s">검색하면 나오는데, 첫 화면에서 우리 강점이 안&nbsp;보여요</span><span class="sit-to">추천 구성</span><b>플레이스 BRANDING</b><span class="chs"><i class="on"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>플레이스 BRANDING</i><i class="off"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>홈페이지</i><i class="off"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>블로그</i></span><span class="pr" data-lk="place"></span><span class="add">이 구성 담기</span></span></button>
+<a class="it sit" href="./?pick=aioPremium6#contact" data-offer="[상품 담기] ALL-IN-ONE PREMIUM 6개월"><span class="sit-img"><img src="work-sanghyun-2611.jpg" alt="" loading="lazy"></span><span class="sit-body"><span class="sit-q">만들고 6개월 맡기고 싶어요</span><span class="sit-s">세우는 것부터 자리 잡을 때까지 한 번에 맡기고&nbsp;싶어요</span><span class="sit-to">추천 구성</span><b>ALL-IN-ONE PREMIUM 6개월</b><span class="chs"><i class="on"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>홈페이지 PREMIUM</i><i class="on"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>플레이스</i><i class="on"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>블로그</i><i class="on"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>검색광고</i><i class="on"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg>6개월 운영</i></span><span class="pr" data-lk="aioPremium6"></span><span class="add">이 구성으로 진단 신청</span></span></a>
+  </div>
+  <p class="sit-hint">옆으로 넘겨 보세요 · 4가지 상황</p>
+  <p class="cx-note">어디에 가까운지 모르겠다면 비워 두고 신청하셔도 됩니다. 무료 진단에서 꼭 필요한 것부터 알려&nbsp;드립니다.</p>
+</div></section>
+<section id="best"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">STEP 2 · 추천 패키지</span><h2>처음 상담에서 가장 많이<br><em>권해 드리는 세 가지</em></h2><p>세 채널을 같은 이야기로 묶을수록 할인 폭이 커집니다.</p></div>
+  <div class="bcs">
+<button class="it bc " data-cart-set="brand,std"><span class="rb">SIGNATURE</span><span class="viz n2"><img class="v1" src="gal-sh-pc.webp" alt=""><img class="v2" src="sd-place-3.jpg" alt=""></span><span class="bc-body"><span class="n">SIGNATURE</span><b>홈페이지 + 플레이스</b><span class="chs"><i class="on"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>홈페이지</i><i class="on"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>플레이스</i><i class="off"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>블로그</i></span><span class="for">검색하면 플레이스, 눌러 보면 홈페이지까지 같은 원장님 이야기로</span><span class="inc"><i>홈페이지 STANDARD (상담형 원페이지)</i><i>플레이스 BRANDING (<span style="white-space:nowrap">이미지 5종·소개글·키워드</span>)</i><i>같은 브랜드 진단·메시지로 함께 제작</i><i>3개월 플레이스 무상 점검</i></span><span class="bc-val" data-value="placeHome"></span><span class="pr" data-lk="placeHome"></span><span class="bc-per">제작 약 3주</span><span class="add">이 구성 담기</span></span></button>
+<button class="it bc hot" data-cart-set="brand,std,blog"><span class="rb">BEST · 로컬핀 추천</span><span class="viz n3"><img class="v1" src="gal-sd-pc.webp" alt=""><img class="v2" src="sd-place-1.jpg" alt=""><img class="v3" src="blog-info.webp" alt=""></span><span class="bc-body"><span class="n">ALL-IN-ONE</span><b>세 채널을 한 번에</b><span class="chs"><i class="on"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>홈페이지</i><i class="on"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>플레이스</i><i class="on"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>블로그</i></span><span class="for">처음 시작하는 업장에 가장 많이 권하는 구성</span><span class="inc"><i>SIGNATURE 전부</i><i>블로그 초기 구축 (배너·메뉴·프로필)</i><i>블로그 핵심 글 2건</i><i>세 곳의 연락처·운영시간·말투 통일</i></span><span class="bc-val" data-value="allInOne"></span><span class="pr" data-lk="allInOne"></span><span class="bc-per">제작 약 3주 · 검색광고까지 넣으면 273만원</span><span class="add">이 구성 담기</span></span></button>
+<button class="it bc " data-cart-set="brand,prem,blog"><span class="rb">단계 올리기</span><span class="viz n3"><img class="v1" src="gal-maeumsup-pc.webp" alt=""><img class="v2" src="sd-place-4.jpg" alt=""><img class="v3" src="blog-info.webp" alt=""></span><span class="bc-body"><span class="n">ALL-IN-ONE PREMIUM</span><b>검색형 홈페이지 + 세 채널</b><span class="chs"><i class="on"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>홈페이지 PREMIUM</i><i class="on"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>플레이스</i><i class="on"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>블로그</i></span><span class="for">과정·서비스마다 따로 검색되게 하고 싶을 때</span><span class="inc"><i>홈페이지 PREMIUM (메인 + 서브 4장)</i><i>첫 화면 시안 2종·로고 기본형</i><i>플레이스 BRANDING + 블로그 초기 구축</i><i>검색 최적화(SEO·GEO) 서브페이지까지</i></span><span class="bc-val" data-value="allInOnePremium"></span><span class="pr" data-lk="allInOnePremium"></span><span class="bc-per">제작 약 5주 · 검색광고까지 넣으면 375만원</span><span class="add">이 구성 담기</span></span></button>
+  </div>
+</div></section>
+<section id="compare" class="tinted"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">STEP 3 · 한눈에 비교</span><h2>패키지마다 무엇이 들어가는지<br><em>한 표로 비교하세요</em></h2><p>모든 금액은 1회 구축 비용, 부가세 별도입니다. 정가는 구성 상품 정가의&nbsp;합입니다.</p></div>
+  <div class="cmp-wrap"><table class="cmp"><thead><tr><th></th><th class="">SIGNATURE</th><th class="hot"><em>BEST</em>ALL-IN-ONE</th><th class="">ALL-IN-ONE PLUS</th><th class="">ALL-IN-ONE PREMIUM</th><th class="">ALL-IN-ONE MASTER</th><th class="">LOCAL PREMIUM</th></tr></thead><tbody><tr><th>홈페이지</th><td class="">STANDARD<small>원페이지</small></td><td class="hot">STANDARD<small>원페이지</small></td><td class="">STANDARD<small>원페이지</small></td><td class="">PREMIUM<small>메인+서브 4장</small></td><td class="">MASTER<small>총 10페이지</small></td><td class=""><span class="no">–</span></td></tr><tr><th>플레이스 BRANDING</th><td class=""><span class="y">✓</span></td><td class="hot"><span class="y">✓</span></td><td class=""><span class="y">✓</span></td><td class=""><span class="y">✓</span></td><td class=""><span class="y">✓</span></td><td class=""><span class="y">✓</span></td></tr><tr><th>블로그 초기 구축</th><td class=""><span class="no">–</span></td><td class="hot"><span class="y">✓</span><small>글 2건</small></td><td class=""><span class="y">✓</span><small>글 2건</small></td><td class=""><span class="y">✓</span><small>글 2건</small></td><td class=""><span class="y">✓</span><small>글 2건</small></td><td class=""><span class="y">✓</span><small>글 6건</small></td></tr><tr><th>검색광고 세팅</th><td class=""><span class="no">–</span></td><td class="hot"><span class="no">–</span></td><td class=""><span class="y">✓</span></td><td class=""><small>PLUS로 추가</small></td><td class=""><span class="y">✓</span></td><td class=""><span class="y">✓</span></td></tr><tr><th>첫 달 운영 관리</th><td class=""><span class="no">–</span></td><td class="hot"><span class="no">–</span></td><td class=""><span class="no">–</span></td><td class=""><span class="no">–</span></td><td class=""><span class="no">–</span></td><td class=""><span class="y">✓</span></td></tr><tr><th>브랜드 키트</th><td class=""><span class="no">–</span></td><td class="hot"><span class="no">–</span></td><td class=""><span class="no">–</span></td><td class=""><small>로고 기본형</small></td><td class=""><span class="y">✓</span></td><td class=""><span class="no">–</span></td></tr><tr><th>제작 기간</th><td class="">약 3주</td><td class="hot">약 3주</td><td class="">약 3주</td><td class="">약 5주</td><td class="">약 7주</td><td class="">약 2주</td></tr><tr class="lst"><th>정가</th><td class=""><s data-list="placeHome"></s></td><td class="hot"><s data-list="allInOne"></s></td><td class=""><s data-list="allInOneAd"></s></td><td class=""><s data-list="allInOnePremium"></s></td><td class=""><s data-list="allInOneMaster"></s></td><td class=""><s data-list="localPremium"></s></td></tr><tr class="now"><th>지금 가격</th><td class=""><b data-p="placeHome" data-no-list>199만원부터</b><span class="off" data-off="placeHome"></span></td><td class="hot"><b data-p="allInOne" data-no-list>249만원부터</b><span class="off" data-off="allInOne"></span></td><td class=""><b data-p="allInOneAd" data-no-list>273만원부터</b><span class="off" data-off="allInOneAd"></span></td><td class=""><b data-p="allInOnePremium" data-no-list>349만원부터</b><span class="off" data-off="allInOnePremium"></span></td><td class=""><b data-p="allInOneMaster" data-no-list>469만원부터</b><span class="off" data-off="allInOneMaster"></span></td><td class=""><b data-p="localPremium" data-no-list>189만원</b><span class="off" data-off="localPremium"></span></td></tr><tr class="act"><th></th><td class=""><button class="cbtn" data-cart-set="brand,std">담기</button></td><td class="hot"><button class="cbtn" data-cart-set="brand,std,blog">담기</button></td><td class=""><button class="cbtn" data-cart-set="brand,std,blog,ad">담기</button></td><td class=""><button class="cbtn" data-cart-set="brand,prem,blog">담기</button></td><td class=""><button class="cbtn" data-cart-set="brand,master,blog,ad">담기</button></td><td class=""><button class="cbtn" data-cart-set="brand,blog,ad,plus">담기</button></td></tr></tbody></table></div>
+  <p class="cx-note cmp-hint">옆으로 밀어서 비교해 보세요 →</p>
+</div></section>
+<section id="period" class="dk cx-period"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">LONG-TERM PACKAGE</span><h2>세우고, 이어서 키우는 것까지<br><em>기간 패키지</em></h2><p>구축과 운영을 한 번에 맡기면 따로 할 때보다 20% 넘게 줄어듭니다. 진단 후 서면 견적으로 확정합니다.</p></div>
+  <div class="per-viz" aria-hidden="true"><span><b>1</b>구축<small>홈페이지·플레이스·블로그·검색광고</small></span><i></i><span><b>2</b>1~3개월<small>GROWTH + 홈페이지 유지관리</small></span><i></i><span><b>3</b>4개월차부터<small>로컬핀 회원 관리 + 글 월 4건</small></span></div>
+  <div class="items two">
+    <a class="it" href="./?pick=aioPremium6#contact" data-offer="[상품 담기] ALL-IN-ONE PREMIUM 6개월 529만원부터"><span class="best">6개월</span><span class="n">ALL-IN-ONE PREMIUM 6개월</span><b>세우고 6개월 키우기</b><p>PREMIUM PLUS 구축 + 6개월 운영</p><span class="for">브랜드를 세우고 반년 동안 자리를 잡고&nbsp;싶을&nbsp;때</span><span class="inc"><i>PREMIUM 홈페이지 + 플레이스 + 블로그 + 검색광고 세팅</i><i>GROWTH + 홈페이지 유지관리 3개월</i><i>4~6개월 회원 관리 + 블로그 글 월 4건</i><i>검색광고 운영 6개월</i></span><span class="meta">따로 하면 665.5만원 · 136.5만원 할인</span><span class="pr" data-lk="aioPremium6">529<small>만원부터</small></span><span class="add">이 구성으로 진단 신청</span></a>
+    <a class="it" href="./?pick=aioMaster12#contact" data-offer="[상품 담기] ALL-IN-ONE MASTER 1년 790만원부터"><span class="best">1년 · 최상위</span><span class="n">ALL-IN-ONE MASTER 1년</span><b>세우고 1년 키우기</b><p>MASTER 구축 + 12개월 운영</p><span class="for">1년 동안 업장 마케팅을 통째로 맡기고&nbsp;싶을&nbsp;때</span><span class="inc"><i>MASTER 홈페이지 + 플레이스 + 블로그 + 검색광고 세팅</i><i>GROWTH + 홈페이지 유지관리 3개월</i><i>4~12개월 회원 관리 + 블로그 글 월 4건</i><i>검색광고 운영 12개월</i></span><span class="meta">따로 하면 994.7만원 · 204.7만원 할인</span><span class="pr" data-lk="aioMaster12">790<small>만원부터</small></span><span class="add">이 구성으로 진단 신청</span></a>
+  </div>
+  </div></section>
+
+<section id="build" style="padding-top:88px"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">STEP 4 · 직접 골라 담기</span><h2>원하는 것만 골라 담으면<br><em>묶음 할인이 바로 보입니다</em></h2><p>채널마다 하나씩 고르세요. 묶이는 순간 아래 바에 할인이 표시됩니다.</p></div>
   <div class="grp-t"><i>01</i><h3>네이버 플레이스</h3><span>지역 손님이 처음 만나는 곳</span><a class="more" href="place.html">자세히 보기 →</a></div>
   <div class="items two" data-g="place">
     <button class="it" data-cart="brand" data-pr="99" data-n="플레이스 BRANDING"><span class="best">묶음 할인 대상</span><span class="n">BRANDING</span><b>플레이스 브랜딩</b><p>AI 지역·경쟁 분석, 이미지 5종, 3개월 무상 점검</p><span class="for">원장님 강점이 첫 화면에 보여야 할 때</span><span class="inc"><i>AI 지역·경쟁 분석, 동종 업체 비교</i><i>차별화 메시지 설계와 소개글·키워드 정비</i><i>이미지 5종 직접 제작, 로고 기본형 1종</i><i>톡톡·예약 등 상담 연결 점검</i></span><span class="meta">약 2주 · 수정 1회 · 3개월 무상 점검</span><span class="pr">99<small>만원</small></span><span class="add">담기</span></button>
@@ -125,11 +265,6 @@ a.it{text-decoration:none;color:inherit}
     <button class="it" data-cart-set="brand,prem,blog"><span class="best">단계 올리기</span><span class="n">ALL-IN-ONE PREMIUM</span><b>검색형 홈페이지 + 세 채널</b><p>PREMIUM 홈페이지 + 플레이스 + 블로그</p><span class="for">과정마다 따로 검색되게 하고&nbsp;싶을&nbsp;때</span><span class="inc"><i>홈페이지 PREMIUM (메인 + 서브 4장)</i><i>플레이스 BRANDING</i><i>블로그 초기 구축</i><i>검색광고까지 넣으면 PLUS 375만원</i></span><span class="meta">따로 하면 413만원 · 64만원 할인</span><span class="pr" data-lk="allInOnePremium">349<small>만원부터</small></span><span class="add">이 구성 담기</span></button>
     <button class="it" data-cart-set="brand,master,blog,ad"><span class="best">최상위</span><span class="n">ALL-IN-ONE MASTER</span><b>홈페이지 + 마케팅 전체&nbsp;구축</b><p>MASTER 홈페이지 + 플레이스·블로그·검색광고</p><span class="for">네 채널을 최고 수준으로 한&nbsp;번에</span><span class="inc"><i>홈페이지 MASTER (10페이지·브랜드&nbsp;키트)</i><i>플레이스 BRANDING</i><i>블로그 초기 구축</i><i>검색광고 세팅 기본 포함</i></span><span class="meta">따로 하면 557만원 · 88만원 할인</span><span class="pr" data-lk="allInOneMaster">469<small>만원부터</small></span><span class="add">이 구성 담기</span></button>
     <button class="it" data-cart-set="brand,blog,ad,plus"><span class="n">LOCAL PREMIUM</span><b>플레이스 + 블로그 + 검색광고</b><p>초기 핵심 글 6건, 첫 달 운영 관리 포함</p><span class="for">홈페이지는 있고, 찾아오는 길을 키울&nbsp;때</span><span class="inc"><i>플레이스 BRANDING</i><i>블로그 초기 구축 + 핵심 글 4건 추가</i><i>검색광고 세팅</i><i>첫 달 운영 관리 (GROWTH 1개월)</i></span><span class="meta">따로 하면 216.9만원 · 27.9만원 할인</span><span class="pr" data-lk="localPremium">189<small>만원</small></span><span class="add">이 구성 담기</span></button>
-  </div>
-  <div class="grp-t"><i>★</i><h3>구축 + 운영을 한 번에, 기간 패키지</h3><span>만들고 바로 이어서 키웁니다 · 진단 후 서면 견적</span></div>
-  <div class="items two">
-    <a class="it" href="./?pick=aioPremium6#contact" data-offer="[상품 담기] ALL-IN-ONE PREMIUM 6개월 529만원부터"><span class="best">6개월</span><span class="n">ALL-IN-ONE PREMIUM 6개월</span><b>세우고 6개월 키우기</b><p>PREMIUM PLUS 구축 + 6개월 운영</p><span class="for">브랜드를 세우고 반년 동안 자리를 잡고&nbsp;싶을&nbsp;때</span><span class="inc"><i>PREMIUM 홈페이지 + 플레이스 + 블로그 + 검색광고 세팅</i><i>GROWTH + 홈페이지 유지관리 3개월</i><i>4~6개월 회원 관리 + 블로그 글 월 4건</i><i>검색광고 운영 6개월</i></span><span class="meta">따로 하면 665.5만원 · 136.5만원 할인</span><span class="pr" data-lk="aioPremium6">529<small>만원부터</small></span><span class="add">이 구성으로 진단 신청</span></a>
-    <a class="it" href="./?pick=aioMaster12#contact" data-offer="[상품 담기] ALL-IN-ONE MASTER 1년 790만원부터"><span class="best">1년 · 최상위</span><span class="n">ALL-IN-ONE MASTER 1년</span><b>세우고 1년 키우기</b><p>MASTER 구축 + 12개월 운영</p><span class="for">1년 동안 업장 마케팅을 통째로 맡기고&nbsp;싶을&nbsp;때</span><span class="inc"><i>MASTER 홈페이지 + 플레이스 + 블로그 + 검색광고 세팅</i><i>GROWTH + 홈페이지 유지관리 3개월</i><i>4~12개월 회원 관리 + 블로그 글 월 4건</i><i>검색광고 운영 12개월</i></span><span class="meta">따로 하면 994.7만원 · 204.7만원 할인</span><span class="pr" data-lk="aioMaster12">790<small>만원부터</small></span><span class="add">이 구성으로 진단 신청</span></a>
   </div>
   <div class="rule"><h4>이렇게 담으면 묶음 할인이 됩니다</h4>
     <ul>
@@ -168,8 +303,13 @@ a.it{text-decoration:none;color:inherit}
   <span>상호 로컬핀 마케팅 · 대표 이승형 · 사업자등록번호 602-27-66858</span>
   <span>네이버, 네이버 플레이스, 스마트플레이스는 네이버㈜의 상표이며, 로컬핀 마케팅은 네이버㈜와 제휴 관계가 없는 독립 마케팅 회사입니다.</span>
 </div></footer>
-<script src="prices.js?v=261214d"></script>
-<script src="cart.js?v=261214d"></script>
+<script src="prices.js?v=261214f"></script>
+<script>(function(){const L=window.LP_LIST||{},P=window.LP_PRICES||{};const was=k=>/^aio/.test(k)?(P[k]||{}).sum:L[k];
+document.querySelectorAll('[data-list]').forEach(e=>{const w=was(e.dataset.list);if(w)e.textContent=w+'만원';});
+document.querySelectorAll('[data-off]').forEach(e=>{const k=e.dataset.off,w=was(k),n=(P[k]||{}).won;if(w&&n)e.textContent=Math.round((1-n/w)*100)+'% 할인';});
+document.querySelectorAll('.it .pr[data-lk]').forEach(e=>{if(!e.textContent.trim()){const p=P[e.dataset.lk];if(p)e.insertAdjacentHTML('afterbegin',p.won+'<small>만원'+(p.from?'부터':'')+'</small>');}});
+})();</script>
+<script src="cart.js?v=261214f"></script>
 <script src="https://wcs.pstatic.net/wcslog.js"></script>
 <script>if(!wcs_add) var wcs_add = {}; wcs_add["wa"] = "d4ee1384679c6"; if(window.wcs) { wcs_do(); }</script>
 </body></html>
