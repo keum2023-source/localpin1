@@ -3321,3 +3321,14 @@ h1, h2, h3, h4, .h2, .lead, p, li, dt, dd, th, td, summary, figcaption, label, s
 .x-swipe-hint{display:none}
 @media (max-width:600px){.do-grid .do b,.bf-grid li b{text-wrap:balance}}
 @media (max-width:359px){.do-grid{grid-template-columns:1fr!important}.bf-grid{grid-template-columns:repeat(2,1fr)!important}}
+
+/* 가장 좁은 휴대폰(380px 이하): 이름표·버튼·가격이 두 줄로 꺾이지 않게 (261214) */
+@media (max-width: 380px) {
+  .offer-tag { font-size: 11.5px; padding: 4px 9px; white-space: nowrap; letter-spacing: -0.02em; }
+  .guide-offers .offer-card .offer-tag { max-width: none; }
+  .offer-cta { font-size: 12.5px; white-space: nowrap; gap: 6px; padding-left: 11px; padding-right: 11px; letter-spacing: -0.02em; }
+  .offer-price, .sa-price { white-space: nowrap; }
+  .offer-price small, .sa-price small { white-space: nowrap; }
+  .pv { font-size: 13px; white-space: nowrap; }
+  .ap-name em, .offer-card em, .scope-cmp span { white-space: nowrap; }
+}
