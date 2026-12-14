@@ -27,7 +27,7 @@ window.LP_PRICES = {
   allInOneMaster: { name: "ALL-IN-ONE MASTER (홈페이지 MASTER + 플레이스 BRANDING + 블로그 + 검색광고)", won: 469, unit: "1회", from: true, sum: 557 },
   // 기간 패키지 (2026-12-14): 구축 + 운영을 한 번에. sum = 지금 요금으로 따로 할 때 합계
   aioPremium6: { name: "ALL-IN-ONE PREMIUM 6개월 (PREMIUM PLUS 구축 + 6개월 운영)", won: 529, unit: "1회", from: true, sum: 665.5 },
-  aioMaster12: { name: "ALL-IN-ONE MASTER 1년 (MASTER 구축 + 12개월 운영)", won: 790, unit: "1회", from: true, sum: 994.7 },
+  aioMaster12: { name: "ALL-IN-ONE MASTER 1년 (MASTER 구축 + 12개월 운영)", won: 790, unit: "1회", from: true, sum: 1035.2 }, // 4~12개월 블로그 글 월 6건(회원 6건 월 20.4만원 기준, 2026-12-14)
   localPremium: { name: "LOCAL PREMIUM (플레이스 BRANDING + 블로그 + 검색광고 + 글 4건·첫 달 관리)", won: 189, unit: "1회", sum: 216.9 },
   // 매달: 정기관리
   basic:      { name: "BASIC",   won: 12.9, unit: "월", minMonths: 1 },
