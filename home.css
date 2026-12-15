@@ -932,3 +932,12 @@ tr.rz{transform:none;clip-path:inset(0 100% 0 0);transition:opacity .6s ease var
  .pcx.pin .pv-stage{min-height:0;flex:1}
 }
 @media(max-width:900px){.pcx.pin .pc-chat{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34px);mask-image:linear-gradient(180deg,transparent 0,#000 34px)}}
+/* 261215j 신청 구간: 오늘 날짜 + 조기 마감 안내 + 예상 소요 시간 */
+.gift-dl h2{font-size:clamp(30px,3.4vw,44px);letter-spacing:-.045em;margin:0 0 10px;line-height:1.2}
+.gift-dl-s{font-size:clamp(18px,1.7vw,22px);font-weight:800;color:inherit;margin:0;letter-spacing:-.03em}
+.gift-dl{padding-bottom:26px;margin-bottom:24px;border-bottom:1px solid rgba(255,255,255,.14)}
+.gift-dl-t{font-size:15.5px;line-height:1.75;opacity:.85;margin:0 0 22px}
+.gift-dl-l{font-size:13px;font-weight:800;color:#D8F56A;letter-spacing:-.01em;margin:0 0 12px}
+.fm-time{display:inline-flex;align-self:flex-start;width:fit-content;align-items:center;gap:7px;background:#17402C;color:#fff;font-size:13px;font-weight:800;padding:9px 15px;border-radius:9px;margin-bottom:14px}
+.fm-time svg{width:16px;height:16px}
+
