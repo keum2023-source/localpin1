@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /engine.html
+
+Sitemap: https://localpinbrand.com/sitemap.xml
