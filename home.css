@@ -874,3 +874,18 @@ body.lp-dark .pfs-more a{border-color:#fff;color:#fff}
 .hf-v.st>li,.hf-v.st>li.done,.hf-v.st>li.on{opacity:1}
 .hf-v.st>li>:not(.st-c){opacity:.45;transition:opacity .45s}.hf-v.st>li.done>:not(.st-c){opacity:.75}.hf-v.st>li.on>:not(.st-c){opacity:1}
 .hf-v.st>li:not(.on):not(.done) .st-c{background:#E3E9E4}
+/* 261215 효과 없던 페이지 등장 효과 */
+.rz{opacity:0;transform:translateY(30px);transition:opacity .7s ease var(--d,0s),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.rz.rz-l{transform:translateX(-28px)}
+.rz.in{opacity:1;transform:none}
+tr.rz{transform:none;clip-path:inset(0 100% 0 0);transition:opacity .6s ease var(--d,0s),clip-path .8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}tr.rz.in{clip-path:inset(0 0 0 0)}
+/* 채널 카드: 윗부분 그림이 살짝 떠 있고, 올리면 카드가 떠오름 */
+#channels .chc{transition:opacity .7s ease var(--d,0s),transform .6s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s}
+#channels .chc.in:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(52,211,130,.35)}
+#channels .chc-v>*{animation:chcBob 5s ease-in-out infinite}
+#channels .chc:nth-child(2) .chc-v>*{animation-delay:-1.6s}#channels .chc:nth-child(3) .chc-v>*{animation-delay:-3.2s}
+@keyframes chcBob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+/* 홈페이지 단계 사다리: 올리면 단계가 떠오름 */
+#ladder .hf-tier{transition:opacity .7s ease var(--d,0s),transform .6s cubic-bezier(.2,.7,.2,1)}
+#ladder .hf-tier.in:hover{transform:translateY(-5px)}
+@media(prefers-reduced-motion:reduce){.rz{opacity:1!important;transform:none!important;clip-path:none!important}#channels .chc-v>*{animation:none}}

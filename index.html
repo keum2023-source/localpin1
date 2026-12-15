@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap">
-<link rel="stylesheet" href="home.css?v=261215g">
+<link rel="stylesheet" href="home.css?v=261215h">
 <link rel="stylesheet" href="m.css?v=261214i">
 </head>
 <body>
@@ -604,6 +604,23 @@ const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('o
  function run(){clearInterval(tm);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;tm=setInterval(()=>{if(vis)go(k+1)},2600);}
  li.forEach((x,i)=>{x.addEventListener('mouseenter',()=>{go(i);run();});x.addEventListener('click',()=>{go(i);run();});});
  new IntersectionObserver(e=>{vis=e[0].isIntersecting;},{threshold:.35}).observe(ol);go(0);run();
+})();
+</script>
+<script>
+/* 261215 효과가 없던 페이지에 등장 효과: 제목은 떠오르고, 카드·줄·질문은 차례로 */
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const ids=['diff','owner','story','why','channels','ladder','local','faq','contact'];
+ const skip='.rise,.rz,.pfs-row,.hf-v,.bn-list,.wk,.pcx-in,.kv,.mbar,form select,form option';
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){[e.target,...[...e.target.parentElement.children].filter(x=>x.classList.contains('rz'))].forEach(x=>{x.classList.add('in');io.unobserve(x);});}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+ function mark(el,d,kind){if(el.closest(skip))return;el.classList.add('rz');if(kind)el.classList.add(kind);el.style.setProperty('--d',d+'s');io.observe(el);}
+ ids.forEach(id=>{const sec=document.getElementById(id);if(!sec)return;
+  sec.querySelectorAll('.sec-head').forEach(h=>[...h.children].forEach((c,i)=>mark(c,i*.08)));
+  const picked=[];
+  sec.querySelectorAll('div,ul,ol,tbody,dl').forEach(c=>{if(picked.some(p=>p.contains(c)))return;const k=[...c.children].filter(x=>!/^(SCRIPT|BR|INPUT)$/.test(x.tagName));if(k.length<2||k.length>14)return;
+   const sig=x=>x.tagName+'.'+(x.classList[0]||'');const same=k.filter(x=>sig(x)===sig(k[0])).length;if(same<2||same<k.length*.6)return;if(c.closest('.sec-head'))return;
+   picked.push(c);k.forEach((x,i)=>mark(x,Math.min(i,8)*.09,c.tagName==='TBODY'?'rz-l':''));});
+  [...sec.querySelectorAll('.wrap > *')].filter(x=>!x.closest('.rz')&&!x.querySelector('.rz')&&!x.classList.contains('sec-head')).forEach(x=>mark(x,.1));
+ });
 })();
 </script>
 </body>
