@@ -22,11 +22,11 @@ window.LP_PRICES = {
   allInOne:   { name: "ALL-IN-ONE (홈페이지 + 플레이스 BRANDING + 블로그)", won: 249, unit: "1회", from: true, sum: 287 },
   placeHomeAd: { name: "SIGNATURE PLUS (SIGNATURE + 검색광고 세팅)", won: 223, unit: "1회", from: true, sum: 277 },
   allInOneAd: { name: "ALL-IN-ONE PLUS (ALL-IN-ONE + 검색광고 세팅)", won: 273, unit: "1회", from: true, sum: 316 },
-  allInOnePremium: { name: "ALL-IN-ONE PREMIUM (홈페이지 PREMIUM + 플레이스 BRANDING + 블로그)", won: 349, unit: "1회", from: true, sum: 413 },
-  allInOnePremiumAd: { name: "ALL-IN-ONE PREMIUM PLUS (+ 검색광고 세팅)", won: 375, unit: "1회", from: true, sum: 442 },
+  allInOnePremium: { name: "ALL-IN-ONE PREMIUM (홈페이지 PREMIUM + 플레이스 BRANDING + 블로그 + 검색광고)", won: 375, unit: "1회", from: true, sum: 442 },
+  allInOnePremiumAd: { name: "ALL-IN-ONE PREMIUM (검색광고 세팅 포함)", won: 375, unit: "1회", from: true, sum: 442 },
   allInOneMaster: { name: "ALL-IN-ONE MASTER (홈페이지 MASTER + 플레이스 BRANDING + 블로그 + 검색광고)", won: 469, unit: "1회", from: true, sum: 557 },
   // 기간 패키지 (2026-12-14): 구축 + 운영을 한 번에. sum = 지금 요금으로 따로 할 때 합계
-  aioPremium6: { name: "ALL-IN-ONE PREMIUM 6개월 (PREMIUM PLUS 구축 + 6개월 운영)", won: 529, unit: "1회", from: true, sum: 665.5 },
+  aioPremium6: { name: "ALL-IN-ONE PREMIUM 6개월 (PREMIUM 구축 + 6개월 운영)", won: 529, unit: "1회", from: true, sum: 665.5 },
   aioMaster12: { name: "ALL-IN-ONE MASTER 1년 (MASTER 구축 + 12개월 운영)", won: 790, unit: "1회", from: true, sum: 1035.2 }, // 4~12개월 블로그 글 월 6건(회원 6건 월 20.4만원 기준, 2026-12-14)
   localPremium: { name: "LOCAL PREMIUM (플레이스 BRANDING + 블로그 + 검색광고 + 글 4건·첫 달 관리)", won: 189, unit: "1회", sum: 216.9 },
   // 매달: 정기관리
@@ -54,7 +54,7 @@ window.LP_LIST = { placeBasic: 69, place: 139, blogBuild: 55, homeLight: 139, ho
 (L => { const a = (...k) => Math.round(k.reduce((x, y) => x + L[y], 0) * 10) / 10;
   Object.assign(L, { placeBlog: a("place", "blogBuild"), placeAd: a("place", "searchAd"), webBasic: a("homeStd", "placeBasic"), placeHome: a("homeStd", "place"),
     allInOne: a("homeStd", "place", "blogBuild"), placeHomeAd: a("homeStd", "place", "searchAd"), allInOneAd: a("homeStd", "place", "blogBuild", "searchAd"),
-    allInOnePremium: a("homePremium", "place", "blogBuild"), allInOnePremiumAd: a("homePremium", "place", "blogBuild", "searchAd"),
+    allInOnePremium: a("homePremium", "place", "blogBuild", "searchAd"), allInOnePremiumAd: a("homePremium", "place", "blogBuild", "searchAd"),
     allInOneMaster: a("homeMaster", "place", "blogBuild", "searchAd"), localPremium: Math.round((a("place", "blogBuild", "searchAd") + 70) * 10) / 10, growthHome: a("growth", "homeCare") });
 })(window.LP_LIST);
 window.lpOff = (was, now) => Math.round((1 - now / was) * 100);
@@ -100,7 +100,7 @@ window.LP_VALUE.placeBlog = [["star", "플레이스 BRANDING 전체", "place"], 
 window.LP_VALUE.webBasic = [["web", "홈페이지 제작 전체", "home"], ["info", "플레이스 BASIC 전체", "placeBasic"]];
 window.LP_VALUE.placeHome = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"]];
 window.LP_VALUE.allInOne = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"]];
-window.LP_VALUE.allInOnePremium = [["web", "홈페이지 PREMIUM 전체", "homePremium"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"]];
+window.LP_VALUE.allInOnePremium = [["web", "홈페이지 PREMIUM 전체", "homePremium"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.LP_VALUE.allInOnePremiumAd = [["web", "홈페이지 PREMIUM 전체", "homePremium"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.LP_VALUE.allInOneMaster = [["web", "홈페이지 MASTER 전체", "homeMaster"], ["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.LP_VALUE.placeHomeAd = [["web", "홈페이지 제작 전체", "home"], ["star", "플레이스 BRANDING 전체", "place"], ["search", "검색광고 세팅 전체", "searchAd"]];

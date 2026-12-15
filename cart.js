@@ -46,12 +46,12 @@ body.lpc-has{padding-bottom:110px}
 document.head.insertAdjacentHTML('beforeend','<style>'+css+'</style>');
 document.body.insertAdjacentHTML('beforeend','<div class="lpc" id="lpc"><div class="lpc-in"><div class="lpc-sheet"><div><h5>담은 상품</h5><ul class="lpc-list" id="lpc-l"></ul><a class="lpc-more" href="cart.html">다른 상품도 담아 보기 →</a></div><div><h5>금액 정리</h5><ul class="lpc-calc" id="lpc-c"></ul></div></div><div class="lpc-bar"><div class="lpc-chips" id="lpc-chips"></div><button class="lpc-tog" id="lpc-t" aria-label="담은 상품 자세히 보기">▲</button><span class="lpc-nudge" id="lpc-n"></span><div class="lpc-sum" id="lpc-s"></div><a class="lpc-btn" href="./#contact">이 구성으로 무료 진단 신청</a></div></div></div>');
 function calc(s){
-  if(s.place==='brand'&&s.home==='master'&&s.blog&&!s.ad)s=Object.assign({},s,{ad:'ad'});
+  if(s.place==='brand'&&(s.home==='master'||s.home==='prem')&&s.blog&&!s.ad)s=Object.assign({},s,{ad:'ad'});
   const ks=[s.place,s.home,s.blog,s.ad,s.plus].filter(Boolean); const sum=r1(ks.reduce((a,k)=>a+P[k],0));const pl=s.plus?49.9:0;
   const ok=s.home==='std'||s.home==='prem'||s.home==='master', d=ok?P[s.home]-149:0, light=s.home==='light'?99:0;
   let t=sum,name='';
   if(s.place==='brand'&&s.home==='master'&&s.blog){t=469+pl;name='ALL-IN-ONE MASTER';}
-  else if(s.place==='brand'&&s.home==='prem'&&s.blog){t=(s.ad?375:349)+pl;name=s.ad?'ALL-IN-ONE PREMIUM PLUS':'ALL-IN-ONE PREMIUM';}
+  else if(s.place==='brand'&&s.home==='prem'&&s.blog){t=375+pl;name='ALL-IN-ONE PREMIUM';}
   else if(s.place==='brand'&&ok&&s.blog){t=249+d+(s.ad?24:0)+pl;name=s.ad?'ALL-IN-ONE PLUS':'ALL-IN-ONE';}
   else if(s.place==='brand'&&ok){t=199+d+(s.ad?24:0)+pl;name=s.ad?'SIGNATURE PLUS':'SIGNATURE';}
   else if(s.place==='basic'&&ok){t=179+d+(s.blog?39:0)+(s.ad?29:0)+pl;name='홈페이지 + 플레이스 BASIC';}
@@ -86,7 +86,7 @@ function render(){
   document.getElementById('lpc-chips').innerHTML=has?((c.name?'<span class="pk">'+c.name+'</span>':'')+c.ks.map(k=>'<span>'+N[k]+'</span>').join('')):'<em>상품을 담으면 합계와 묶음 할인이 여기에 보입니다</em>';
   document.getElementById('lpc-s').innerHTML=has?((off?'<s>정가 '+was+'만원</s><span class="off">'+off+'% 할인</span>':'')+'<b>'+c.t+'<small> 만원'+(sel.home&&sel.home!=='light'?'부터':'')+' · 부가세 별도</small></b>'):'<b>0<small> 만원</small></b>';
   try{document.dispatchEvent(new CustomEvent('lpcart'))}catch(e){}
-  const n=nudge(); document.getElementById('lpc-n').textContent=(c.name==='ALL-IN-ONE MASTER'&&!sel.ad)?'✓ ALL-IN-ONE MASTER에는 검색광고 세팅이 기본으로 들어 있어요':n?('＋ '+N[n.k]+' 담으면 '+n.extra+'만원 더 할인'):(c.save?'✓ 받을 수 있는 묶음 할인을 모두 받았어요':'');
+  const n=nudge(); document.getElementById('lpc-n').textContent=((c.name==='ALL-IN-ONE MASTER'||c.name==='ALL-IN-ONE PREMIUM')&&!sel.ad)?'✓ '+c.name+'에는 검색광고 세팅이 기본으로 들어 있어요':n?('＋ '+N[n.k]+' 담으면 '+n.extra+'만원 더 할인'):(c.save?'✓ 받을 수 있는 묶음 할인을 모두 받았어요':'');
   document.getElementById('lpc-l').innerHTML=c.ks.map(k=>'<li><b>'+N[k]+'</b><span>'+((window.LP_LIST||{})[LK[k]]?'<s>'+window.LP_LIST[LK[k]]+'</s> ':'')+P[k]+'만원</span><button data-rm="'+k+'">빼기</button></li>').join('')||'<li>아직 담은 상품이 없습니다</li>';
   document.getElementById('lpc-c').innerHTML='<li><span>정가 합계</span><span>'+was+'만원</span></li><li class="d"><span>정가에서 로컬핀 할인</span><span>−'+r1(was-c.sum)+'만원</span></li><li><span>따로 진행할 때 합계</span><span>'+c.sum+'만원</span></li>'+(c.save?'<li class="d"><span>'+c.name+' 묶음 할인 ('+rate+'%)</span><span>−'+c.save+'만원</span></li>':'<li><span>묶음 할인</span><span>없음</span></li>')+'<li class="t"><span>견적 금액 (정가에서 '+off+'% 할인)</span><span>'+c.t+'만원</span></li>';
 }
