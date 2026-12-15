@@ -1,7 +1,7 @@
 /* 로컬핀 빠른 문의: 오른쪽 작은 판(PC) + 카카오톡 제작 문의 연결
    오픈채팅 주소가 생기면 아래 KAKAO 한 줄만 바꾸면 모든 버튼이 연결됩니다. */
 (function(){
- var KAKAO='https://open.kakao.com/o/sSNeXw1i';                       // 예: 'https://open.kakao.com/o/xxxxxxx'
+ var KAKAO='https://pf.kakao.com/_gAIDX/chat';                       // 예: 'https://open.kakao.com/o/xxxxxxx'
  var BLOG='https://blog.naver.com/saimdangcare_suwon';
  var k=KAKAO||'#contact', kt=KAKAO?' target="_blank" rel="noopener"':'';
  document.querySelectorAll('[data-kakao]').forEach(function(a){a.href=k;if(KAKAO){a.target='_blank';a.rel='noopener';}});
