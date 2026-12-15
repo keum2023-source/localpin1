@@ -524,7 +524,7 @@ form.addEventListener("submit", async e => {
 </script>
 <script>
 (function(){document.querySelectorAll('header.top,section.hero,section.cta,footer').forEach(e=>e.classList.add('dk'));
- const h=document.querySelector('.hero');const W=1440,H=700;let p='';
+ const h=document.querySelector('.hero');if(!h)return;const W=1440,H=700;let p='';
  for(let i=0;i<46;i++){let d='';for(let x=-20;x<=W+20;x+=16){const t=x/W;const y=H*.62+Math.sin(t*5.2+i*.07)*(120-i*1.6)*Math.sin(t*3.14+.2)+Math.cos(t*9+i*.11)*18+i*5.5;d+=(x<0?'M':'L')+x+' '+y.toFixed(1)+' ';}
   p+='<path d="'+d+'" fill="none" stroke="url(#wg)" stroke-width="1" opacity="'+(.10+i*.012).toFixed(2)+'"/>';}
  h.insertAdjacentHTML('afterbegin','<svg class="waves" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none"><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#1E7A4A"/><stop offset=".5" stop-color="#5FE39A"/><stop offset="1" stop-color="#D8F56A"/></linearGradient></defs>'+p+'</svg>');
