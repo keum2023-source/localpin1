@@ -26,6 +26,17 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap">
 <link rel="stylesheet" href="home.css?v=261215k">
 <link rel="stylesheet" href="m.css?v=261214i">
+<style>
+.pband{position:relative;overflow:hidden;background:#05090A;color:#fff;padding:120px 0;isolation:isolate}
+.pband-bg{position:absolute;inset:-20% -10%;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;transform:rotate(-8deg);z-index:-2;animation:pbandMv 40s linear infinite alternate}
+.pband-bg img{width:100%;border-radius:12px;opacity:.55;filter:saturate(.8)}
+.pband::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,7,5,.94) 0%,rgba(3,7,5,.82) 45%,rgba(3,7,5,.55) 100%)}
+@keyframes pbandMv{to{transform:rotate(-8deg) translateY(-12%)}}
+.pband h2{font-size:clamp(28px,3.8vw,50px);line-height:1.3;letter-spacing:-.045em;font-weight:300;margin:0 0 20px;color:#fff}.pband h2 b{font-weight:800}
+.pband p{margin:0;font-size:16px;color:#C3CEC8}
+@media(max-width:600px){.pband{padding:80px 0}.pband-bg{grid-template-columns:repeat(2,1fr)}.pband h2{font-size:25px}.pband p{font-size:14.5px}}
+@media(prefers-reduced-motion:reduce){.pband-bg{animation:none}}
+</style>
 </head>
 <body>
 <header class="top fl"><div class="wrap">
@@ -236,7 +247,7 @@
       <div class="chc-body"><span class="chc-tag">WEBSITE · 신뢰</span><h3>홈페이지 제작</h3>
         <ul><li>분야별 디자인에서 골라 <b>1:1 맞춤&nbsp;제작</b></li><li>원장 소개부터 상담 신청까지 <b>신뢰 중심 기획</b>, 글 전부&nbsp;작성</li><li>검색 최적화(SEO·GEO) · 기본 호스팅&nbsp;무료</li><li>LIGHT 99 · <b>STANDARD 149</b> · PREMIUM 275 · MASTER 390</li></ul>
         <div class="chc-ai"><b>AI 활용</b>고객 질문을 AI로 정리해 첫 화면 문장과 구간 순서를 정합니다.</div>
-        <div class="chc-foot"><p class="chc-v">STANDARD 기준 총 <b>3,300,000원</b> 상당의 가치</p><p class="chc-p"><b>99만원부터</b></p><p class="chc-s">1회 · 부가세 별도</p>
+        <div class="chc-foot"><p class="chc-v">STANDARD 기준 총 <b>3,800,000원</b> 상당의 가치</p><p class="chc-p"><b>99만원부터</b></p><p class="chc-s">1회 · 부가세 별도</p>
         <a class="btn btn-primary" href="homepage.html">홈페이지 자세히 보기 →</a></div></div></article>
     <article class="chc"><div class="chc-top m"><b class="chc-no">03</b>
         <div class="chc-mock w"><span class="m-cap">내일배움카드로<br>수강하는 방법</span><b style="font-size:12px">요양보호사 자격증, 국비로 따는&nbsp;순서</b><i class="ln"></i><i class="ln s"></i></div></div>
@@ -309,6 +320,8 @@
   <details><summary>만든 뒤 관리는 어떻게 하나요?</summary><p>무상 보완 기간이 끝나면 원하실 때만 월 관리를 선택하시면 됩니다.</p><p>3개월 이상 함께하시면 4개월차부터 로컬핀 회원 요금으로 이어집니다.</p></details>
 </div></section>
 
+<section id="promise-band" class="pband" aria-label="로컬핀의 약속"><div class="pband-bg" aria-hidden="true"><img src="gal-sd-pc.webp" alt="" loading="lazy"><img src="gal-sh-pc.webp" alt="" loading="lazy"><img src="gal-mirae-pc.webp" alt="" loading="lazy"><img src="gal-ondam-pc.webp" alt="" loading="lazy"><img src="gal-haesol-pc.webp" alt="" loading="lazy"><img src="gal-maeumsup-pc.webp" alt="" loading="lazy"></div>
+<div class="wrap pband-in"><h2><b>더 높은 완성도</b>의 브랜드를 위해<br><b>무분별하게 작업을 받지 않습니다.</b></h2><p>더 오래, 더 깊게. 한 업장 한 업장과의 인연을 이어 가겠습니다.</p></div></section>
 <section id="contact" class="cta"><div class="wrap">
   <div class="gift">
     <div class="gift-t">
@@ -350,7 +363,7 @@
   <span><a href="https://open.kakao.com/o/sSNeXw1i" target="_blank" rel="noopener">카카오톡 문의 ↗</a> · <a href="https://blog.naver.com/saimdangcare_suwon" target="_blank" rel="noopener">로컬핀 블로그 ↗</a></span>
   <span>네이버, 네이버 플레이스, 스마트플레이스는 네이버㈜의 상표이며, 로컬핀 마케팅은 네이버㈜와 제휴 관계가 없는 독립 마케팅 회사입니다.</span>
 </div></footer>
-<script src="prices.js?v=261215"></script>
+<script src="prices.js?v=261215b"></script>
 <script>
 const CONFIG = {
   PHONE: "",            // 예: "010-1234-5678"
