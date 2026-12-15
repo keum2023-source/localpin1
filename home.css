@@ -710,3 +710,34 @@ footer.site-foot a{color:#B4C2BA;text-decoration:underline}
  .pc-card{min-height:0}.pv-stage{min-height:260px}.pc-m p{font-size:13px}
 }
 .pv-rpt-s b{white-space:nowrap;font-size:11.5px}
+/* 261215 첫 부분 설득 순서: 약속 한 줄+숫자 3개 → 걱정 질문 카드 3장 (공간브릿지 순서 참고) */
+#promise{padding:96px 0 80px;background:#fff;text-align:center}
+.pm-line{font-size:clamp(22px,2.6vw,34px);line-height:1.5;letter-spacing:-.04em;color:#56635B;margin:0 0 56px}
+.pm-line b{color:#151A17;font-weight:900}
+.pm-num{display:grid;grid-template-columns:repeat(3,1fr);max-width:980px;margin:0 auto}
+.pm-num>div{padding:6px 20px}.pm-num>div+div{border-left:1px solid #E4E6E1}
+.pm-num strong{display:block;font-size:clamp(40px,4.4vw,60px);font-weight:900;color:var(--accent);letter-spacing:-.04em;line-height:1.1;font-family:Montserrat,inherit}
+.pm-num strong small{font-size:.42em;font-weight:800;margin-left:3px;color:#151A17;font-family:inherit}
+.pm-num b{display:block;font-size:16px;color:#151A17;margin:10px 0 4px}
+.pm-num p{margin:0;font-size:13.5px;color:var(--muted)}
+#benefit{padding:100px 0}
+.bn-h{position:relative;margin-bottom:44px}
+.bn-ghost{position:absolute;left:-6px;top:-44px;font:900 clamp(56px,7vw,96px)/1 Montserrat,sans-serif;color:rgba(23,96,60,.07);letter-spacing:-.02em;pointer-events:none}
+.bn-h h2{position:relative;font-size:clamp(24px,2.8vw,36px);line-height:1.4;letter-spacing:-.045em;font-weight:500;color:#2A332E;margin:0}
+.bn-h h2 b{font-weight:900;color:#151A17}
+.bn-list{display:grid;gap:18px}
+.bn-list article{display:grid;grid-template-columns:96px 1fr;gap:26px;align-items:center;background:#fff;border:1.5px solid #1F3A2C;border-radius:18px;padding:30px 34px}
+.bn-list i{width:84px;height:84px;display:grid;place-items:center;color:#1F3A2C}.bn-list i svg{width:64px;height:64px}
+.bn-list h3{font-size:20px;letter-spacing:-.04em;margin:0 0 8px;color:#151A17}
+.bn-list p{margin:0;font-size:15px;line-height:1.75;color:#56635B;word-break:keep-all}
+.bn-list mark{background:linear-gradient(transparent 52%,#CFEBDB 52%);color:#151A17;font-weight:700;padding:0 2px}
+@media(max-width:700px){
+ #promise{padding:56px 0 48px}.pm-line{margin-bottom:34px}
+ .pm-num>div{padding:4px 6px}.pm-num b{font-size:13.5px;margin-top:6px}.pm-num p{font-size:11.5px;line-height:1.45}
+ #benefit{padding:60px 0}.bn-h{margin-bottom:28px}.bn-ghost{top:-30px}
+ .bn-list{gap:12px}.bn-list article{grid-template-columns:1fr;gap:10px;padding:20px 18px}
+ .bn-list i{width:44px;height:44px}.bn-list i svg{width:40px;height:40px}
+ .bn-list h3{font-size:16.5px}.bn-list p{font-size:14px;line-height:1.7}
+}
+.bn-list mark{white-space:nowrap}
+.pm-num strong{white-space:nowrap}@media(max-width:380px){.pm-num strong{font-size:34px}.pm-num strong small{font-size:13px}}
