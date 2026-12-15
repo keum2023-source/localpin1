@@ -889,3 +889,46 @@ tr.rz{transform:none;clip-path:inset(0 100% 0 0);transition:opacity .6s ease var
 #ladder .hf-tier{transition:opacity .7s ease var(--d,0s),transform .6s cubic-bezier(.2,.7,.2,1)}
 #ladder .hf-tier.in:hover{transform:translateY(-5px)}
 @media(prefers-reduced-motion:reduce){.rz{opacity:1!important;transform:none!important;clip-path:none!important}#channels .chc-v>*{animation:none}}
+/* 261215i 제작 과정: 화면에 고정하고 스크롤로 넘김 */
+.pcx.pin{height:calc(100vh + 300vh);padding:0}
+.pcx.pin>.wrap{position:sticky;top:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:96px;padding-bottom:40px}
+.pcx.pin .pcx-h{margin-bottom:26px}
+.pcx.pin .pcx-h h2{font-size:clamp(30px,3.6vw,52px);margin:10px 0 10px}
+.pcx.pin .pc-card{min-height:0;height:min(520px,calc(100vh - 360px))}
+.pcx-hint{display:inline-flex;align-items:center;gap:8px;margin-left:14px;font-size:12.5px;font-weight:700;color:#7F8C84;letter-spacing:0;vertical-align:middle}
+.pcx-hint i{position:relative;width:14px;height:22px;border:1.6px solid #9AA59E;border-radius:8px}
+.pcx-hint i::after{content:"";position:absolute;left:50%;top:4px;width:2px;height:5px;margin-left:-1px;border-radius:2px;background:var(--accent);animation:pcxWheel 1.6s ease-in-out infinite}
+@keyframes pcxWheel{0%{opacity:0;transform:translateY(-2px)}40%{opacity:1}100%{opacity:0;transform:translateY(7px)}}
+.pcx.pin .pc-nav::after{content:"";position:absolute;left:0;bottom:-14px;height:3px;border-radius:3px;width:calc(var(--pp,0) * 100%);background:var(--accent);transition:width .15s linear}
+@media(max-width:900px){
+ .pcx.pin>.wrap{padding-top:104px;padding-bottom:96px;justify-content:flex-start}
+ .pcx-hint{display:flex;margin:6px 0 0}
+ .pcx.pin .pcx-h{margin-bottom:14px}.pcx.pin .pcx-h h2{font-size:27px;margin:6px 0 6px}.pcx.pin .pcx-h p{font-size:13.5px}
+ .pcx.pin .pc-card{height:calc(100vh - 380px);min-height:300px}
+ .pcx.pin .pc-nav::after{bottom:-6px}
+}
+@media(prefers-reduced-motion:reduce){.pcx-hint i::after{animation:none}}
+/* 휴대폰 비교표: 줄마다 카드, 로컬핀 먼저 크게 */
+@media(max-width:600px){
+ .hf-cmp,.dk .hf-cmp{display:grid!important;gap:12px;border:0!important;background:none!important;overflow:visible;box-shadow:none}
+ .hf-cmp .h,.dk .hf-cmp .h{display:none!important}
+ .hf-cmp .r,.dk .hf-cmp .r,.hf-cmp .r:nth-child(n+6){display:grid!important;grid-template-columns:1fr 1fr;gap:0;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.1)!important;background:rgba(255,255,255,.035)!important}
+ .hf-cmp .r>div,.dk .hf-cmp .r>div{padding:10px 14px;font-size:12.5px;line-height:1.5;color:#93A49C;text-wrap:pretty}
+ .hf-cmp .r>div:first-child,.dk .hf-cmp .r>div:first-child{grid-column:1/-1;order:0;padding:14px 16px 4px;font-size:12px;font-weight:800;letter-spacing:.02em;color:#8FF0B9;background:none}
+ .hf-cmp .r>div:last-child,.dk .hf-cmp .r>div:last-child{grid-column:1/-1;order:1;margin:6px 10px 4px;padding:13px 14px;border-radius:12px;font-size:15px;line-height:1.5;color:#fff;font-weight:600;background:linear-gradient(150deg,rgba(45,190,116,.28),rgba(45,190,116,.1));border:1px solid rgba(95,227,154,.4)!important}
+ .hf-cmp .r>div:nth-child(2),.hf-cmp .r>div:nth-child(3){order:2;padding-top:8px;padding-bottom:13px}
+ .hf-cmp .r>div:nth-child(2){border-right:1px solid rgba(255,255,255,.07)!important}
+ .hf-cmp [data-l]::before,.dk .hf-cmp [data-l]::before{display:block!important;content:attr(data-l)!important;font-size:10.5px;font-weight:800;color:#6F8178!important;margin-bottom:2px}
+ .hf-cmp .r>div:last-child[data-l]::before,.dk .hf-cmp .r>div:last-child[data-l]::before{content:"✓ 로컬핀 마케팅"!important;color:#5FE39A!important;font-size:11px}
+ .hf-cmp .r>div:last-child b{color:#8FF0B9}
+}
+@media(max-width:900px){
+ .pcx.pin .pc-pane.on{display:flex;flex-direction:column;height:100%}
+ .pcx.pin .pc-body{min-height:0;flex:1;display:flex;flex-direction:column}
+ .pcx.pin .pc-chat{max-height:128px;overflow:hidden;justify-content:flex-end;padding:10px 14px;gap:6px;flex-shrink:0}
+ .pcx.pin .pc-chat>:first-child{display:none}
+ .pcx.pin .pc-m p{font-size:12.5px}
+ .pcx.pin .pc-body>:last-child{flex:1;min-height:0;display:flex;flex-direction:column;padding:10px 12px}
+ .pcx.pin .pv-stage{min-height:0;flex:1}
+}
+@media(max-width:900px){.pcx.pin .pc-chat{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34px);mask-image:linear-gradient(180deg,transparent 0,#000 34px)}}
