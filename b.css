@@ -428,3 +428,31 @@ body.lpc-has .detail-rail{bottom:112px}
 .x-pt .x-val{display:inline-block;margin:6px auto 2px;font-size:12.5px;color:#2E5E45;background:#EEF6F1;border-radius:999px;padding:4px 11px;white-space:nowrap}
 .x-pt .x-val b{font-weight:700}
 .x-pt .x-c1.x-h,.x-pt .x-c2.x-h,.x-pt .x-c4.x-h{padding-top:44px}
+/* 261215 휴대폰: 홈페이지 등급 짧은 목록, 넘기는 카드 빈 공간 없애기, 유지관리 두 칸 */
+.xm-list{display:none}
+@media(min-width:901px){.x-pt-det>summary{display:none}}
+@media(max-width:900px){
+ .xm-list{display:grid;gap:10px;margin-bottom:14px}
+ .xm-c{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+ .xm-c.rec{border:2px solid var(--accent)}
+ .xm-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+ .xm-nm{font-size:13px;font-weight:800;letter-spacing:.06em;color:var(--accent);display:flex;align-items:center;gap:6px}
+ .xm-nm em{font-style:normal;font-size:10.5px;letter-spacing:0;background:var(--soft);color:var(--accent);padding:3px 7px;border-radius:999px}
+ .xm-c.rec .xm-nm em{background:var(--accent);color:#fff}.xm-c.dark .xm-nm em{background:#151A17;color:#fff}
+ .xm-top b{font-size:22px;color:var(--ink);letter-spacing:-.04em;white-space:nowrap}
+ .xm-ti{margin:2px 0 8px;font-size:15px;font-weight:700;color:var(--ink)}
+ .xm-sp{margin:0 0 8px;display:flex;flex-wrap:wrap;gap:4px}
+ .xm-sp i{font-style:normal;font-size:12px;background:#F2F5F3;color:#3E4943;padding:3px 8px;border-radius:6px;white-space:nowrap}
+ .xm-who{margin:0 0 10px;font-size:12.5px;color:var(--muted);line-height:1.5}.xm-who::before{content:"이럴 때 · ";font-weight:700;color:var(--accent)}
+ .xm-c .lpc-add.light{padding:10px;font-size:13.5px}
+ .x-pt-det>summary{list-style:none;cursor:pointer;text-align:center;font-size:14px;font-weight:700;color:var(--accent);border:1px dashed rgba(23,96,60,.35);border-radius:12px;padding:12px;margin-bottom:12px}
+ .x-pt-det>summary::-webkit-details-marker{display:none}
+ .x-pt-det>summary::after{content:" ▾"}.x-pt-det[open]>summary::after{content:" ▴"}
+ .x-pt-who{display:none}
+ .offer-grid{align-items:start}.offer-grid .offer-card{height:auto}
+ .x-solo{padding:20px 18px;gap:14px}.x-solo ul{grid-template-columns:1fr 1fr!important;gap:8px}
+ .x-solo li{display:block!important;padding:10px 12px!important;font-size:12px;line-height:1.45}
+ .x-solo li i{display:none!important}
+ .x-solo li b{display:block!important;font-size:13.5px;margin-bottom:1px}
+}
+@media(max-width:900px){.x-solo ul{padding:0!important;margin:0!important}}
