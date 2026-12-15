@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap">
-<link rel="stylesheet" href="home.css?v=261215j">
+<link rel="stylesheet" href="home.css?v=261215k">
 <link rel="stylesheet" href="m.css?v=261214i">
 </head>
 <body>
@@ -636,5 +636,11 @@ const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('o
 </script>
 <script src="qk.js?v=261215"></script>
 <script>(function(){var d=new Date(),e=document.getElementById('todayDate');if(e)e.textContent=d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일';})();</script>
+<script>
+/* 261215k WHAT YOU GET: 화면에 들어오면 검은 배경으로 바뀌어 집중 */
+(function(){const v=document.getElementById('value');if(!v)return;let on=false;
+ function c(){const r=v.getBoundingClientRect(),h=innerHeight;const d=r.top<h*.55&&r.bottom>h*.35;if(d!==on){on=d;v.classList.toggle('vdk',d);}}
+ addEventListener('scroll',c,{passive:true});addEventListener('resize',c);c();})();
+</script>
 </body>
 </html>

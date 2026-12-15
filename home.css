@@ -941,3 +941,21 @@ tr.rz{transform:none;clip-path:inset(0 100% 0 0);transition:opacity .6s ease var
 .fm-time{display:inline-flex;align-self:flex-start;width:fit-content;align-items:center;gap:7px;background:#17402C;color:#fff;font-size:13px;font-weight:800;padding:9px 15px;border-radius:9px;margin-bottom:14px}
 .fm-time svg{width:16px;height:16px}
 
+/* 261215k WHAT YOU GET 검은 배경 전환 */
+#value{transition:background-color .7s ease}
+#value .sec-head *,#value .hf-v.st>li i,#value .hf-v.st>li b,#value .hf-v.st>li p,#value .st-c,#value .hf-sum{transition:color .6s,background-color .6s,border-color .6s,box-shadow .6s,opacity .45s,transform .45s}
+#value.vdk{background:#050706}
+#value.vdk .eyebrow{color:#5FE39A}
+#value.vdk .sec-head h2{color:#fff}#value.vdk .sec-head h2 em{color:#5FE39A}
+#value.vdk .sec-head p{color:#A3B3AC}
+#value.vdk .hf-v.st::before{background:rgba(255,255,255,.12)}
+#value.vdk .hf-v.st::after{background:#5FE39A;box-shadow:0 0 12px rgba(95,227,154,.6)}
+#value.vdk .st-c{background:#16201B;color:#6F8178}
+#value.vdk .hf-v.st>li:not(.on):not(.done) .st-c{background:#16201B}
+#value.vdk .hf-v.st>li.done .st-c{background:#123524;color:#5FE39A}
+#value.vdk .hf-v.st>li.on .st-c{background:#5FE39A;color:#06130C;box-shadow:0 0 0 9px rgba(95,227,154,.14),0 0 46px rgba(95,227,154,.55)}
+#value.vdk .hf-v.st>li i{color:#5FE39A}
+#value.vdk .hf-v.st>li b{color:#fff}
+#value.vdk .hf-v .no{color:#7F918A;border-bottom-color:rgba(255,255,255,.1)}#value.vdk .hf-v .no::before{color:#5F6E66}
+#value.vdk .hf-v .yes{color:#C9D6CF}#value.vdk .hf-v .yes strong{color:#fff}#value.vdk .hf-v .yes::before{color:#5FE39A}
+#value.vdk .hf-sum{background:linear-gradient(150deg,#1C8A52,#0E4A2C);box-shadow:0 20px 60px rgba(45,190,116,.22)}
