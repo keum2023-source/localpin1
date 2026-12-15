@@ -76,11 +76,31 @@
 .x-pt-ex ul{margin:0 0 8px;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}.x-pt-ex li::before{content:"· ";color:#17874F}
 .x-pt-ex p{margin:0;font-size:13.5px;color:#5E6A64}
 @media(max-width:600px){.x-pt-ex{padding:16px}.x-pt-ex ul{grid-template-columns:1fr}.ana-more>summary{padding:16px;font-size:15px}.ana-more>.hp-anatomy{margin:0 12px 14px}}
+.d-hero-lt{position:relative;overflow:hidden;padding-block:72px 96px;background:radial-gradient(900px 520px at 78% 8%,#DDF1E5,transparent 65%),radial-gradient(700px 420px at 0% 100%,#EEF8F1,transparent 70%),linear-gradient(180deg,#F6FBF8,#fff)}
+.d-hero-lt .wrap{position:relative}.d-hero-lt .x-waves{opacity:.5}
+.d-hero-lt h1 .hl{color:var(--accent);background:none}
+.d-hero-lt .lpc-add{background:#fff!important;color:#17874F!important;border:1px solid rgba(23,135,79,.35)!important;opacity:1!important}.d-hero-lt .lpc-add:hover,.d-hero-lt .lpc-add.on{background:#17874F!important;color:#fff!important;border-color:#17874F!important}
+.hl-stat{list-style:none;margin:22px 0 4px;padding:18px 0 0;border-top:1px solid rgba(17,40,28,.1);display:flex;gap:34px}
+.hl-stat b{display:block;font-size:30px;font-weight:800;letter-spacing:-.04em;color:#111A15;line-height:1.1}.hl-stat b small{font-size:16px;margin-left:2px}.hl-stat span{font-size:13px;color:#6B7871}
+.hl-vis{display:none}
+@media(min-width:1181px){.d-hero-lt .hl-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:center}
+ .hl-vis{display:block;position:relative;height:430px}
+ .hl-lap{position:absolute;right:0;top:40px;width:100%;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -30px rgba(17,60,40,.45),0 0 0 1px rgba(17,40,28,.08);animation:hlF 7s ease-in-out infinite alternate}
+ .hl-bar{display:flex;align-items:center;gap:6px;height:26px;padding:0 12px;background:#F1F4F2;font-size:11px;color:#7A867F}.hl-bar i{width:8px;height:8px;border-radius:50%;background:#D4DCD7}.hl-bar span{margin-left:8px}
+ .hl-lap img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+ .hl-ph{position:absolute;left:-18px;bottom:-6px;width:31%;border-radius:22px;overflow:hidden;border:6px solid #111A15;background:#111;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);animation:hlF 6s ease-in-out infinite alternate-reverse}
+ .hl-ph img{display:block;width:100%;aspect-ratio:9/19;object-fit:cover;object-position:top}
+ .hl-tag{position:absolute;font-size:13px;font-weight:800;color:#17603C;background:#fff;border:1px solid rgba(23,135,79,.2);border-radius:999px;padding:9px 14px;box-shadow:0 14px 30px -14px rgba(17,60,40,.4);white-space:nowrap}
+ .hl-tag.t1{top:8px;left:12%}.hl-tag.t2{right:-6px;top:48%}.hl-tag.t3{right:14%;bottom:6px;background:#17874F;color:#fff;border-color:#17874F}
+}
+@keyframes hlF{to{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.hl-lap,.hl-ph{animation:none}}
+@media(max-width:600px){.hl-stat{gap:20px}.hl-stat b{font-size:24px}.hl-stat span{font-size:12px}}
 </style>
 </head>
 <body data-rail="home">
 
-<header class="top x-dk">
+<header class="top">
   <div class="wrap">
     <a class="logo" href="./" aria-label="로컬핀 마케팅 홈">
       <img class="logo-mark" src="logo-mark.png" alt="" width="34" height="34"><svg class="logo-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Z" fill="var(--accent)"/><circle cx="12" cy="9" r="2.6" fill="var(--mint)"/></svg>
@@ -100,17 +120,16 @@
 
 <main>
   <!-- 첫 화면: 무엇을, 얼마에 -->
-  <section class="d-hero x-dk">
+  <section class="d-hero d-hero-lt">
     <div class="wrap">
-      <div>
+      <div><div class="hl-grid"><div class="hl-txt">
         <a class="back" href="./#channels">← 전체 서비스</a>
         <div class="eyebrow">서비스 03 · 홈페이지 제작</div>
         <p class="s3-bubble d-bubble"><b>1:1 맞춤 제작 · 원장 퍼스널 브랜딩</b> · 원하시는 디자인 방향 반영</p>
         <h1>검색 끝에서 손님이 확인하는 곳,<br><em>신뢰를 설계한 홈페이지.</em></h1>
         <p class="sub sub-key"><b>원장님의 경력과 운영 방식을 손님이 이해하는 말로 정리합니다.</b></p>
-        <p class="sub">마음에 드는 사이트나 화면이 있다면 링크나 캡처로 보여주세요. 글씨·색감·배치 중 좋았던 부분을 알려주시면 됩니다.</p>
-        <p class="sub">그 방향을 참고해 우리 사업장에 맞는 <span class="mark">문구와 화면을 1:1로 설계</span>합니다.</p>
-        <p class="sub">참고할 곳이 없다면 브랜드 진단에서 함께 방향을 잡습니다.</p>
+        <p class="sub">마음에 드는 사이트가 있다면 보여 주세요. 그 방향을 참고해 우리 사업장에 맞는 <span class="mark">문구와 화면을 1:1로 설계</span>합니다.</p>
+        <ul class="hl-stat"><li><b>1:1</b><span>템플릿 없는 맞춤&nbsp;제작</span></li><li><b>21<small>일</small></b><span>최대 제작&nbsp;기간</span></li><li><b>0<small>원</small></b><span>기본 호스팅&nbsp;비용</span></li></ul>
         <div class="real-links">
           <span>실제 제작 홈페이지</span>
           <a href="https://suwonsaimdang.com/" target="_blank" rel="noopener">사임당 홈케어 수원지사 ↗</a>
@@ -118,6 +137,11 @@
           <a href="#designs">디자인 고르기 ↓</a>
         </div>
         <div class="lpc-row"><span>바로 담기</span><button class="lpc-add" data-cart="light">LIGHT 99만원</button><button class="lpc-add" data-cart="std">STANDARD 149만원</button><button class="lpc-add" data-cart="prem">PREMIUM 275만원 · 추천</button><button class="lpc-add" data-cart="master">MASTER 390만원</button></div>
+      </div>
+      <div class="hl-vis" aria-hidden="true">
+          <div class="hl-lap"><div class="hl-bar"><i></i><i></i><i></i><span>sanghyuncare.com</span></div><img src="gal-sh-pc.webp" alt=""></div>
+          <div class="hl-ph"><img src="gal-sd-m.webp" alt=""></div>
+          <span class="hl-tag t1">✓ 1:1 맞춤 디자인</span><span class="hl-tag t2">✓ SEO·GEO 설정</span><span class="hl-tag t3">✓ 상담 신청 연결</span></div></div>
       </div>
       <aside class="price-card" aria-label="요금">
         <span class="pc-k">처음 한 번 · 반응형 원페이지</span>
@@ -143,7 +167,7 @@
     <div class="hw3-foot"><p>원장님은 <b>업장 이야기와 사진</b>만 준비하시면 됩니다.</p><a href="#hp-price">구성과 가격 보기 →</a></div>
   </div></section>
 
-  <section id="designs" class="x-sec x-dk"><div class="x-wrap">
+  <section id="designs" class="x-sec x-tinted"><div class="x-wrap">
   <div class="x-sec-head"><span class="x-eyebrow">DESIGN PORTFOLIO</span>
     <h2>업종의 성격에 맞춰,<br><em>디자인의 결부터 다르게 설계합니다.</em></h2>
     <p>분야마다 손님이 믿음을 느끼는 화면이 다릅니다. 분야를 골라 로컬핀의 디자인을 미리 보세요.<br>마음에 드는 디자인이 따로 있으시면 가져오셔도 됩니다.</p></div>
@@ -322,7 +346,7 @@
     <div class="x-lab">업장 사진 보정</div>
     <div class="x-c x-c1" data-l="업장 사진 보정"><span class="x-no">–</span></div><div class="x-c x-c2" data-l="업장 사진 보정"><span class="x-ok">✓</span></div><div class="x-c x-c3 x-rec" data-l="업장 사진 보정"><span class="x-ok">✓</span></div><div class="x-c x-c4" data-l="업장 사진 보정"><b>전체 보정</b><br>촬영 안내서 제공</div>
     <div class="x-lab">검색 최적화 (SEO·GEO)</div>
-    <div class="x-c x-c1" data-l="검색 최적화 (SEO·GEO)">검색 등록</div><div class="x-c x-c2" data-l="검색 최적화 (SEO·GEO)"><b>검색 등록 + 기본 최적화</b></div><div class="x-c x-c3 x-rec" data-l="검색 최적화 (SEO·GEO)"><b>페이지별 최적화</b><br>AI 검색용 질문·답변 구성</div><div class="x-c x-c4" data-l="검색 최적화 (SEO·GEO)"><b>전 페이지 최적화</b><br>AI 검색용 질문·답변 구성</div>
+    <div class="x-c x-c1" data-l="검색 최적화 (SEO·GEO)">기본 SEO·GEO<br>+ 검색 등록</div><div class="x-c x-c2" data-l="검색 최적화 (SEO·GEO)"><b>검색 등록 + 기본 최적화</b></div><div class="x-c x-c3 x-rec" data-l="검색 최적화 (SEO·GEO)"><b>페이지별 최적화</b><br>AI 검색용 질문·답변 구성</div><div class="x-c x-c4" data-l="검색 최적화 (SEO·GEO)"><b>전 페이지 최적화</b><br>AI 검색용 질문·답변 구성</div>
     <div class="x-lab">로고</div>
     <div class="x-c x-c1" data-l="로고"><span class="x-no">–</span></div><div class="x-c x-c2" data-l="로고"><span class="x-no">–</span></div><div class="x-c x-c3 x-rec" data-l="로고"><b>기본형 1종 제작</b></div><div class="x-c x-c4" data-l="로고"><b>브랜드 키트</b><br>로고 세트 · 색·글꼴 안내 · 명함</div>
     <div class="x-lab">후기·소식 페이지</div>
@@ -449,7 +473,7 @@
   <span class="sc-go" aria-hidden="true">→</span>
 </a>
 
-<script src="prices.js?v=261215b"></script>
+<script src="prices.js?v=261215c"></script>
 <script src="detail.js?v=261214b"></script>
 <script src="rail.js?v=261215"></script>
 <script src="motion.js?v=261214b"></script>
