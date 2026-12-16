@@ -19,20 +19,20 @@ const css=`
 .lpc-list button{background:rgba(255,255,255,.08);border:0;color:#B4C2BA;cursor:pointer;font-size:12.5px;padding:4px 10px;border-radius:999px}
 .lpc-calc li{display:flex;justify-content:space-between;padding:7px 0;font-size:15px}.lpc-calc .d{color:#FFB199}.lpc-calc .t{border-top:1px solid rgba(255,255,255,.14);margin-top:6px;padding-top:12px;color:#fff;font-weight:700;font-size:17px}
 .lpc-more{display:inline-block;margin:8px 0 12px;font-size:13.5px;color:#8FF0B9;text-decoration:underline}
-.lpc-bar{display:flex;align-items:center;gap:18px;padding:14px 16px 14px 24px}
+.lpc-bar{display:flex;align-items:center;gap:18px;padding:10px 12px 10px 24px}
 .lpc-chips{display:flex;gap:6px;flex-wrap:wrap;flex:1;min-width:0;align-items:center}
 .lpc-chips span{font-size:13px;font-weight:600;background:rgba(255,255,255,.09);padding:6px 12px;border-radius:999px;color:#E6EFEA;white-space:nowrap}
 .lpc-chips em{font-style:normal;font-size:14.5px;color:#8C9D94}.lpc-chips .pk{background:#2DBE74;color:#fff}
 .lpc-nudge{font-size:13.5px;color:#D8F56A;white-space:nowrap}
 .lpc-sum{text-align:right;white-space:nowrap}.lpc-sum s{font-size:13.5px;color:#8C9D94;margin-right:6px}.lpc-sum .off{font-size:13px;font-weight:800;background:#FF6B4A;color:#fff;padding:3px 9px;border-radius:999px}
 .lpc-sum b{display:block;font-size:26px;color:#fff;letter-spacing:-.04em;line-height:1.15}.lpc-sum b small{font-size:13px;font-weight:500;color:#8C9D94}
-.lpc-btn{background:linear-gradient(180deg,#2DBE74,#17874F);color:#fff!important;font-weight:700;font-size:16px;padding:17px 26px;border-radius:999px;white-space:nowrap;text-decoration:none}
+.lpc-btn{background:linear-gradient(180deg,#2DBE74,#17874F);color:#fff!important;font-weight:700;font-size:16px;padding:14px 24px;border-radius:999px;white-space:nowrap;text-decoration:none}
 .lpc-tog{background:rgba(255,255,255,.08);border:0;color:#fff;width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:15px;flex-shrink:0}.lpc.open .lpc-tog{transform:rotate(180deg)}
 .lpc-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;align-items:center}.lpc-row>span{font-size:13.5px;font-weight:700;color:var(--accent,#17603C);margin-right:4px}
 .lpc-add{font:700 14.5px/1 inherit;font-family:inherit;letter-spacing:-.02em;padding:13px 18px;border-radius:999px;border:1.5px solid rgba(95,227,154,.55);background:rgba(95,227,154,.1);color:#B9F5D3;cursor:pointer;white-space:nowrap}
 .lpc-add.light{border-color:#17603C;background:#fff;color:#17603C;width:100%;padding:16px}
 .lpc-add.on{background:#2DBE74;border-color:#2DBE74;color:#fff}
-body.lpc-has{padding-bottom:110px}
+body.lpc-has{padding-bottom:100px}
 @media(max-width:900px){
  body.lpc-has{padding-bottom:150px}body.lpc-has .x-mbar,body.lpc-has .mbar{display:none}
  .lpc-in{margin:0;border-radius:20px 20px 0 0;border-width:1px 0 0}
