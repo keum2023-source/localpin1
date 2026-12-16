@@ -959,3 +959,6 @@ tr.rz{transform:none;clip-path:inset(0 100% 0 0);transition:opacity .6s ease var
 #value.vdk .hf-v .no{color:#7F918A;border-bottom-color:rgba(255,255,255,.1)}#value.vdk .hf-v .no::before{color:#5F6E66}
 #value.vdk .hf-v .yes{color:#C9D6CF}#value.vdk .hf-v .yes strong{color:#fff}#value.vdk .hf-v .yes::before{color:#5FE39A}
 #value.vdk .hf-sum{background:linear-gradient(150deg,#1C8A52,#0E4A2C);box-shadow:0 20px 60px rgba(45,190,116,.22)}
+
+/* 261216 휴대폰 제작 과정: 대화 칸 대신 미리보기 크게 */
+@media(max-width:900px){.pcx.pin .pc-chat{display:none}.pcx.pin .pc-card{height:calc(100svh - 400px);min-height:340px}.pcx.pin .pv-stage{min-height:180px}.pcx.pin .pv-v{transition:opacity .35s,transform .35s}}

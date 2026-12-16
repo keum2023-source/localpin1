@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap">
-<link rel="stylesheet" href="home.css?v=261215k">
+<link rel="stylesheet" href="home.css?v=261216">
 <link rel="stylesheet" href="m.css?v=261214i">
 <style>
 .pband{position:relative;overflow:hidden;background:#05090A;color:#fff;padding:120px 0;isolation:isolate}
@@ -571,7 +571,7 @@ form.addEventListener("submit", async e => {
 <script src="m.js?v=261214d"></script>
 <script>
 (function(){const r=document.getElementById('process');if(!r)return;const st=[...r.querySelectorAll('.pc-st')],pn=[...r.querySelectorAll('.pc-pane')];let i=0,j=0,t=null,seen=false;
- function show(n,m){i=n;j=m||0;st.forEach((b,k)=>b.classList.toggle('on',k===i));{const nv=st[i].parentElement;if(nv.scrollWidth>nv.clientWidth)nv.scrollTo({left:st[i].offsetLeft-16,behavior:'smooth'});}pn.forEach((p,k)=>{p.classList.toggle('on',k===i);if(k===i){p.classList.remove('play');void p.offsetWidth;p.classList.add('play');}});sub(j);}
+ function show(n,m){i=n;j=m||0;st.forEach((b,k)=>b.classList.toggle('on',k===i));{const nv=st[i].parentElement;if(nv.scrollWidth>nv.clientWidth)nv.scrollTo({left:st[i].offsetLeft-(nv.clientWidth-st[i].offsetWidth)/2,behavior:'smooth'});}pn.forEach((p,k)=>{p.classList.toggle('on',k===i);if(k===i){p.classList.remove('play');void p.offsetWidth;p.classList.add('play');}});sub(j);}
  function sub(m){j=m;const p=pn[i];p.querySelectorAll('.pv-t').forEach((b,k)=>b.classList.toggle('on',k===j));p.querySelectorAll('.pv-v').forEach((v,k)=>v.classList.toggle('on',k===j));}
  function tick(){if(!seen)return;if(j<3)sub(j+1);else show((i+1)%pn.length,0);}
  function run(){clearInterval(t);if(r.classList.contains('pin'))return;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setInterval(tick,3200);}
