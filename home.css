@@ -962,3 +962,14 @@ tr.rz{transform:none;clip-path:inset(0 100% 0 0);transition:opacity .6s ease var
 
 /* 261216 휴대폰 제작 과정: 대화 칸 대신 미리보기 크게 */
 @media(max-width:900px){.pcx.pin .pc-chat{display:none}.pcx.pin .pc-card{height:calc(100svh - 400px);min-height:340px}.pcx.pin .pv-stage{min-height:180px}.pcx.pin .pv-v{transition:opacity .35s,transform .35s}}
+
+/* 2026-12-17 성과 숫자 4칸 */
+.pm-num.pm-4{grid-template-columns:repeat(4,1fr);max-width:1120px}
+.pm-num .pm-hit strong{color:#0E7A4E}
+.pm-num .pm-hit b{color:#0E7A4E}
+.pm-note{margin:28px auto 0;font-size:12.5px;color:var(--muted);max-width:640px}
+@media(max-width:600px){
+ .pm-num.pm-4{grid-template-columns:repeat(2,1fr);row-gap:26px}
+ .pm-num.pm-4>div:nth-child(3){border-left:0}
+ .pm-note{font-size:11.5px;margin-top:22px}
+}
